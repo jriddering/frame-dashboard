@@ -21,7 +21,7 @@ RESORTS = {
     "Red Lodge Mountain": (45.181125, -109.354325), "Maverick": (45.438286, -113.142233),
     "Great Divide": (46.748900, -112.328513), "Bear Paw": (48.162084, -109.679937),
     "Silver Mountain": (47.499070, -116.119163), "Turner Mountain": (48.609788, -115.648756),
-    "Schweitzer": (48.377785, -116.633436),
+    "Schweitzer": (48.377785, -116.633436), "Fernie": (49.4650, -115.0920),
 }
 
 
@@ -92,7 +92,9 @@ def build():
         print(f"  snow: resort reports failed ({type(e).__name__}); keeping the last ones")
         old = load("snow.json") or {}
         rep = {"status": "error", "date": (old.get("reports") or {}).get("date"),
-               "by_name": {r["name"]: r["report"] for r in old.get("resorts", []) if r.get("report")}}
+               "by_name": {r["name"]: r["report"] for r in old.get("resorts", []) if r.get("report")},
+               "days": (old.get("reports") or {}).get("days") or [],
+               "recent": {r["name"]: r["recent"] for r in old.get("resorts", []) if r.get("recent")}}
 
     odd = sorted(str(n) for n in set(rep["by_name"]) - set(RESORTS))
     if odd:
@@ -112,6 +114,7 @@ def build():
         z = next((z for z in cur["avyZones"] if z["id"] == zone_id), None)
         out.append({
             "name": name, "miles": round(miles(*HOME, lat, lon)), "report": rep["by_name"].get(name),
+            "recent": rep["recent"].get(name),
             "modeled": (cur["modeled"].get(p["id"]) or {}).get("depth") if p else None,
             "forecast": fc and {"point": p["name"], "away": d, "elev": fc["elevFt"], "s24": fc["s24"],
                                 "s72": fc["s72"], "s7": fc["s7"],
@@ -122,5 +125,5 @@ def build():
         })
     out.sort(key=lambda r: r["miles"])
     save("snow.json", {"generated": now_iso(), "snowline": cur["generated"],
-                       "reports": {"status": rep["status"], "date": rep["date"]},
+                       "reports": {"status": rep["status"], "date": rep["date"], "days": rep["days"]},
                        "outlook": outlook(cur, areas, stations), "resorts": out})
