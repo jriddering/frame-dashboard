@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T00:10:51+00:00",
+ "generated": "2026-12-28T00:23:37+00:00",
  "place": "Missoula",
  "now": {
-  "temp": 36,
-  "text": "Cloudy",
-  "wind": 7,
+  "temp": 35,
+  "text": "Mostly Cloudy",
+  "wind": 6,
   "gust": null,
   "observed": true,
-  "time": "2026-12-27T23:45:00+00:00",
+  "time": "2026-12-27T23:53:00+00:00",
   "isDay": true
  },
  "next": {
