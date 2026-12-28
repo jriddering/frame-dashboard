@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from common import USER_AGENT, now_iso, save
 
 DAYS_AHEAD = 14
-MAX_EVENTS = 12
+MAX_EVENTS = 60
 TZ = "America/Denver"
 
 
@@ -44,7 +44,7 @@ def encrypt(events, key_text):
     iv = os.urandom(12)
     # Pad so the file size does not reveal how many events there are.
     text = json.dumps(events).encode()
-    text += b" " * (-len(text) % 4096)
+    text += b" " * (-len(text) % 16384)
     return {"iv": base64.b64encode(iv).decode(),
             "data": base64.b64encode(AESGCM(key).encrypt(iv, text, None)).decode()}
 

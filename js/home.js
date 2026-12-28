@@ -63,23 +63,20 @@ function townSnow() {
   const days = w.days.filter(d => d.date >= isoDay(new Date())), total = days.reduce((s, d) => s + (d.snow || 0), 0);
   const first = days.find(d => d.snow >= .1), maybe = days.find(d => /snow|flurr|wintry/i.test(d.text));
   const day = d => weekday(d.date, "long").replace("Today", "today");
-  if (total >= .1) return "About " + inches(total) + " this week, starting " + day(first);
-  if (maybe) return "Flurries possible " + day(maybe) + ", no buildup";
-  return "No snow in the 7-day forecast";
+  if (total >= .1) return "About " + inches(total) + ", starting " + day(first);
+  if (maybe) return "Flurries " + day(maybe) + ", no buildup";
+  return "None in the forecast";
 }
+// A short summary. Resorts and mountain areas are on the Snow page.
 function snowCard() {
   const s = DB.snow;
   if (!s) return '<div class="panel snowcard"><h2>Snow</h2><p>Snow data has not loaded yet</p></div>';
-  const live = s.resorts.some(r => r.report), o = s.outlook, b = o.biggest, n = o.next;
-  let list = s.resorts.slice();
-  if (live) list = list.filter(r => r.report).sort((a, c) => (c.report.new24 || 0) - (a.report.new24 || 0) || a.miles - c.miles);
+  const b = s.outlook.biggest, n = s.outlook.next;
   const line = (k, v) => '<div class="fact"><span class="soft">' + k + "</span><span>" + esc(v) + "</span></div>";
-  return '<button class="panel snowcard" data-go="snow"><h2>Snow in the next 7 days <span>All resorts ›</span></h2>' +
+  return '<button class="panel snowcard" data-go="snow"><h2>Snow in the next 7 days <span>Resorts ›</span></h2>' +
     line("Missoula", townSnow()) +
-    line("Mountains nearby", n ? weekday(n.date, "long") + ", 1″ or more in " + n.areas + (n.areas === 1 ? " area" : " areas") : "No big days in the forecast") +
-    line("Most snow", b ? b.name + ", about " + inches(b.s7) : "Nowhere gets more than an inch") +
-    '<div class="hills num">' + list.slice(0, 4).map(r => "<div><span>" + esc(r.name) + "</span><b>" + inches(live ? r.report.new24 : r.forecast && r.forecast.s7) + '</b><span class="soft">' +
-      (live ? "new, " + inches(r.report.base_depth) + " base" : (r.snotel ? inches(r.snotel.depth) + " deep now" : "")) + "</span></div>").join("") + "</div></button>";
+    line("Nearby", n ? weekday(n.date, "long") + ", 1″ or more in " + n.areas + (n.areas === 1 ? " area" : " areas") : "No big days in the forecast") +
+    line("Most", b ? inches(b.s7) + ", " + b.name : "Nowhere gets more than an inch") + "</button>";
 }
 
 function birdTeaser() {
@@ -89,16 +86,43 @@ function birdTeaser() {
     '<div><span class="soft">Bird of the day</span><strong>' + esc(b.name) + "</strong><p>" + esc(b.marks[0]) + '</p><p class="soft">' + esc(birdOdds(b)) + "</p></div></button>";
 }
 
+// Calendar rows, soonest first. Birthdays on the same day share one row.
+const BIRTHDAY = /\b(birthday|b-?day)\b/i;
+function agenda() {
+  const now = Date.now(), day0 = isoDay(new Date()), rows = [], shared = {};
+  events.forEach(e => {
+    if ((e.allDay ? fromDay(e.end).getTime() - 432e5 : new Date(e.end).getTime()) <= now) return;
+    const first = e.start.slice(0, 10), day = first < day0 ? day0 : first;      // something already under way counts as today
+    if (BIRTHDAY.test(e.title)) {
+      const name = e.title.replace(/\bhappy\b/i, "").replace(/(['’]s)?\s*\b(birthday|b-?day)\b/i, "").replace(/^[\s:!,-]+|[\s:!,-]+$/g, "") || e.title;
+      if (!shared[day]) rows.push(shared[day] = { day, names: [], when: "" });
+      if (!shared[day].names.some(x => x.toLowerCase() === name.toLowerCase())) shared[day].names.push(name);
+      return;
+    }
+    const last = e.allDay ? new Date(fromDay(e.end).getTime() - 864e5) : new Date(e.end);
+    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (isoDay(last) > day ? "to " + shortDate(isoDay(last)) : "") : timeOf(e.start).replace(":00", "") });
+  });
+  rows.forEach(r => { if (r.names) r.title = r.names.length === 1 && BIRTHDAY.test(r.names[0]) ? r.names[0] : (r.names.length > 1 ? "Birthdays: " : "Birthday: ") + r.names.join(", "); });
+  return rows.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
+}
+// The date shows once for each day.
+const eventRows = rows => rows.map((r, i) => '<div class="event' + (i && rows[i - 1].day === r.day ? " same" : "") + '"><span class="soft">' +
+  (i && rows[i - 1].day === r.day ? "" : weekday(r.day) + ", " + shortDate(r.day)) + "</span><span>" + esc(r.title) + '</span><span class="soft">' + esc(r.when) + "</span></div>").join("");
+
+const HOME_EVENTS = 5;
 function eventsCard() {
-  if (!events) return "";
-  const now = Date.now(), up = events.filter(e => (e.allDay ? fromDay(e.end).getTime() - 432e5 : new Date(e.end).getTime()) > now).slice(0, 3);
-  return '<div class="panel"><h2>Coming up</h2><div class="eventlist">' + (up.map(e => '<div><span class="soft">' +
-    (fromDay(e.start) - now < 6 * 864e5 ? weekday(e.start) : shortDate(e.start)) + (e.allDay ? "" : " " + timeOf(e.start).replace(":00", "")) + "</span><span>" + esc(e.title) + "</span></div>").join("") ||
-    "<p>Nothing in the next two weeks</p>") + "</div></div>";
+  if (!events) return '<div class="panel events"><h2>Coming up</h2><p class="soft">The calendar is not connected on this screen</p></div>';
+  const rows = agenda();
+  return '<button class="panel events" data-go="calendar"><h2>Coming up <span>Next 2 weeks ›</span></h2>' +
+    (eventRows(rows.slice(0, HOME_EVENTS)) || "<p>Nothing in the next two weeks</p>") + "</button>";
+}
+function renderCalendar() {
+  const rows = events ? agenda() : [];
+  $("calendar").innerHTML = '<div class="panel agenda"><h1>Next 2 weeks</h1>' + (eventRows(rows) || '<p class="soft">' + (events ? "Nothing in the next two weeks" : "The calendar is not connected on this screen") + "</p>") + "</div>";
 }
 
 function renderHome() {
-  $("home").innerHTML = '<div class="col">' + weatherCard() + skyCard() + snowCard() + '</div><div class="col">' + notesCard() + eventsCard() + birdTeaser() + "</div>" + tickerStrip();
+  $("home").innerHTML = '<div class="col">' + weatherCard() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
   tickClock();
   const p = document.querySelector(".pheno p");          // long notes step down a little so the bird keeps its space
   for (let size = 20; size >= 17 && p.offsetHeight > 170; size--) p.style.fontSize = size + "px";

@@ -35,6 +35,8 @@ Run it again if Fully's data is cleared. A date with no note shows the most rece
 | `photos.json` | iNaturalist, openly licensed photos only, with credits |
 | `maps.json` | Range maps from Wikimedia Commons, with credits. Made by hand with `scripts/fetch_maps.py`. |
 
+Calendar events with "birthday" or "bday" in the title are grouped, one row for each day.
+
 Sunrise, sunset and moon phase are calculated on the page (`js/sky.js`).
 
 ## Secrets (GitHub: Settings > Secrets and variables > Actions)

@@ -7,7 +7,7 @@ const RELOAD_HOUR = 3;                 // once a night, load any new version of 
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
 const started = Date.now();
 
-const RENDER = { home: renderHome, weather: renderWeather, snow: renderSnow, markets: renderMarkets, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
+const RENDER = { home: renderHome, weather: renderWeather, snow: renderSnow, markets: renderMarkets, calendar: renderCalendar, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
 
 function show(name) {
   tab = name;
