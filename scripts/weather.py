@@ -4,7 +4,8 @@ import re
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from common import get_json, now_iso, save
+import discussion
+from common import get_json, load, now_iso, save
 
 # ---- settings
 # Turah's point is 0.8 mi west of town on purpose: the square over the town averages in the hills (4,600 ft),
@@ -136,4 +137,5 @@ def one(place):
 
 
 def build():
-    save("weather.json", {"generated": now_iso(), "places": [one(p) for p in PLACES]})
+    save("weather.json", {"generated": now_iso(), "places": [one(p) for p in PLACES],
+                          "discussion": discussion.latest(load("weather.json", {}).get("discussion"))})

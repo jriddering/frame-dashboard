@@ -1,5 +1,6 @@
 "use strict";
 let placePick = 0;        // which place is showing, shared by the Home card and this tab
+let talkOpen = false;     // the forecast discussion is showing in place of the charts
 
 // Charts and the hourly grid are one drawing, so every value lines up under its hour.
 const COL = 46, HEAD = 48, ROW = 29;
@@ -63,21 +64,31 @@ function meteogram(hours) {
   return '<div class="mlabels">' + labels + '</div><div class="mscroll"><svg width="' + w + '" height="' + total + '">' + s + "</svg></div>";
 }
 
+function discussionPanel(d) {
+  if (!d) return '<div class="panel talk"><p>The forecast discussion has not loaded yet</p></div>';
+  const day = isoDay(new Date(d.issued)), old = hoursOld(d.issued) > 24;
+  return '<div class="panel talk"><div><h1>Forecast discussion</h1><p class="' + (old ? "alert" : "soft") + '">National Weather Service Missoula, ' +
+    esc(weekday(day, "long").replace("Today", "today") + " at " + timeOf(d.issued)) + "</p>" + d.sections.map(s => "<h2>" + esc(s.title) + "</h2>" +
+      s.rows.map(([kind, text]) => kind === "li" ? '<p class="point">' + esc(text) + "</p>" : kind === "h" ? "<h3>" + esc(text) + "</h3>" : "<p>" + esc(text) + "</p>").join("")).join("") + "</div></div>";
+}
+
 function renderWeather() {
   const el = $("weather"), w = DB.weather;
   if (!w) { el.innerHTML = '<div class="panel">Weather has not loaded yet</div>'; return; }
-  const old = el.querySelector(".mscroll"), left = old ? old.scrollLeft : 0;
+  const old = el.querySelector(".mscroll"), left = old ? old.scrollLeft : 0, was = el.querySelector(".talk"), top = was ? was.scrollTop : 0;
   const p = w.places[placePick], n = p.now;
   // Drop hours that have passed since the data was made.
   const hours = p.hours.filter(h => new Date(h.t).getTime() + 36e5 > Date.now());
   const wind = n.wind == null ? "" : n.wind < 3 ? "Calm" : "Wind " + (n.dir ? n.dir + " " : "") + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
   const stale = hoursOld(w.generated) > 3;
-  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
+  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && !talkOpen ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
+    '<button data-talk="1"' + (talkOpen ? " aria-current" : "") + ">Discussion</button>" +
     '<div class="wxnow"><div style="text-align:right">' + esc(n.text) + (p.alerts.length ? '<div class="alert">' + esc(p.alerts.map(a => a.event).join(", ")) + "</div>" : "") +
     '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated))
-      : n.observed ? "Measured at Missoula airport, " + timeOf(n.time) : "Weather Service forecast for this hour") + "</div></div>" +
+      : n.observed ? "At the airport, " + timeOf(n.time) : "Forecast for this hour") + "</div></div>" +
     wxIcon(n.text, n.isDay) + '<b class="num">' + deg(n.temp) + "</b><div>" + esc(wind) + '<div class="soft">' + (n.rh == null ? "" : "Humidity " + n.rh + "%") + "</div></div></div></div>" +
-    '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>";
+    (talkOpen ? discussionPanel(w.discussion) : '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");
   const sc = el.querySelector(".mscroll");
   if (sc) sc.scrollLeft = left;
+  if (talkOpen) el.querySelector(".talk").scrollTop = top;
 }

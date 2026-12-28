@@ -34,7 +34,7 @@ The screen goes dark at 6:30 PM until someone taps it. The times are at the top 
 
 | File | Source |
 |---|---|
-| `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. |
+| `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. Also the Missoula office's forecast discussion. |
 | `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), plus resort reports from Firestore |
 | `stocks.json`, `history.json` | Prices and a year of daily closes from Yahoo's unofficial chart endpoint, which could stop working without notice |
 | `calendar.json` | Google Calendar, last month through six months ahead, encrypted |

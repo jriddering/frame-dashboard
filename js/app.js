@@ -40,6 +40,7 @@ loadData.seen = {};
 function goHome() {
   pick.birds = pick.trees = resortPick = marketPick = dayPick = null;
   monthStep = 0;
+  talkOpen = false;
   span = "30";
   $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
@@ -54,7 +55,8 @@ document.addEventListener("click", e => {
   if (d.tab === "home" && tab === "home") loadData();     // tapping Home while on Home refreshes it
   else if (d.tab) show(d.tab);
   else if (d.go) show(d.go);
-  else if (d.place) { placePick = Number(d.place); renderWeather(); }
+  else if (d.talk) { talkOpen = true; renderWeather(); }
+  else if (d.place) { talkOpen = false; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; renderSnow(); }
   else if (d.step) stepSpecies(tab, d.step);
   else if (d.market) toggleMarket(d.market);
