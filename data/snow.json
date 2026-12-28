@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:02:25+00:00",
- "snowline": "2026-12-28T06:19:26+00:00",
+ "generated": "2026-12-28T23:43:25+00:00",
+ "snowline": "2026-12-28T17:44:02+00:00",
  "reports": {
   "status": "ok",
   "date": "2026-12-28",
@@ -13,22 +13,22 @@
   ]
  },
  "outlook": {
-  "headline": "Next mountain snow nearby: Saturday, Silver Valley, St. Joe & Clearwater.",
+  "headline": "Next mountain snow nearby: Wednesday, Idaho Panhandle & Cabinets.",
   "next": {
-   "date": "2027-01-02",
+   "date": "2026-12-30",
    "areas": 1
   },
   "biggest": {
    "name": "Sawtooth & Wood River",
-   "s7": 38.6
+   "s7": 39.8
   },
   "areas": [
    {
     "name": "Sawtooth & Wood River",
     "near": false,
-    "s3": 13.0,
-    "s7": 38.6,
-    "max7": 48.3,
+    "s3": 20.2,
+    "s7": 39.8,
+    "max7": 45.4,
     "days": [
      {
       "date": "2026-12-28",
@@ -36,65 +36,36 @@
      },
      {
       "date": "2026-12-29",
-      "snow": 0.3
+      "snow": 0.2
      },
      {
       "date": "2026-12-30",
-      "snow": 13.3
+      "snow": 16.2
      },
      {
       "date": "2026-12-31",
-      "snow": 12.8
+      "snow": 10.7
      },
      {
       "date": "2027-01-01",
-      "snow": 7.4
+      "snow": 5.2
      },
      {
       "date": "2027-01-02",
-      "snow": 4.1
-     }
-    ]
-   },
-   {
-    "name": "Boise Mountains",
-    "near": false,
-    "s3": 8.9,
-    "s7": 21.1,
-    "max7": 30.9,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
+      "snow": 4.8
      },
      {
-      "date": "2026-12-29",
-      "snow": 0.4
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 8.7
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 5.5
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 2.7
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 2.7
+      "date": "2027-01-03",
+      "snow": 0.2
      }
     ]
    },
    {
     "name": "McCall & West Central Idaho",
     "near": false,
-    "s3": 8.4,
-    "s7": 20.9,
-    "max7": 30.2,
+    "s3": 9.6,
+    "s7": 16.7,
+    "max7": 22.7,
     "days": [
      {
       "date": "2026-12-28",
@@ -102,32 +73,73 @@
      },
      {
       "date": "2026-12-29",
-      "snow": 0.4
+      "snow": 0.6
      },
      {
       "date": "2026-12-30",
-      "snow": 8.5
+      "snow": 7.0
      },
      {
       "date": "2026-12-31",
-      "snow": 5.2
+      "snow": 3.8
      },
      {
       "date": "2027-01-01",
-      "snow": 2.4
+      "snow": 1.0
      },
      {
       "date": "2027-01-02",
-      "snow": 2.1
+      "snow": 1.6
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.4
+     }
+    ]
+   },
+   {
+    "name": "Boise Mountains",
+    "near": false,
+    "s3": 8.6,
+    "s7": 16.3,
+    "max7": 27.3,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.5
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 5.7
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 4.7
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 1.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 2.5
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.3
      }
     ]
    },
    {
     "name": "West Yellowstone & Island Park",
     "near": false,
-    "s3": 3.6,
-    "s7": 12.2,
-    "max7": 21.2,
+    "s3": 7.1,
+    "s7": 11.9,
+    "max7": 22.4,
     "days": [
      {
       "date": "2026-12-28",
@@ -139,94 +151,291 @@
      },
      {
       "date": "2026-12-30",
+      "snow": 4.8
+     },
+     {
+      "date": "2026-12-31",
       "snow": 3.9
      },
      {
-      "date": "2026-12-31",
-      "snow": 5.7
-     },
-     {
       "date": "2027-01-01",
-      "snow": 2.3
+      "snow": 1.8
      },
      {
       "date": "2027-01-02",
-      "snow": 1.2
-     }
-    ]
-   },
-   {
-    "name": "South Hills & Owyhee",
-    "near": false,
-    "s3": 0.8,
-    "s7": 9.0,
-    "max7": 10.8,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.8
-     },
-     {
-      "date": "2026-12-31",
       "snow": 1.4
      },
      {
-      "date": "2027-01-01",
-      "snow": 2.0
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 4.5
-     }
-    ]
-   },
-   {
-    "name": "Southeast Idaho",
-    "near": false,
-    "s3": 2.7,
-    "s7": 8.8,
-    "max7": 22.9,
-    "days": [
-     {
-      "date": "2026-12-28",
+      "date": "2027-01-03",
       "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 2.8
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 2.5
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.9
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 3.1
      }
     ]
    },
    {
     "name": "Salmon & Lemhi",
     "near": false,
-    "s3": 1.4,
-    "s7": 7.1,
-    "max7": 29.6,
+    "s3": 4.8,
+    "s7": 10.8,
+    "max7": 26.7,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 3.6
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 3.5
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 1.1
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.6
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "South Hills & Owyhee",
+    "near": false,
+    "s3": 3.3,
+    "s7": 9.7,
+    "max7": 9.9,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.1
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 1.8
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 1.7
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.6
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 4.3
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Southeast Idaho",
+    "near": false,
+    "s3": 4.3,
+    "s7": 8.8,
+    "max7": 17.9,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 3.0
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 2.1
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.3
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 2.8
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.5
+     }
+    ]
+   },
+   {
+    "name": "Beaverhead & Pioneers",
+    "near": false,
+    "s3": 2.4,
+    "s7": 4.0,
+    "max7": 6.4,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 1.7
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.9
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.3
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Absaroka, Beartooth & Cooke City",
+    "near": false,
+    "s3": 2.0,
+    "s7": 3.4,
+    "max7": 5.5,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 1.1
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 1.0
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.2
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.2
+     }
+    ]
+   },
+   {
+    "name": "Bitterroot & Lolo",
+    "near": true,
+    "s3": 1.6,
+    "s7": 2.9,
+    "max7": 3.9,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.9
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.6
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.4
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Bridger, Gallatin & Madison",
+    "near": false,
+    "s3": 1.3,
+    "s7": 2.9,
+    "max7": 10.5,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.6
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.5
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.6
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.1
+     }
+    ]
+   },
+   {
+    "name": "Idaho Panhandle & Cabinets",
+    "near": true,
+    "s3": 1.6,
+    "s7": 2.2,
+    "max7": 4.7,
     "days": [
      {
       "date": "2026-12-28",
@@ -242,57 +451,28 @@
      },
      {
       "date": "2026-12-31",
-      "snow": 2.4
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 1.2
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 1.6
-     }
-    ]
-   },
-   {
-    "name": "Beaverhead & Pioneers",
-    "near": false,
-    "s3": 0.3,
-    "s7": 2.8,
-    "max7": 6.1,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.4
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 1.8
-     },
-     {
-      "date": "2027-01-01",
       "snow": 0.6
      },
      {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
       "date": "2027-01-02",
-      "snow": 0.2
+      "snow": 0.1
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
      }
     ]
    },
    {
     "name": "Silver Valley, St. Joe & Clearwater",
     "near": true,
-    "s3": 0.5,
-    "s7": 2.5,
-    "max7": 7.1,
+    "s3": 0.9,
+    "s7": 1.9,
+    "max7": 4.2,
     "days": [
      {
       "date": "2026-12-28",
@@ -304,60 +484,105 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.5
+      "snow": 0.7
      },
      {
       "date": "2026-12-31",
-      "snow": 0.6
+      "snow": 0.2
      },
      {
       "date": "2027-01-01",
-      "snow": 0.1
+      "snow": 0.0
      },
      {
       "date": "2027-01-02",
-      "snow": 1.1
-     }
-    ]
-   },
-   {
-    "name": "Idaho Panhandle & Cabinets",
-    "near": true,
-    "s3": 0.8,
-    "s7": 2.4,
-    "max7": 8.1,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
       "snow": 0.8
      },
      {
-      "date": "2026-12-31",
-      "snow": 0.9
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.1
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.1
+      "date": "2027-01-03",
+      "snow": 0.0
      }
     ]
    },
    {
-    "name": "Bitterroot & Lolo",
+    "name": "Pintlers, Flints & Butte",
     "near": true,
-    "s3": 0.0,
-    "s7": 1.1,
+    "s3": 0.5,
+    "s7": 1.6,
+    "max7": 3.5,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.2
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.3
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.9
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Missoula, Seeley & Blackfoot",
+    "near": true,
+    "s3": 0.8,
+    "s7": 1.5,
+    "max7": 2.6,
+    "days": [
+     {
+      "date": "2026-12-28",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.2
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.4
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.9
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Flathead, Glacier & Swan",
+    "near": true,
+    "s3": 0.8,
+    "s7": 1.4,
     "max7": 2.2,
     "days": [
      {
@@ -370,126 +595,31 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.1
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.9
-     }
-    ]
-   },
-   {
-    "name": "Absaroka, Beartooth & Cooke City",
-    "near": false,
-    "s3": 0.0,
-    "s7": 1.1,
-    "max7": 1.6,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-02",
       "snow": 0.5
-     }
-    ]
-   },
-   {
-    "name": "Bridger, Gallatin & Madison",
-    "near": false,
-    "s3": 0.1,
-    "s7": 1.0,
-    "max7": 9.1,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.1
      },
      {
       "date": "2026-12-31",
+      "snow": 0.2
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-02",
       "snow": 0.4
      },
      {
-      "date": "2027-01-01",
-      "snow": 0.3
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.2
+      "date": "2027-01-03",
+      "snow": 0.0
      }
     ]
    },
    {
-    "name": "Missoula, Seeley & Blackfoot",
-    "near": true,
-    "s3": 0.1,
-    "s7": 0.5,
-    "max7": 1.4,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.1
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.1
-     }
-    ]
-   },
-   {
-    "name": "Pintlers, Flints & Butte",
-    "near": true,
-    "s3": 0.0,
-    "s7": 0.5,
+    "name": "Rocky Mountain Front",
+    "near": false,
+    "s3": 0.2,
+    "s7": 0.8,
     "max7": 1.0,
     "days": [
      {
@@ -502,40 +632,7 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.5
-     }
-    ]
-   },
-   {
-    "name": "Rocky Mountain Front",
-    "near": false,
-    "s3": 0.0,
-    "s7": 0.2,
-    "max7": 0.4,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0
+      "snow": 0.1
      },
      {
       "date": "2026-12-31",
@@ -547,39 +644,10 @@
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0
-     }
-    ]
-   },
-   {
-    "name": "Flathead, Glacier & Swan",
-    "near": true,
-    "s3": 0.0,
-    "s7": 0.1,
-    "max7": 1.3,
-    "days": [
-     {
-      "date": "2026-12-28",
-      "snow": 0.0
+      "snow": 0.6
      },
      {
-      "date": "2026-12-29",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "snow": 0.0
      }
     ]
@@ -588,8 +656,8 @@
     "name": "Central Montana Ranges",
     "near": false,
     "s3": 0.0,
-    "s7": 0.0,
-    "max7": 0.6,
+    "s7": 0.5,
+    "max7": 1.8,
     "days": [
      {
       "date": "2026-12-28",
@@ -613,6 +681,10 @@
      },
      {
       "date": "2027-01-02",
+      "snow": 0.4
+     },
+     {
+      "date": "2027-01-03",
       "snow": 0.0
      }
     ]
@@ -650,8 +722,8 @@
      "depth": 41.0,
      "swe": 10.6,
      "sweNew": null,
-     "temp": 20.3,
-     "observed": "2026-12-28 06:00",
+     "temp": 22.1,
+     "observed": "2026-12-28 09:00",
      "median": "88%"
     },
     "next48": {
@@ -682,15 +754,9 @@
     "away": 1.4,
     "elev": 5482,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.9,
+    "s72": 0.4,
+    "s7": 1.4,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 21
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -705,13 +771,13 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 32,
       "lo": 25
      },
      {
       "date": "2026-12-31",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 32,
       "lo": 23
      },
@@ -719,13 +785,19 @@
       "date": "2027-01-01",
       "snow": 0.0,
       "hi": 33,
-      "lo": 24
+      "lo": 27
      },
      {
       "date": "2027-01-02",
-      "snow": 0.9,
+      "snow": 1.0,
       "hi": 31,
-      "lo": 25
+      "lo": 26
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 29,
+      "lo": 23
      }
     ]
    },
@@ -733,15 +805,15 @@
     "name": "Stuart Mountain",
     "away": 4.0,
     "depth": 41,
-    "d24": -1,
-    "swe": 10.5,
-    "sweMed": 12.0,
-    "date": "2026-12-26"
+    "d24": 0,
+    "swe": 10.6,
+    "sweMed": 12.1,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Rattlesnake",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
@@ -774,8 +846,8 @@
      "depth": 37.0,
      "swe": 7.9,
      "sweNew": null,
-     "temp": 15.8,
-     "observed": "2026-12-28 06:00",
+     "temp": 19.0,
+     "observed": "2026-12-28 09:00",
      "median": "91%"
     },
     "next48": {
@@ -806,15 +878,9 @@
     "away": 0.9,
     "elev": 6699,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.4,
+    "s72": 0.4,
+    "s7": 2.0,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 23,
-      "lo": 12
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -829,38 +895,44 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 32,
       "lo": 21
      },
      {
       "date": "2026-12-31",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 32,
       "lo": 21
      },
      {
       "date": "2027-01-01",
       "snow": 0.0,
-      "hi": 34,
-      "lo": 23
+      "hi": 35,
+      "lo": 26
      },
      {
       "date": "2027-01-02",
-      "snow": 0.4,
+      "snow": 1.6,
       "hi": 31,
       "lo": 23
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 30,
+      "lo": 20
      }
     ]
    },
    "snotel": {
     "name": "Warm Springs",
     "away": 4.0,
-    "depth": 36,
-    "d24": 0,
-    "swe": 7.8,
-    "sweMed": 8.6,
-    "date": "2026-12-26"
+    "depth": 37,
+    "d24": 1,
+    "swe": 7.9,
+    "sweMed": 8.7,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -894,21 +966,21 @@
      "depth": 40.0,
      "swe": 8.8,
      "sweNew": null,
-     "temp": 14.5,
-     "observed": "2026-12-28 06:00",
+     "temp": 15.8,
+     "observed": "2026-12-28 09:00",
      "median": "85%"
     },
     "next48": {
-     "snow": 3.4,
-     "water": 0.29,
-     "hi": 28.0,
-     "lo": 14.0,
-     "chance": 57.0,
-     "level": 2336.0,
-     "windMin": 1.0,
-     "windMax": 11.0,
-     "gust": 24.0,
-     "words": "Partly Sunny, Mostly Cloudy, Mostly Sunny",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 3.5,
      "weekMax": 7.2
     }
@@ -926,15 +998,9 @@
     "away": 1.3,
     "elev": 6598,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.8,
+    "s72": 2.0,
+    "s7": 3.4,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 22,
-      "lo": 12
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -949,13 +1015,13 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 1.3,
       "hi": 29,
       "lo": 20
      },
      {
       "date": "2026-12-31",
-      "snow": 0.0,
+      "snow": 0.8,
       "hi": 30,
       "lo": 20
      },
@@ -967,25 +1033,31 @@
      },
      {
       "date": "2027-01-02",
-      "snow": 0.8,
+      "snow": 1.3,
       "hi": 29,
-      "lo": 22
+      "lo": 21
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 26,
+      "lo": 17
      }
     ]
    },
    "snotel": {
     "name": "Saddle Mtn",
     "away": 0.2,
-    "depth": 40,
-    "d24": 0,
-    "swe": 8.6,
-    "sweMed": 10.2,
-    "date": "2026-12-26"
+    "depth": 41,
+    "d24": 1,
+    "swe": 8.8,
+    "sweMed": 10.4,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Bitterroot",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
@@ -1018,21 +1090,21 @@
      "depth": 42.0,
      "swe": 9.6,
      "sweNew": null,
-     "temp": 19.6,
-     "observed": "2026-12-28 06:00",
+     "temp": 18.9,
+     "observed": "2026-12-28 09:00",
      "median": "113%"
     },
     "next48": {
-     "snow": 2.6,
-     "water": 0.4,
+     "snow": 0.7,
+     "water": 0.15,
      "hi": 40.0,
      "lo": 24.0,
-     "chance": 69.0,
-     "level": 2126.0,
+     "chance": 85.0,
+     "level": 2022.0,
      "windMin": 1.0,
-     "windMax": 11.0,
-     "gust": 18.0,
-     "words": "Mostly Cloudy, Partly Sunny, Mostly Cloudy then Light Snow Likely",
+     "windMax": 10.0,
+     "gust": 17.0,
+     "words": "Partly Sunny, Mostly Cloudy, Mostly Sunny",
      "weekMin": 2.2,
      "weekMax": 5.2
     }
@@ -1050,61 +1122,61 @@
     "away": 0.5,
     "elev": 4055,
     "s24": 0.0,
-    "s72": 0.5,
-    "s7": 2.4,
+    "s72": 0.3,
+    "s7": 0.6,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 30,
-      "lo": 22
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
-      "hi": 34,
-      "lo": 20
+      "hi": 35,
+      "lo": 19
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 34,
+      "hi": 35,
       "lo": 23
      },
      {
       "date": "2026-12-30",
-      "snow": 0.6,
-      "hi": 33,
-      "lo": 26
+      "snow": 0.2,
+      "hi": 34,
+      "lo": 27
      },
      {
       "date": "2026-12-31",
-      "snow": 1.4,
+      "snow": 0.1,
       "hi": 32,
-      "lo": 27
+      "lo": 25
      },
      {
       "date": "2027-01-01",
-      "snow": 0.3,
-      "hi": 32,
-      "lo": 27
+      "snow": 0.0,
+      "hi": 31,
+      "lo": 22
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 29,
+      "snow": 0.2,
+      "hi": 30,
       "lo": 25
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 30,
+      "lo": 23
      }
     ]
    },
    "snotel": {
     "name": "Lookout",
     "away": 0.3,
-    "depth": 44,
-    "d24": 1,
-    "swe": 9.4,
-    "sweMed": 8.4,
-    "date": "2026-12-26"
+    "depth": 43,
+    "d24": -1,
+    "swe": 9.6,
+    "sweMed": 8.5,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
@@ -1123,9 +1195,9 @@
     "snow_overnight": null,
     "base_depth": null,
     "summit_depth": 27.0,
-    "temp_base": 23.0,
+    "temp_base": 26.0,
     "temp_summit": null,
-    "wind_speed": 11.0,
+    "wind_speed": 37.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1142,8 +1214,8 @@
      "depth": 22.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 22.1,
-     "observed": "2026-12-28 05:00",
+     "temp": 21.6,
+     "observed": "2026-12-28 08:00",
      "median": "107%"
     },
     "next48": {
@@ -1174,15 +1246,9 @@
     "away": 2.0,
     "elev": 5000,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.0,
+    "s72": 0.2,
+    "s7": 0.4,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 26,
-      "lo": 18
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -1197,7 +1263,7 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 27,
       "lo": 19
      },
@@ -1211,13 +1277,19 @@
       "date": "2027-01-01",
       "snow": 0.0,
       "hi": 28,
-      "lo": 21
+      "lo": 22
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 27,
       "lo": 22
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 25,
+      "lo": 21
      }
     ]
    },
@@ -1225,10 +1297,10 @@
     "name": "Blacktail Mtn",
     "away": 2.0,
     "depth": 22,
-    "d24": -1,
+    "d24": 0,
     "swe": 4.9,
-    "sweMed": 4.2,
-    "date": "2026-12-26"
+    "sweMed": 4.6,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -1237,10 +1309,10 @@
    "miles": 127,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 2.0,
+    "snow_24h_base": null,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 2.0,
+    "snow_overnight": null,
     "base_depth": 12.0,
     "summit_depth": 20.0,
     "temp_base": null,
@@ -1249,9 +1321,9 @@
     "lifts_open": "3 of 6",
     "runs_open": "93 of 100",
     "conditions_surface": null,
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "comments": null,
-    "new24": 2.0,
+    "new24": null,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1262,21 +1334,21 @@
      "depth": 27.0,
      "swe": 6.0,
      "sweNew": null,
-     "temp": 20.7,
-     "observed": "2026-12-28 06:00",
+     "temp": 22.3,
+     "observed": "2026-12-28 09:00",
      "median": "109%"
     },
     "next48": {
-     "snow": 0.6,
-     "water": 0.06,
-     "hi": 31.0,
-     "lo": 16.0,
-     "chance": 31.0,
-     "level": 2388.0,
-     "windMin": 2.0,
-     "windMax": 14.0,
-     "gust": 19.0,
-     "words": "Partly Sunny, Mostly Cloudy, Mostly Clear",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 1.8,
      "weekMax": 3.8
     }
@@ -1286,7 +1358,7 @@
     null,
     null,
     2.0,
-    2.0
+    null
    ],
    "modeled": 11,
    "forecast": {
@@ -1294,61 +1366,61 @@
     "away": 0.8,
     "elev": 6463,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.3,
+    "s72": 0.2,
+    "s7": 0.6,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 25,
-      "lo": 17
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
-      "hi": 27,
+      "hi": 28,
       "lo": 16
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 30,
-      "lo": 19
+      "hi": 31,
+      "lo": 20
      },
      {
       "date": "2026-12-30",
       "snow": 0.0,
       "hi": 29,
-      "lo": 17
+      "lo": 18
      },
      {
       "date": "2026-12-31",
       "snow": 0.2,
-      "hi": 31,
-      "lo": 24
+      "hi": 30,
+      "lo": 21
      },
      {
       "date": "2027-01-01",
-      "snow": 0.1,
+      "snow": 0.0,
       "hi": 30,
-      "lo": 25
+      "lo": 24
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
+      "snow": 0.4,
       "hi": 28,
-      "lo": 22
+      "lo": 23
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 25,
+      "lo": 19
      }
     ]
    },
    "snotel": {
     "name": "Nevada Ridge",
     "away": 10.7,
-    "depth": 27,
-    "d24": 0,
-    "swe": 5.9,
-    "sweMed": 5.4,
-    "date": "2026-12-26"
+    "depth": 28,
+    "d24": 1,
+    "swe": 6.0,
+    "sweMed": 5.5,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -1366,8 +1438,8 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "7",
-    "runs_open": "81",
+    "lifts_open": "3",
+    "runs_open": "21",
     "conditions_surface": "Machine Groomed",
     "last_updated": "2026-12-28 06:21 AM",
     "comments": "12/28/26 05:10 AM Blue skies and early season turns are calling! It's a beautiful day to enjoy Silver Mountain. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, but operations may change depending on conditions. Grab your gear, soak up the sunshine, and come enjoy a day on the slopes! Events Live music at Noah's every Saturday starting Dec. 19, and New Year's Eve celebrations on Dec. 31. Visit https://www.silvermt.com/events/calendar for event details and times!",
@@ -1384,20 +1456,20 @@
      "swe": 10.0,
      "sweNew": null,
      "temp": null,
-     "observed": "2026-12-28 06:00",
+     "observed": "2026-12-28 09:00",
      "median": "152%"
     },
     "next48": {
-     "snow": 2.2,
-     "water": 0.34,
+     "snow": 1.1,
+     "water": 0.18,
      "hi": 39.0,
      "lo": 21.0,
-     "chance": 69.0,
-     "level": 2100.0,
+     "chance": 81.0,
+     "level": 2230.0,
      "windMin": 2.0,
      "windMax": 12.0,
      "gust": 20.0,
-     "words": "Mostly Cloudy, Partly Sunny, Light Snow Likely",
+     "words": "Mostly Sunny, Mostly Cloudy, Chance Light Snow",
      "weekMin": 3.0,
      "weekMax": 6.5
     }
@@ -1409,67 +1481,67 @@
     3.5,
     0.5
    ],
-   "modeled": 25,
+   "modeled": 24,
    "forecast": {
     "point": "Silver Mountain",
     "away": 0.3,
     "elev": 4226,
     "s24": 0.0,
-    "s72": 0.4,
-    "s7": 1.4,
+    "s72": 0.3,
+    "s7": 0.8,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 33,
-      "lo": 23
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
-      "hi": 38,
+      "hi": 39,
       "lo": 21
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 37,
+      "hi": 39,
       "lo": 24
      },
      {
       "date": "2026-12-30",
-      "snow": 0.5,
-      "hi": 36,
+      "snow": 0.2,
+      "hi": 38,
       "lo": 30
      },
      {
       "date": "2026-12-31",
-      "snow": 0.7,
+      "snow": 0.1,
       "hi": 35,
-      "lo": 29
+      "lo": 26
      },
      {
       "date": "2027-01-01",
-      "snow": 0.2,
+      "snow": 0.0,
       "hi": 35,
-      "lo": 27
+      "lo": 23
      },
      {
       "date": "2027-01-02",
+      "snow": 0.4,
+      "hi": 31,
+      "lo": 27
+     },
+     {
+      "date": "2027-01-03",
       "snow": 0.0,
-      "hi": 30,
-      "lo": 25
+      "hi": 32,
+      "lo": 24
      }
     ]
    },
    "snotel": {
     "name": "Sunset",
     "away": 14.3,
-    "depth": 38,
-    "d24": -2,
-    "swe": 9.9,
-    "sweMed": 6.5,
-    "date": "2026-12-26"
+    "depth": 46,
+    "d24": 1,
+    "swe": 10.0,
+    "sweMed": 6.6,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
@@ -1507,21 +1579,21 @@
      "depth": 23.0,
      "swe": 4.7,
      "sweNew": null,
-     "temp": 16.0,
-     "observed": "2026-12-28 06:00",
+     "temp": 12.2,
+     "observed": "2026-12-28 09:00",
      "median": "84%"
     },
     "next48": {
-     "snow": 0.8,
-     "water": 0.1,
-     "hi": 28.0,
-     "lo": 15.0,
-     "chance": 34.0,
-     "level": 2389.0,
-     "windMin": 1.0,
-     "windMax": 6.0,
-     "gust": 12.0,
-     "words": "Areas Of Freezing Fog then Widespread Frost, Widespread Frost then Areas Of Freezing Fog, Widespread Frost",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 1.0,
      "weekMax": 2.0
     }
@@ -1533,21 +1605,15 @@
     0.0,
     0.0
    ],
-   "modeled": 21,
+   "modeled": 20,
    "forecast": {
     "point": "Whitefish Mountain",
     "away": 1.5,
     "elev": 5200,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.0,
+    "s72": 0.5,
+    "s7": 0.8,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 20
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -1562,7 +1628,7 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.5,
       "hi": 28,
       "lo": 19
      },
@@ -1580,20 +1646,26 @@
      },
      {
       "date": "2027-01-02",
+      "snow": 0.3,
+      "hi": 27,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-03",
       "snow": 0.0,
-      "hi": 28,
-      "lo": 23
+      "hi": 25,
+      "lo": 22
      }
     ]
    },
    "snotel": {
     "name": "Emery Creek",
     "away": 19.1,
-    "depth": 24,
-    "d24": 0,
+    "depth": 23,
+    "d24": -1,
     "swe": 4.8,
-    "sweMed": 5.4,
-    "date": "2026-12-26"
+    "sweMed": 5.6,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Southern Whitefish Range",
@@ -1612,61 +1684,61 @@
     "away": 9.1,
     "elev": 8406,
     "s24": 0.0,
-    "s72": 0.1,
-    "s7": 2.3,
+    "s72": 1.7,
+    "s7": 3.3,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 19,
-      "lo": 13
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
-      "hi": 24,
+      "hi": 25,
       "lo": 13
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 24,
+      "hi": 25,
       "lo": 16
      },
      {
       "date": "2026-12-30",
-      "snow": 0.2,
+      "snow": 1.0,
       "hi": 24,
       "lo": 15
      },
      {
       "date": "2026-12-31",
-      "snow": 1.4,
-      "hi": 28,
-      "lo": 22
+      "snow": 0.8,
+      "hi": 26,
+      "lo": 18
      },
      {
       "date": "2027-01-01",
-      "snow": 0.7,
+      "snow": 0.0,
       "hi": 28,
-      "lo": 25
+      "lo": 23
      },
      {
       "date": "2027-01-02",
-      "snow": 0.1,
-      "hi": 26,
-      "lo": 19
+      "snow": 1.5,
+      "hi": 27,
+      "lo": 20
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 23,
+      "lo": 17
      }
     ]
    },
    "snotel": {
     "name": "Mule Creek",
     "away": 9.1,
-    "depth": 33,
-    "d24": -1,
-    "swe": 7.5,
-    "sweMed": 6.5,
-    "date": "2026-12-26"
+    "depth": 34,
+    "d24": 1,
+    "swe": 7.6,
+    "sweMed": 6.6,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -1675,21 +1747,21 @@
    "miles": 196,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": null,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
     "snow_overnight": null,
     "base_depth": 36.0,
-    "summit_depth": 40.0,
+    "summit_depth": 38.0,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "2 of 2",
     "runs_open": "42",
     "conditions_surface": "Powder & groomed",
-    "last_updated": "2026-12-27 06:27 AM",
-    "comments": "I am out grooming this morning, and the first passes I made are already covered in new snow. The covered corduroy effect. It makes us all look like heros! Get up here and enjoy another beautiful day in the mountains!",
-    "new24": null,
+    "last_updated": "2026-12-28 07:02 AM",
+    "comments": "It is going to be a beautiful day, with the sun coming out. Nice temps and no wind! This is the sweet spot for bringing the family and learning to ski!",
+    "new24": 1.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1700,8 +1772,8 @@
      "depth": 33.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 23.4,
-     "observed": "2026-12-28 06:00",
+     "temp": 21.7,
+     "observed": "2026-12-28 09:00",
      "median": "108%"
     },
     "next48": {
@@ -1710,11 +1782,11 @@
      "hi": 37.0,
      "lo": 21.0,
      "chance": 26.0,
-     "level": 2257.0,
+     "level": 2231.0,
      "windMin": 2.0,
      "windMax": 11.0,
-     "gust": 28.0,
-     "words": "Partly Sunny, Mostly Cloudy, Partly Cloudy",
+     "gust": 18.0,
+     "words": "Mostly Cloudy, Partly Cloudy, Partly Sunny then Slight Chance Light Snow",
      "weekMin": 1.0,
      "weekMax": 2.2
     }
@@ -1724,7 +1796,7 @@
     0.0,
     4.0,
     null,
-    null
+    1.0
    ],
    "modeled": null,
    "forecast": {
@@ -1732,50 +1804,50 @@
     "away": 0.9,
     "elev": 7001,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.2,
+    "s72": 0.3,
+    "s7": 0.8,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 22,
-      "lo": 19
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
       "hi": 34,
-      "lo": 19
+      "lo": 20
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 32,
-      "lo": 21
+      "hi": 33,
+      "lo": 22
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.2,
       "hi": 31,
       "lo": 19
      },
      {
       "date": "2026-12-31",
       "snow": 0.1,
-      "hi": 31,
-      "lo": 24
+      "hi": 29,
+      "lo": 21
      },
      {
       "date": "2027-01-01",
-      "snow": 0.1,
+      "snow": 0.0,
       "hi": 30,
-      "lo": 24
+      "lo": 23
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
+      "snow": 0.5,
       "hi": 27,
       "lo": 22
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 27,
+      "lo": 20
      }
     ]
    },
@@ -1783,10 +1855,10 @@
     "name": "Mount Lockhart",
     "away": 0.9,
     "depth": 33,
-    "d24": -1,
+    "d24": 0,
     "swe": 8.0,
-    "sweMed": 7.4,
-    "date": "2026-12-26"
+    "sweMed": 7.5,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -1801,15 +1873,9 @@
     "away": 9.7,
     "elev": 5554,
     "s24": 0.0,
-    "s72": 0.1,
-    "s7": 0.7,
+    "s72": 1.2,
+    "s7": 1.5,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 25,
-      "lo": 20
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -1824,13 +1890,13 @@
      },
      {
       "date": "2026-12-30",
-      "snow": 0.1,
+      "snow": 0.9,
       "hi": 25,
       "lo": 18
      },
      {
       "date": "2026-12-31",
-      "snow": 0.3,
+      "snow": 0.4,
       "hi": 26,
       "lo": 19
      },
@@ -1838,13 +1904,19 @@
       "date": "2027-01-01",
       "snow": 0.0,
       "hi": 26,
-      "lo": 19
+      "lo": 20
      },
      {
       "date": "2027-01-02",
-      "snow": 0.3,
+      "snow": 0.2,
       "hi": 25,
       "lo": 20
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 24,
+      "lo": 19
      }
     ]
    },
@@ -1852,10 +1924,10 @@
     "name": "Banfield Mountain",
     "away": 9.7,
     "depth": 35,
-    "d24": 1,
+    "d24": 0,
     "swe": 7.6,
-    "sweMed": 6.2,
-    "date": "2026-12-26"
+    "sweMed": 6.3,
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -1890,21 +1962,21 @@
      "depth": 36.0,
      "swe": 8.5,
      "sweNew": null,
-     "temp": 27.9,
-     "observed": "2026-12-28 06:00",
+     "temp": 29.1,
+     "observed": "2026-12-28 09:00",
      "median": "112%"
     },
     "next48": {
-     "snow": 1.7,
-     "water": 0.19,
-     "hi": 34.0,
-     "lo": 17.0,
-     "chance": 43.0,
-     "level": 2415.0,
-     "windMin": 2.0,
-     "windMax": 13.0,
-     "gust": 21.0,
-     "words": "Partly Sunny, Mostly Cloudy, Partly Cloudy",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 0.8,
      "weekMax": 2.2
     }
@@ -1922,15 +1994,9 @@
     "away": 1.2,
     "elev": 6201,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.4,
+    "s72": 0.4,
+    "s7": 1.4,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 29,
-      "lo": 22
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -1940,43 +2006,49 @@
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 38,
-      "lo": 26
+      "hi": 40,
+      "lo": 27
      },
      {
       "date": "2026-12-30",
-      "snow": 0.0,
+      "snow": 0.1,
       "hi": 38,
-      "lo": 24
+      "lo": 23
      },
      {
       "date": "2026-12-31",
-      "snow": 0.2,
-      "hi": 41,
-      "lo": 32
+      "snow": 0.3,
+      "hi": 39,
+      "lo": 28
      },
      {
       "date": "2027-01-01",
-      "snow": 0.2,
+      "snow": 0.0,
       "hi": 40,
-      "lo": 32
+      "lo": 31
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 35,
-      "lo": 28
+      "snow": 0.9,
+      "hi": 36,
+      "lo": 29
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.1,
+      "hi": 32,
+      "lo": 25
      }
     ]
    },
    "snotel": {
     "name": "Sacajawea",
     "away": 4.2,
-    "depth": 22,
-    "d24": 0,
-    "swe": 5.7,
-    "sweMed": 4.8,
-    "date": "2026-12-26"
+    "depth": 25,
+    "d24": 3,
+    "swe": 6.0,
+    "sweMed": 4.9,
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Bridger Range",
@@ -1995,7 +2067,7 @@
     "snow_overnight": 0.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 18.0,
+    "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2014,21 +2086,21 @@
      "depth": 13.0,
      "swe": 2.9,
      "sweNew": null,
-     "temp": 3.2,
-     "observed": "2026-12-28 06:00",
+     "temp": 5.0,
+     "observed": "2026-12-28 09:00",
      "median": "72%"
     },
     "next48": {
      "snow": 0.5,
      "water": 0.05,
      "hi": 35.0,
-     "lo": 17.0,
+     "lo": 18.0,
      "chance": 35.0,
-     "level": 2231.0,
+     "level": 2283.0,
      "windMin": 5.0,
-     "windMax": 21.0,
-     "gust": 34.0,
-     "words": "Mostly Sunny, Mostly Cloudy, Partly Cloudy",
+     "windMax": 23.0,
+     "gust": 36.0,
+     "words": "Partly Sunny, Mostly Cloudy",
      "weekMin": 0.5,
      "weekMax": 1.0
     }
@@ -2047,14 +2119,8 @@
     "elev": 7395,
     "s24": 0.0,
     "s72": 0.0,
-    "s7": 0.0,
+    "s7": 0.5,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 20,
-      "lo": 16
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -2064,43 +2130,49 @@
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 31,
-      "lo": 20
+      "hi": 33,
+      "lo": 21
      },
      {
       "date": "2026-12-30",
       "snow": 0.0,
       "hi": 28,
-      "lo": 17
+      "lo": 18
      },
      {
       "date": "2026-12-31",
       "snow": 0.0,
-      "hi": 32,
-      "lo": 24
+      "hi": 30,
+      "lo": 20
      },
      {
       "date": "2027-01-01",
       "snow": 0.0,
       "hi": 32,
-      "lo": 25
+      "lo": 23
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 29,
+      "snow": 0.5,
+      "hi": 30,
       "lo": 20
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 24,
+      "lo": 17
      }
     ]
    },
    "snotel": {
     "name": "Deadman Creek",
     "away": 3.6,
-    "depth": 12,
-    "d24": -1,
+    "depth": 13,
+    "d24": 1,
     "swe": 2.9,
     "sweMed": 4.0,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
    },
    "avalanche": null
   },
@@ -2121,8 +2193,8 @@
     "lifts_open": "9 of 10",
     "runs_open": "91 of 92",
     "conditions_surface": "Machine Groomed Packed Powder",
-    "last_updated": "2026-12-28 05:36 AM",
-    "comments": "Monday 12/28I have a confession to make. This weekend was a blast! Fresh snow, short lines, and nearly the whole mountain open. My crew and I made the most of it. We rode the edges of Little Blue Ridge Run until our legs gave out, and then we picked Kathy's Yard Sale clean. Everything had to go. So, if those are in your roster of hidden stashes you were saving for today, I've got some bad news. We found them first. Sorry, not sorry!The good news is this mountain is big. We've got 91 of 92 trails and 2,850 acres open, so there's still plenty of soft snow tucked away for anyone willing to…",
+    "last_updated": "2026-12-28 07:33 AM",
+    "comments": "Monday 12/288 a.m. update: The clouds are already clearing out, ahead of schedule, and there's blue sky overhead and a stellar view from top to bottom. It's shaping up to be a gorgeous day on the mountin. Make the most of your holiday break, grab your crew, and come join us. I have a confession to make. This weekend was a blast! Fresh snow, short lines, and nearly the whole mountain open. My crew and I made the most of it. We treated the edges of Little Blue Ridge Run like an all-you-can-eat buffet. We went back for thirds. Then we picked Kathy's Yard Sale clean. Everything had to go. So, if…",
     "new24": 5.0,
     "new48": 9.0,
     "status": "Open",
@@ -2134,21 +2206,21 @@
      "depth": 62.0,
      "swe": 17.0,
      "sweNew": null,
-     "temp": 21.2,
-     "observed": "2026-12-28 06:00",
+     "temp": 21.7,
+     "observed": "2026-12-28 09:00",
      "median": "94%"
     },
     "next48": {
-     "snow": 7.7,
-     "water": 0.8,
+     "snow": 3.8,
+     "water": 0.38,
      "hi": 25.0,
      "lo": 15.0,
-     "chance": 89.0,
-     "level": 2493.0,
+     "chance": 94.0,
+     "level": 2073.0,
      "windMin": 4.0,
-     "windMax": 16.0,
-     "gust": 25.0,
-     "words": "Mostly Cloudy, Mostly Sunny, Light Snow",
+     "windMax": 26.0,
+     "gust": 28.0,
+     "words": "Mostly Sunny, Mostly Cloudy, Partly Sunny",
      "weekMin": 6.0,
      "weekMax": 12.8
     }
@@ -2166,15 +2238,9 @@
     "away": 0.8,
     "elev": 4783,
     "s24": 0.0,
-    "s72": 2.5,
-    "s7": 5.4,
+    "s72": 2.3,
+    "s7": 3.0,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 26,
-      "lo": 21
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -2183,49 +2249,55 @@
      },
      {
       "date": "2026-12-29",
-      "snow": 0.2,
-      "hi": 28,
+      "snow": 0.1,
+      "hi": 29,
       "lo": 18
      },
      {
       "date": "2026-12-30",
-      "snow": 2.5,
-      "hi": 27,
-      "lo": 22
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 1.8,
+      "snow": 2.1,
       "hi": 28,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.6,
-      "hi": 27,
       "lo": 23
      },
      {
-      "date": "2027-01-02",
-      "snow": 0.3,
-      "hi": 26,
+      "date": "2026-12-31",
+      "snow": 0.5,
+      "hi": 27,
       "lo": 22
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0,
+      "hi": 27,
+      "lo": 20
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.0,
+      "hi": 26,
+      "lo": 23
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.0,
+      "hi": 26,
+      "lo": 21
      }
     ]
    },
    "snotel": {
     "name": "Schweitzer Basin",
     "away": 0.4,
-    "depth": 64,
-    "d24": 5,
-    "swe": 16.8,
+    "depth": 63,
+    "d24": -1,
+    "swe": 17.0,
     "sweMed": 18.0,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Selkirk Mountains",
-    "danger": "considerable",
-    "level": 3
+    "danger": "moderate",
+    "level": 2
    }
   },
   {
@@ -2242,11 +2314,11 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": null,
+    "lifts_open": "9",
     "runs_open": "57",
     "conditions_surface": null,
-    "last_updated": "2026-12-28 06:46 AM",
-    "comments": "Sunday December 27th, 2026 The Bear Rail Park is now open with 5 features! HAPPY HOLIDAYS, EVERYONE! 9:10 am UPDATE: Good news! Clear skies this morning mean we can get the helicopter up to complete heli-bombing on the Headwall, with the hopes of opening up more terrain! While the helicopter is flying, there will be a delay on the Timber, White Pass, Bear and Boomerang chairs. We're aiming for a 10:30 am opening for these lifts and will keep you updated if anything changes. 8:30 am UPDATE: The s",
+    "last_updated": "2026-12-28 10:31 AM",
+    "comments": "Monday December 28th, 2026 HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! The storms keep rolling in, and the skiing and riding is awesome. We know everyone's excited about the new snow! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with care. We will keep you updated here on the Snow Report and via social media as lifts and terrain opens for the day. Guest Services is ope",
     "new24": 0.0,
     "new48": 3.5,
     "status": "Open",
@@ -2281,7 +2353,7 @@
    "miles": 242,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 2.0,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": null,
     "snow_48h_base": 5.0,
     "snow_overnight": 0.0,
@@ -2290,12 +2362,12 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "0 of 40",
+    "lifts_open": "34 of 40",
     "runs_open": "266 of 318",
     "conditions_surface": null,
-    "last_updated": "2026-12-28 06:33 AM",
-    "comments": "Sunday, December 27th, 6:50am. Good morning Big Sky, this is Solomon with your daily conditions report. We got an unexpected snow over night that is continuing this morning. This brought in around 3\" of new powder for us to enjoy today. It is expected to taper off throughout the day with hopes of the sun peaking out in the early afternoon. Temperatures are supposed to stay steady between 23°F and 28°F at base, with a mid mountain high of 18°F. Wind speed is expected to stay low throughout the day. No Sunday scaries around here. Just good snow, a DJ at the Iglu and in the plaza and a few more…",
-    "new24": 2.0,
+    "last_updated": "2026-12-28 09:30 AM",
+    "comments": "Monday, December 28th, 6:50am. Good morning Big Sky, this is Emmi with your daily conditions report. We can expect partly sunny skies today accompanied with all the fun, fresh snow we got yesterday. Mountain Village is currently 16°F with a forecasted high of 37°F, mid mountain will reach a high of 34°F, and the summit of Lone Mountain is 14°F with a daytime high of 27°F. With warmer temps and sunshine, it's looking like a terrific day to hit the slopes! Start the week the right way: boots buckled and lifts spinning. Work can wait! As always remember to check the Big Sky app for lift and…",
+    "new24": 1.0,
     "new48": 5.0,
     "status": "Open",
     "station": {
@@ -2306,21 +2378,21 @@
      "depth": 31.0,
      "swe": 7.1,
      "sweNew": null,
-     "temp": 17.1,
-     "observed": "2026-12-28 06:00",
+     "temp": 13.8,
+     "observed": "2026-12-28 09:00",
      "median": "97%"
     },
     "next48": {
-     "snow": 3.8,
-     "water": 0.34,
-     "hi": 25.0,
-     "lo": 10.0,
-     "chance": 57.0,
-     "level": 2336.0,
-     "windMin": 2.0,
-     "windMax": 23.0,
-     "gust": 34.0,
-     "words": "Partly Sunny, Mostly Cloudy, Partly Cloudy",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 3.2,
      "weekMax": 6.5
     }
@@ -2330,7 +2402,7 @@
     4.0,
     6.0,
     5.0,
-    2.0
+    1.0
    ],
    "modeled": 18,
    "forecast": {
@@ -2338,15 +2410,9 @@
     "away": 1.9,
     "elev": 7917,
     "s24": 0.0,
-    "s72": 0.1,
-    "s7": 2.6,
+    "s72": 1.7,
+    "s7": 4.5,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 23,
-      "lo": 13
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
@@ -2356,43 +2422,49 @@
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 30,
+      "hi": 32,
       "lo": 20
      },
      {
       "date": "2026-12-30",
-      "snow": 0.1,
+      "snow": 1.0,
       "hi": 29,
-      "lo": 19
+      "lo": 18
      },
      {
       "date": "2026-12-31",
-      "snow": 1.1,
-      "hi": 33,
-      "lo": 27
+      "snow": 0.8,
+      "hi": 32,
+      "lo": 24
      },
      {
       "date": "2027-01-01",
-      "snow": 0.7,
+      "snow": 0.0,
       "hi": 34,
-      "lo": 28
+      "lo": 27
      },
      {
       "date": "2027-01-02",
-      "snow": 0.4,
+      "snow": 2.6,
       "hi": 30,
-      "lo": 24
+      "lo": 25
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.2,
+      "hi": 27,
+      "lo": 19
      }
     ]
    },
    "snotel": {
     "name": "Lone Mountain",
     "away": 0.8,
-    "depth": 30,
-    "d24": -2,
-    "swe": 6.9,
+    "depth": 31,
+    "d24": 1,
+    "swe": 7.1,
     "sweMed": 7.3,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
    },
    "avalanche": {
     "zone": "Northern Madison Range",
@@ -2440,21 +2512,21 @@
      "depth": 14.0,
      "swe": 3.3,
      "sweNew": null,
-     "temp": 25.5,
-     "observed": "2026-12-28 06:00",
+     "temp": 31.6,
+     "observed": "2026-12-28 09:00",
      "median": "53%"
     },
     "next48": {
-     "snow": 0.3,
-     "water": 0.03,
-     "hi": 40.0,
-     "lo": 15.0,
-     "chance": 36.0,
-     "level": 2415.0,
-     "windMin": 2.0,
-     "windMax": 11.0,
-     "gust": 24.0,
-     "words": "Sunny, Mostly Cloudy, Partly Cloudy",
+     "snow": null,
+     "water": null,
+     "hi": null,
+     "lo": null,
+     "chance": null,
+     "level": null,
+     "windMin": null,
+     "windMax": null,
+     "gust": null,
+     "words": null,
      "weekMin": 0.5,
      "weekMax": 1.0
     }
@@ -2473,19 +2545,13 @@
     "elev": 6575,
     "s24": 0.0,
     "s72": 0.0,
-    "s7": 0.2,
+    "s7": 0.3,
     "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 24
-     },
      {
       "date": "2026-12-28",
       "snow": 0.0,
       "hi": 38,
-      "lo": 22
+      "lo": 17
      },
      {
       "date": "2026-12-29",
@@ -2508,14 +2574,20 @@
      {
       "date": "2027-01-01",
       "snow": 0.0,
-      "hi": 40,
-      "lo": 30
+      "hi": 39,
+      "lo": 32
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 36,
-      "lo": 29
+      "snow": 0.2,
+      "hi": 35,
+      "lo": 30
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.1,
+      "hi": 33,
+      "lo": 28
      }
     ]
    },
