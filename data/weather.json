@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-28T13:55:58+00:00",
+ "generated": "2026-12-28T14:02:25+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 14,
+    "temp": 15,
     "text": "Patchy Freezing Fog",
     "rh": 73,
     "wind": 7,
     "gust": 10,
     "dir": "SSE",
-    "time": "2026-12-28T06:00:00-07:00",
+    "time": "2026-12-28T07:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-28T06:00:00-07:00",
-     "temp": 14,
-     "rh": 73,
-     "dir": "SSE",
-     "wind": 7,
-     "gust": 10,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Patchy Freezing Fog",
-     "day": true
-    },
     {
      "t": "2026-12-28T07:00:00-07:00",
      "temp": 15,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Slight Chance Light Snow",
      "day": false
+    },
+    {
+     "t": "2026-12-31T06:00:00-07:00",
+     "temp": 28,
+     "rh": 77,
+     "dir": "S",
+     "wind": 5,
+     "gust": 10,
+     "pop": 15,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Slight Chance Light Snow",
+     "day": true
     }
    ],
    "alerts": []
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-28T06:00:00-07:00",
-     "temp": 21,
-     "rh": 82,
-     "dir": "ESE",
-     "wind": 7,
-     "gust": 10,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Patchy Freezing Fog",
-     "day": true
-    },
     {
      "t": "2026-12-28T07:00:00-07:00",
      "temp": 20,
@@ -2023,6 +2010,19 @@
      "snow": 0.0,
      "text": "Slight Chance Light Snow",
      "day": false
+    },
+    {
+     "t": "2026-12-31T06:00:00-07:00",
+     "temp": 26,
+     "rh": 86,
+     "dir": "SE",
+     "wind": 3,
+     "gust": 6,
+     "pop": 16,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Slight Chance Light Snow",
+     "day": true
     }
    ],
    "alerts": []
