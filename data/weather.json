@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:42:16+00:00",
+ "generated": "2026-12-28T03:44:37+00:00",
  "places": [
   {
    "id": "turah",
@@ -2027,5 +2027,81 @@
    ],
    "alerts": []
   }
- ]
+ ],
+ "discussion": {
+  "issued": "2026-12-27T19:41:00+00:00",
+  "sections": [
+   {
+    "title": "Discussion",
+    "rows": [
+     [
+      "h",
+      "Key messages"
+     ],
+     [
+      "li",
+      "High pressure early this week keeps quiet and stable conditions with cold temperatures in place."
+     ],
+     [
+      "li",
+      "Morning valley freezing fog or low clouds may reduce visibility and create patchy slick conditions."
+     ],
+     [
+      "li",
+      "Storm system under southwest flow to bring mixed precipitation Wednesday onward."
+     ],
+     [
+      "p",
+      "Snow showers are lingering in the terrain under west-northwesterly flow through this afternoon and into the evening producing spotty light accumulation."
+     ],
+     [
+      "p",
+      "An upper-level ridge of high pressure will begin to take hold of the weather through Monday bringing much more stable conditions and little to no chances for precipitation."
+     ],
+     [
+      "p",
+      "Mid-level cloud cover will remain in the forecast creating a tricky overnight low temperature and freezing fog forecast. Breaks in the cloud cover will allow for efficient cooling and fog formation whereas spots that continue to hold dense mid-level clouds will have a harder time cooling off and forming fog. Daytime highs may also be reduced due to prevailing mid-level cloud cover inhibiting daytime insolation."
+     ],
+     [
+      "p",
+      "Overnight into Tuesday, southwest flow aloft begins to increase reinforcing mid-level cloud coverage and kicking off a gradual warming trend through the remainder of the week."
+     ],
+     [
+      "p",
+      "Residual moisture, from landfalling storms along the California coast, begins to surge northeastward into the Northern Rockies by Wednesday increasing our chances for precipitation through the remainder of the week and into next weekend."
+     ],
+     [
+      "p",
+      "The main forecasting challenge Wednesday onward will be precipitation typing depending on where, and how strong, the cold pools remain across the region in specific valley locations. Another challenge will be during the overnight periods where efficient radiational cooling takes hold and allows for temporary cold pools to develop. As we get closer to the upcoming event, high resolution modeling and latest current observations will aid in determining snow vs rain vs freezing rain for specific locations."
+     ],
+     [
+      "p",
+      "The one certainty in this upcoming storm cycle is that the mountains will receive continuous light to moderate snowfall especially above 4,000 to 5,000 feet with elevated south-southwesterly winds of 30 to 45 mph common along ridgetops."
+     ]
+    ]
+   },
+   {
+    "title": "Aviation",
+    "rows": [
+     [
+      "p",
+      "Lingering moisture and orographic lift is leading to obscured terrain and snow showers along the Bitterroot Range into northwest Montana. A ridge of high pressure moving into the region will provide enough stability and drying for showers to mostly come to an end by this evening. The primary forecast challenge tonight is the potential for valley fog and low stratus. While the current TAFs maintain prevailing VFR due to persistent mid and high level clouds and light terrain driven breezes, enough low-level moisture lingers to keep fog development on the radar, particularly if there is enough clearing overnight."
+     ]
+    ]
+   },
+   {
+    "title": "Watches, warnings and advisories",
+    "rows": [
+     [
+      "p",
+      "Montana: None."
+     ],
+     [
+      "p",
+      "Idaho: None."
+     ]
+    ]
+   }
+  ]
+ }
 }
