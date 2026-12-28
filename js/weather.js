@@ -87,7 +87,7 @@ function renderWeather() {
   el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && !talkOpen ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
     '<button data-talk="1"' + (talkOpen ? " aria-current" : "") + ">Discussion</button>" +
     '<div class="wxnow"><div style="text-align:right">' + esc(n.text) + (p.alerts.length ? '<div class="alert">' + esc(p.alerts.map(a => a.event).join(", ")) + "</div>" : "") +
-    '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated))
+    '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(w.generated))).replace("Today", "today") + " " + timeOf(w.generated))
       : n.observed ? "At the airport, " + timeOf(n.time) : "Forecast for this hour") + "</div></div>" +
     wxIcon(n.text, n.isDay) + '<b class="num">' + deg(n.temp) + "</b><div>" + esc(wind) + '<div class="soft">' + (n.rh == null ? "" : "Humidity " + n.rh + "%") + "</div></div></div></div>" +
     (talkOpen ? discussionPanel(w.discussion) : '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");

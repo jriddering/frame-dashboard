@@ -40,6 +40,7 @@ main { flex: 1; position: relative; }
 .temp span { font-size: 28px; font-weight: 500; color: var(--larch); }
 .temp svg { width: 62px; height: 62px; }
 .cond { text-align: right; margin: 6px 0 0 auto; font-size: 20px; max-width: 330px; }
+.cond.tight { margin-top: 0; font-size: 18px; line-height: 1.15; max-width: 356px; }
 .nowcard .days { position: absolute; left: 0; right: 0; bottom: 0; }
 .days { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); padding-top: 12px; }
 .days div { display: flex; flex-direction: column; align-items: center; gap: 2px; }

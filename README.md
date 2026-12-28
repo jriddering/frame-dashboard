@@ -1,7 +1,7 @@
 # Frame Dashboard
 
 A touch dashboard for a wall-mounted 10.1" Onn photo frame (1280x800, Android 13, WebView 106).
-It is a static page on GitHub Pages. A GitHub Action refreshes the data every 30 minutes.
+It is a static page on GitHub Pages. A GitHub Action is scheduled every 15 minutes to refresh the data, but GitHub often skips runs, sometimes for hours.
 
 ## Files you can edit
 
@@ -76,7 +76,8 @@ python -m http.server 8770
 1. Install Fully Kiosk Browser and set its Start URL to `https://jriddering.github.io/frame-dashboard/`.
 2. In Fully: turn on Fullscreen Mode, Keep Screen On and Launch on Boot, and set Screen Orientation to Landscape.
    Allow "Display over other apps" and notifications.
-3. Allow Fully in the frame's own background manager, or it will not start after a restart:
+3. In Frameo, open Settings, Display, Sleep mode and turn the schedule off. It powers the screen down, and a tap cannot wake it.
+4. Allow Fully in the frame's own background manager, or it will not start after a restart:
    `adb shell am start -n com.softwinner.awmanager/.AwManager`
 4. Keep Frameo installed. It manages the Wi-Fi.
 

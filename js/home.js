@@ -15,7 +15,7 @@ function weatherCard() {
     const n = p.now, a = p.alerts[0], today = isoDay(new Date());
     const wind = n.wind == null ? "" : n.wind < 3 ? ", calm" : ", wind " + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
     const old = hoursOld(w.generated) > 3;
-    const note = old ? "Last updated " + weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated)
+    const note = old ? "Last updated " + weekday(isoDay(new Date(w.generated))).replace("Today", "today") + " " + timeOf(w.generated)
       : n.observed ? "Measured at the airport, " + timeOf(n.time) : "Forecast for this hour";
     return '<div class="place' + (i === placePick ? " on" : "") + '"><div class="temp num"><span>' + esc(p.name) + "</span>" + wxIcon(n.text, n.isDay) + deg(n.temp) +
       '</div><div class="cond">' + esc(n.text + wind) + (a ? '<div class="alert">' + esc(a.event) + (p.alerts.length > 1 ? " +" + (p.alerts.length - 1) : "") + "</div>"
@@ -123,6 +123,7 @@ function eventsCard() {
 function renderHome() {
   $("home").innerHTML = '<div class="col">' + weatherCard() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
   tickClock();
+  document.querySelectorAll("#home .cond").forEach(el => el.classList.toggle("tight", el.offsetHeight > 56));      // three lines would cross the forecast row
   const p = document.querySelector(".pheno p");          // long notes step down a little so the bird keeps its space
   for (let size = 20; size >= 17 && p.offsetHeight > 170; size--) p.style.fontSize = size + "px";
 }

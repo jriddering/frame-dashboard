@@ -3,7 +3,7 @@ name: Update and publish
 
 on:
   schedule:
-    - cron: "11,41 * * * *"     # every 30 minutes (GitHub may start it late)
+    - cron: "4,19,34,49 * * * *"     # asks for every 15 minutes; GitHub skips many of these, sometimes for hours
   push:
     branches: [main]
   workflow_dispatch: {}
