@@ -1,5 +1,5 @@
 "use strict";
-const FILES = ["weather", "snow", "stocks", "calendar", "phenology", "birds", "trees", "photos"];
+const FILES = ["weather", "snow", "stocks", "calendar", "phenology", "birds", "bird_weeks", "trees", "photos"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card

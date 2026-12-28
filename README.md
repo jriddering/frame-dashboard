@@ -9,10 +9,15 @@ It is a static page on GitHub Pages. A GitHub Action refreshes the data every 30
 |---|---|
 | `data/phenology.json` | Daily notes, keyed by `MM-DD`: `"04-15": "Glacier lilies are up."` |
 | `data/birds.json`, `data/trees.json` | Species cards. Photos for new species are found automatically. |
+| `data/bird_weeks.json` | Which bird shows in each week of the year (53 names, Monday to Sunday) |
+| `data/birds_later.json` | Bird cards set aside for a later set; not shown |
 | `data/watchlist.json` | Ticker symbols |
 
 On a day with no note, the page shows the most recent earlier one and its date. Entries marked `"sample": true` are placeholders.
 Run `git pull` before editing on your computer, because the action commits new data to this repo.
+
+The 35 birds are the most-reported species in eBird checklists from 2018 to 2026 (via GBIF) for western Montana and
+north and central Idaho. Each week's bird is one that is usually around that month.
 
 ## Generated files (do not edit)
 

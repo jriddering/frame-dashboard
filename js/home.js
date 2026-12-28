@@ -63,18 +63,28 @@ function snowCard() {
     (live ? "<th>24-hour</th><th>Base</th>" : "<th>SNOTEL depth</th>") + "<th>Next 7 days</th></tr>" + rows + "</table></button>";
 }
 
-function sideCard() {
-  if (events) {
-    const now = Date.now(), up = events.filter(e => (e.allDay ? fromDay(e.end).getTime() - 432e5 : new Date(e.end).getTime()) > now).slice(0, 6);
-    return '<div class="panel"><h2>Coming up</h2><div class="eventlist">' + (up.map(e => '<div><span class="soft">' +
-      (fromDay(e.start) - Date.now() < 6 * 864e5 ? weekday(e.start) : shortDate(e.start)) + (e.allDay ? "" : " " + timeOf(e.start).replace(":00", "")) + "</span><span>" + esc(e.title) + "</span></div>").join("") ||
-      "<p>Nothing in the next two weeks</p>") + "</div></div>";
-  }
-  const b = DB.birds && DB.birds[dayIndex(DB.birds.length)];
-  if (!b) return '<div class="panel"></div>';
-  const ph = photosFor(b)[0];
+// The week's bird, with a different photo and thing to learn each day.
+function birdTeaser() {
+  if (!DB.birds || !DB.birds.length) return '<div class="panel"></div>';
+  const b = DB.birds[currentIndex("birds")], photos = photosFor(b), day = (new Date().getDay() + 6) % 7;
+  const facts = [...b.marks, b.habitat, b.season], ph = photos[day % (photos.length || 1)];
   return '<button class="panel teaser" data-go="birds">' + (ph ? '<img alt="" src="' + esc(ph.url) + '">' : "") +
-    '<div><span class="soft">Bird of the day</span><strong>' + esc(b.name) + "</strong></div></button>";
+    '<div><span class="soft">Bird of the week</span><strong>' + esc(b.name) + "</strong><p>" + esc(facts[day % facts.length]) + "</p></div></button>";
+}
+
+function sideCard() {
+  if (!events) return birdTeaser();
+  const now = Date.now(), up = events.filter(e => (e.allDay ? fromDay(e.end).getTime() - 432e5 : new Date(e.end).getTime()) > now).slice(0, 3);
+  return '<div class="side"><div class="panel"><h2>Coming up</h2><div class="eventlist">' + (up.map(e => '<div><span class="soft">' +
+    (fromDay(e.start) - now < 6 * 864e5 ? weekday(e.start) : shortDate(e.start)) + (e.allDay ? "" : " " + timeOf(e.start).replace(":00", "")) + "</span><span>" + esc(e.title) + "</span></div>").join("") ||
+    "<p>Nothing in the next two weeks</p>") + "</div></div>" + birdTeaser() + "</div>";
+}
+
+// Long notes get smaller type until they fit; past the smallest size the card scrolls.
+function fitNote() {
+  const p = document.querySelector(".pheno p"), card = p && p.parentElement;
+  if (!card) return;
+  for (let size = 27; size >= 19; size--) { p.style.fontSize = size + "px"; if (card.scrollHeight <= card.clientHeight) break; }
 }
 
 function tickerStrip() {
@@ -88,6 +98,7 @@ function tickerStrip() {
 function renderHome() {
   $("home").innerHTML = weatherCard() + phenologyCard() + snowCard() + sideCard() + tickerStrip();
   tickClock();
+  fitNote();
 }
 
 // The calendar file is encrypted. The key is given to the frame once, in the address after "#k=",
