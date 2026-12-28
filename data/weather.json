@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T00:29:35+00:00",
+ "generated": "2026-12-28T02:09:15+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 32,
+    "temp": 25,
     "text": "Widespread Frost",
-    "rh": 73,
-    "wind": 2,
-    "gust": 7,
-    "dir": "NW",
-    "time": "2026-12-27T17:00:00-07:00",
+    "rh": 75,
+    "wind": 3,
+    "gust": 8,
+    "dir": "SE",
+    "time": "2026-12-27T19:00:00-07:00",
     "observed": false,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
      "date": "2026-12-27",
-     "hi": 38,
+     "hi": null,
      "lo": 11,
      "text": "Widespread Frost",
      "pop": 0
@@ -54,32 +54,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-27T17:00:00-07:00",
-     "temp": 32,
-     "rh": 73,
-     "dir": "NW",
-     "wind": 2,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": true
-    },
-    {
-     "t": "2026-12-27T18:00:00-07:00",
-     "temp": 30,
-     "rh": 75,
-     "dir": "WSW",
-     "wind": 2,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": false
-    },
     {
      "t": "2026-12-27T19:00:00-07:00",
      "temp": 25,
@@ -989,6 +963,32 @@
      "snow": 0.0,
      "text": "Areas Of Frost",
      "day": true
+    },
+    {
+     "t": "2026-12-30T17:00:00-07:00",
+     "temp": 35,
+     "rh": 75,
+     "dir": "ESE",
+     "wind": 3,
+     "gust": 7,
+     "pop": 27,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Light Snow",
+     "day": true
+    },
+    {
+     "t": "2026-12-30T18:00:00-07:00",
+     "temp": 34,
+     "rh": 77,
+     "dir": "ESE",
+     "wind": 3,
+     "gust": 7,
+     "pop": 27,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Light Snow",
+     "day": false
     }
    ],
    "alerts": []
@@ -998,23 +998,23 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 34,
-    "text": "Mostly Cloudy",
-    "rh": 69,
+    "temp": 28,
+    "text": "Clear",
+    "rh": 80,
     "wind": 3,
     "gust": null,
-    "dir": "WNW",
-    "time": "2026-12-28T00:10:00+00:00",
+    "dir": "ENE",
+    "time": "2026-12-28T01:50:00+00:00",
     "observed": true,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
      "date": "2026-12-27",
-     "hi": 37,
+     "hi": null,
      "lo": 18,
      "text": "Widespread Frost",
-     "pop": 1
+     "pop": 0
     },
     {
      "date": "2026-12-28",
@@ -1046,32 +1046,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-27T17:00:00-07:00",
-     "temp": 31,
-     "rh": 83,
-     "dir": "E",
-     "wind": 1,
-     "gust": 3,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": true
-    },
-    {
-     "t": "2026-12-27T18:00:00-07:00",
-     "temp": 27,
-     "rh": 86,
-     "dir": "E",
-     "wind": 2,
-     "gust": 3,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": false
-    },
     {
      "t": "2026-12-27T19:00:00-07:00",
      "temp": 26,
@@ -1981,6 +1955,32 @@
      "snow": 0.0,
      "text": "Mostly Cloudy",
      "day": true
+    },
+    {
+     "t": "2026-12-30T17:00:00-07:00",
+     "temp": 35,
+     "rh": 78,
+     "dir": "ESE",
+     "wind": 3,
+     "gust": 6,
+     "pop": 27,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Rain And Snow",
+     "day": true
+    },
+    {
+     "t": "2026-12-30T18:00:00-07:00",
+     "temp": 33,
+     "rh": 81,
+     "dir": "ESE",
+     "wind": 3,
+     "gust": 6,
+     "pop": 27,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Rain And Snow",
+     "day": false
     }
    ],
    "alerts": []
