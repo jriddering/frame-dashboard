@@ -79,7 +79,7 @@ python -m http.server 8770
 3. In Frameo, open Settings, Display, Sleep mode and turn the schedule off. It powers the screen down, and a tap cannot wake it.
 4. Allow Fully in the frame's own background manager, or it will not start after a restart:
    `adb shell am start -n com.softwinner.awmanager/.AwManager`
-4. Keep Frameo installed. It manages the Wi-Fi.
+5. Keep Frameo installed. It manages the Wi-Fi.
 
 To change Fully's settings, swipe in from the left edge of the screen.
 
