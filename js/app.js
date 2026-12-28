@@ -74,6 +74,7 @@ async function nightlyReload() {
 setInterval(() => {
   const now = new Date();
   tickClock();
+  checkNight();
   if (tab !== "home" && now - lastTouch > IDLE_MS) goHome();
   if (now - lastLoad > REFRESH_MS) loadData();
   if (isoDay(now) !== today) { today = isoDay(now); goHome(); }
@@ -82,4 +83,5 @@ setInterval(() => {
 
 setInterval(fadeWeather, FADE_MS);
 show("home");
+checkNight();
 loadData();

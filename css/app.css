@@ -78,6 +78,7 @@ main { flex: 1; position: relative; }
 .events h2 { color: var(--lilac); }
 .snowcard h2 { color: var(--snow); }
 .panel h2 span { color: var(--soft); }
+#night { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #000; z-index: 10; touch-action: none; }
 /* month calendar */
 #calendar { display: flex; flex-direction: column; }
 .monthbar { display: flex; gap: 10px; align-items: center; height: 60px; flex: none; }

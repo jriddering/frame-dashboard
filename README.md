@@ -26,6 +26,10 @@ The same command sends calendar colors from `private/event_colors.json`, a list 
 `[{"match": "dentist", "color": "#f6bf26"}]` that colors any event with that text in its title. The first match wins.
 Run it again if Fully's data is cleared. A date with no note shows the most recent earlier one and its date.
 
+## Dark hours
+
+The screen goes dark at 6:30 PM until someone taps it. The times are at the top of `js/night.js`.
+
 ## Generated files (do not edit)
 
 | File | Source |
