@@ -48,7 +48,11 @@ jobs:
           git pull -q --rebase origin main
           git push -q
       - name: Assemble site
-        run: mkdir _site && cp -r index.html css js data _site/
+        # The version on each address makes the frame load new CSS and JS right away instead of its saved copy.
+        run: |
+          mkdir _site && cp -r index.html css js data _site/
+          v=$(cat css/*.css js/*.js | sha1sum | cut -c1-10)
+          sed -i -E "s#(css/[a-z_]+\.css|js/[a-z_]+\.js)\"#\1?v=$v\"#" _site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
