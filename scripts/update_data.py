@@ -4,11 +4,12 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 import cal
+import season
 import snow
 import stocks
 import weather
 
-JOBS = {"weather": weather.build, "snow": snow.build, "stocks": stocks.build, "calendar": cal.build}
+JOBS = {"weather": weather.build, "snow": snow.build, "season": season.build, "stocks": stocks.build, "calendar": cal.build}
 
 
 def run(item):

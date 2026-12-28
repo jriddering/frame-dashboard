@@ -36,6 +36,7 @@ The screen goes dark at 6:30 PM until someone taps it. The times are at the top 
 |---|---|
 | `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. Also the Missoula office's forecast discussion. |
 | `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), plus resort reports from Firestore |
+| `season.json` | Snow water this season, last season and the median at each resort's SNOTEL station (USDA NRCS), refreshed every 12 hours |
 | `stocks.json`, `history.json` | Prices and a year of daily closes from Yahoo's unofficial chart endpoint, which could stop working without notice |
 | `calendar.json` | Google Calendar, last month through six months ahead, encrypted |
 | `photos.json` | iNaturalist, openly licensed photos only, with credits |
@@ -79,3 +80,5 @@ python -m http.server 8770
 4. Keep Frameo installed. It manages the Wi-Fi.
 
 To change Fully's settings, swipe in from the left edge of the screen.
+
+The Snow page opens on the 5-day new snow chart. Tapping a resort opens the scraper's card (Conditions, SNOTEL, Forecast). `NOT_OPENING` in `js/snow.js` lists resorts closed for the season; check it each fall.
