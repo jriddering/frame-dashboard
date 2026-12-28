@@ -1,5 +1,5 @@
 "use strict";
-const FILES = ["weather", "snow", "stocks", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
+const FILES = ["weather", "snow", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card
@@ -37,7 +37,8 @@ async function loadData() {
 loadData.seen = {};
 
 function goHome() {
-  pick.birds = pick.trees = resortPick = null;
+  pick.birds = pick.trees = resortPick = marketPick = null;
+  span = "30";
   $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
   $("snow").innerHTML = "";
@@ -55,6 +56,8 @@ document.addEventListener("click", e => {
   else if (d.resort !== undefined) { resortPick = d.resort || null; renderSnow(); }
   else if (d.step) stepSpecies(tab, d.step);
   else if (d.market) toggleMarket(d.market);
+  else if (d.quote) { marketPick = d.quote; renderMarkets(); }
+  else if (d.span) { span = d.span; renderMarkets(); }
   else if (d.shot) { shot[tab] = d.shot; renderSpecies(tab); }
 });
 ["pointerdown", "scroll"].forEach(t => document.addEventListener(t, () => { lastTouch = Date.now(); }, { capture: true, passive: true }));

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:26:46+00:00",
+ "generated": "2026-12-28T02:45:20+00:00",
  "species": {
   "Colaptes auratus": {
    "taxon": "Colaptes auratus",
@@ -996,276 +996,6 @@
     }
    ]
   },
-  "Pinus ponderosa": {
-   "taxon": "Pinus ponderosa",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3790446/large.JPG",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3790446/small.JPG",
-     "credit": "(c) Mart Hughes, some rights reserved (CC BY-NC), uploaded by Mart Hughes"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230765970/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/230765970/small.jpeg",
-     "credit": "(c) Julia Carr, some rights reserved (CC BY-NC), uploaded by Julia Carr"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78704960/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/78704960/small.jpg",
-     "credit": "(c) Rob’t, some rights reserved (CC BY-NC), uploaded by Rob’t"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346616378/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/346616378/small.jpeg",
-     "credit": "(c) Steve Ansell, some rights reserved (CC BY-NC), uploaded by Steve Ansell"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48131890/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/48131890/small.jpg",
-     "credit": "(c) Suzanne Dingwell, some rights reserved (CC BY-NC), uploaded by Suzanne Dingwell"
-    }
-   ]
-  },
-  "Pseudotsuga menziesii": {
-   "taxon": "Pseudotsuga menziesii",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/small.jpeg",
-     "credit": "(c) judith holm, some rights reserved (CC BY-NC-ND), uploaded by judith holm"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/small.jpg",
-     "credit": "(c) Tracy S., some rights reserved (CC BY-NC), uploaded by Tracy S."
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253403319/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/253403319/small.jpeg",
-     "credit": "(c) Maleen Mund, some rights reserved (CC BY-NC), uploaded by Maleen Mund"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55303794/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/55303794/small.jpg",
-     "credit": "(c) Jared Manninen, some rights reserved (CC BY-NC), uploaded by Jared Manninen"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132016819/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/132016819/small.jpeg",
-     "credit": "(c) Peter Zika, some rights reserved (CC BY-NC), uploaded by Peter Zika"
-    }
-   ]
-  },
-  "Larix occidentalis": {
-   "taxon": "Larix occidentalis",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598872282/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/598872282/small.jpg",
-     "credit": "(c) Matt Berger, some rights reserved (CC BY), uploaded by Matt Berger"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384374096/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/384374096/small.jpg",
-     "credit": "(c) keetchwell, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332631513/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/332631513/small.jpg",
-     "credit": "(c) Creed Clayton, some rights reserved (CC BY-NC-ND), uploaded by Creed Clayton"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415695792/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/415695792/small.jpeg",
-     "credit": "(c) Tom Forwood Jr., some rights reserved (CC BY-NC), uploaded by Tom Forwood Jr."
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458471551/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/458471551/small.jpeg",
-     "credit": "(c) Steven Kistler, some rights reserved (CC BY-NC), uploaded by Steven Kistler"
-    }
-   ]
-  },
-  "Pinus contorta": {
-   "taxon": "Pinus contorta",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/small.jpeg",
-     "credit": "(c) Alison Northup, some rights reserved (CC BY), uploaded by Alison Northup"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135167101/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/135167101/small.jpeg",
-     "credit": "(c) sandor_in, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237966232/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/237966232/small.jpeg",
-     "credit": "(c) Julia Carr, some rights reserved (CC BY-NC), uploaded by Julia Carr"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579541376/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/579541376/small.jpg",
-     "credit": "(c) jayburke, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13533051/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/13533051/small.jpg",
-     "credit": "(c) Jim Morefield, some rights reserved (CC BY)"
-    }
-   ]
-  },
-  "Picea engelmannii": {
-   "taxon": "Picea engelmannii",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45245918/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45245918/small.jpeg",
-     "credit": "(c) Steve Ganley, some rights reserved (CC BY-NC), uploaded by Steve Ganley"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153410450/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/153410450/small.jpeg",
-     "credit": "(c) Neil O. Frakes, some rights reserved (CC BY-NC), uploaded by Neil O. Frakes"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236261704/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/236261704/small.jpg",
-     "credit": "(c) Sam Beaumont, some rights reserved (CC BY), uploaded by Sam Beaumont"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328380149/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/328380149/small.jpeg",
-     "credit": "(c) Patrick, some rights reserved (CC BY-NC), uploaded by Patrick"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19963130/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/19963130/small.jpeg",
-     "credit": "(c) Mike, some rights reserved (CC BY-NC), uploaded by Mike"
-    }
-   ]
-  },
-  "Abies lasiocarpa": {
-   "taxon": "Abies lasiocarpa",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415845905/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/415845905/small.jpeg",
-     "credit": "(c) Kaden Slone, some rights reserved (CC BY), uploaded by Kaden Slone"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1121970/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/1121970/small.jpg",
-     "credit": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101111669/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/101111669/small.jpeg",
-     "credit": "(c) pbulman, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50633780/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50633780/small.jpg",
-     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323157960/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/323157960/small.jpeg",
-     "credit": "(c) Adam Kalab, some rights reserved (CC BY-NC), uploaded by Adam Kalab"
-    }
-   ]
-  },
-  "Abies grandis": {
-   "taxon": "Abies grandis",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449915654/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/449915654/small.jpeg",
-     "credit": "(c) Morgan Stickrod, some rights reserved (CC BY-NC), uploaded by Morgan Stickrod"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584376812/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/584376812/small.jpg",
-     "credit": "(c) Elizabeth DeHart, some rights reserved (CC BY-NC), uploaded by Elizabeth DeHart"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270248964/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/270248964/small.jpeg",
-     "credit": "(c) ukiahhaiku, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2914868/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/2914868/small.jpg",
-     "credit": "(c) 2014 Zoya Akulova, some rights reserved (CC BY-NC)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83838154/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/83838154/small.jpeg",
-     "credit": "(c) Tom Okey, some rights reserved (CC BY-NC), uploaded by Tom Okey"
-    }
-   ]
-  },
-  "Thuja plicata": {
-   "taxon": "Thuja plicata",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3092467/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3092467/small.jpg",
-     "credit": "(c) Mike Patterson, some rights reserved (CC BY-NC), uploaded by Mike Patterson"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5729/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5729/small.jpg",
-     "credit": "(c) Eric in SF, some rights reserved (CC BY-NC-ND)"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81527/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/81527/small.jpg",
-     "credit": "(c) J Brew, some rights reserved (CC BY-SA), uploaded by J Brew"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7846522/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/7846522/small.jpeg",
-     "credit": "(c) Nicholas Sly, some rights reserved (CC BY-NC), uploaded by Nicholas Sly"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146893172/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/146893172/small.jpg",
-     "credit": "(c) jenn_o, some rights reserved (CC BY-NC)"
-    }
-   ]
-  },
-  "Tsuga heterophylla": {
-   "taxon": "Tsuga heterophylla",
-   "photos": [
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/small.jpg",
-     "credit": "(c) FreckLes, some rights reserved (CC BY-NC), uploaded by FreckLes"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/small.jpeg",
-     "credit": "(c) Dominic Gentilcore, some rights reserved (CC BY), uploaded by Dominic Gentilcore"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45391159/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45391159/small.jpg",
-     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45386214/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45386214/small.jpg",
-     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
-    },
-    {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165653454/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/165653454/small.jpg",
-     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
-    }
-   ]
-  },
   "Pinus monticola": {
    "taxon": "Pinus monticola",
    "photos": [
@@ -1356,6 +1086,96 @@
     }
    ]
   },
+  "Pinus ponderosa": {
+   "taxon": "Pinus ponderosa",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3790446/large.JPG",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3790446/small.JPG",
+     "credit": "(c) Mart Hughes, some rights reserved (CC BY-NC), uploaded by Mart Hughes"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230765970/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/230765970/small.jpeg",
+     "credit": "(c) Julia Carr, some rights reserved (CC BY-NC), uploaded by Julia Carr"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78704960/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/78704960/small.jpg",
+     "credit": "(c) Rob’t, some rights reserved (CC BY-NC), uploaded by Rob’t"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346616378/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/346616378/small.jpeg",
+     "credit": "(c) Steve Ansell, some rights reserved (CC BY-NC), uploaded by Steve Ansell"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48131890/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/48131890/small.jpg",
+     "credit": "(c) Suzanne Dingwell, some rights reserved (CC BY-NC), uploaded by Suzanne Dingwell"
+    }
+   ]
+  },
+  "Pinus contorta": {
+   "taxon": "Pinus contorta",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45880976/small.jpeg",
+     "credit": "(c) Alison Northup, some rights reserved (CC BY), uploaded by Alison Northup"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135167101/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/135167101/small.jpeg",
+     "credit": "(c) sandor_in, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237966232/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/237966232/small.jpeg",
+     "credit": "(c) Julia Carr, some rights reserved (CC BY-NC), uploaded by Julia Carr"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579541376/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/579541376/small.jpg",
+     "credit": "(c) jayburke, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13533051/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/13533051/small.jpg",
+     "credit": "(c) Jim Morefield, some rights reserved (CC BY)"
+    }
+   ]
+  },
+  "Larix occidentalis": {
+   "taxon": "Larix occidentalis",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598872282/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/598872282/small.jpg",
+     "credit": "(c) Matt Berger, some rights reserved (CC BY), uploaded by Matt Berger"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384374096/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/384374096/small.jpg",
+     "credit": "(c) keetchwell, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332631513/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/332631513/small.jpg",
+     "credit": "(c) Creed Clayton, some rights reserved (CC BY-NC-ND), uploaded by Creed Clayton"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415695792/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/415695792/small.jpeg",
+     "credit": "(c) Tom Forwood Jr., some rights reserved (CC BY-NC), uploaded by Tom Forwood Jr."
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458471551/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/458471551/small.jpeg",
+     "credit": "(c) Steven Kistler, some rights reserved (CC BY-NC), uploaded by Steven Kistler"
+    }
+   ]
+  },
   "Larix lyallii": {
    "taxon": "Larix lyallii",
    "photos": [
@@ -1383,6 +1203,246 @@
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82623058/large.jpg",
      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/82623058/small.jpg",
      "credit": "(c) Mark Robinson, some rights reserved (CC BY-NC), uploaded by Mark Robinson"
+    }
+   ]
+  },
+  "Picea engelmannii": {
+   "taxon": "Picea engelmannii",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45245918/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45245918/small.jpeg",
+     "credit": "(c) Steve Ganley, some rights reserved (CC BY-NC), uploaded by Steve Ganley"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153410450/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/153410450/small.jpeg",
+     "credit": "(c) Neil O. Frakes, some rights reserved (CC BY-NC), uploaded by Neil O. Frakes"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236261704/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/236261704/small.jpg",
+     "credit": "(c) Sam Beaumont, some rights reserved (CC BY), uploaded by Sam Beaumont"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328380149/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/328380149/small.jpeg",
+     "credit": "(c) Patrick, some rights reserved (CC BY-NC), uploaded by Patrick"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19963130/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/19963130/small.jpeg",
+     "credit": "(c) Mike, some rights reserved (CC BY-NC), uploaded by Mike"
+    }
+   ]
+  },
+  "Picea glauca": {
+   "taxon": "Picea glauca",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10737093/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/10737093/small.jpeg",
+     "credit": "(c) Shuk Han (Nancy) Mak, some rights reserved (CC BY-NC), uploaded by Shuk Han (Nancy) Mak"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9173382/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/9173382/small.jpg",
+     "credit": "(c) ColinDJones, some rights reserved (CC BY-NC), uploaded by ColinDJones"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50469372/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50469372/small.jpg",
+     "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52719945/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/52719945/small.jpeg",
+     "credit": "(c) Simon Larouche, some rights reserved (CC BY-NC), uploaded by Simon Larouche"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33636747/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/33636747/small.jpeg",
+     "credit": "(c) Owen Clarkin, some rights reserved (CC BY-NC), uploaded by Owen Clarkin"
+    }
+   ]
+  },
+  "Pseudotsuga menziesii": {
+   "taxon": "Pseudotsuga menziesii",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5394566/small.jpeg",
+     "credit": "(c) judith holm, some rights reserved (CC BY-NC-ND), uploaded by judith holm"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/140217013/small.jpg",
+     "credit": "(c) Tracy S., some rights reserved (CC BY-NC), uploaded by Tracy S."
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253403319/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/253403319/small.jpeg",
+     "credit": "(c) Maleen Mund, some rights reserved (CC BY-NC), uploaded by Maleen Mund"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55303794/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/55303794/small.jpg",
+     "credit": "(c) Jared Manninen, some rights reserved (CC BY-NC), uploaded by Jared Manninen"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132016819/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/132016819/small.jpeg",
+     "credit": "(c) Peter Zika, some rights reserved (CC BY-NC), uploaded by Peter Zika"
+    }
+   ]
+  },
+  "Tsuga heterophylla": {
+   "taxon": "Tsuga heterophylla",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/586130170/small.jpg",
+     "credit": "(c) FreckLes, some rights reserved (CC BY-NC), uploaded by FreckLes"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/204565891/small.jpeg",
+     "credit": "(c) Dominic Gentilcore, some rights reserved (CC BY), uploaded by Dominic Gentilcore"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45391159/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45391159/small.jpg",
+     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45386214/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/45386214/small.jpg",
+     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165653454/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/165653454/small.jpg",
+     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
+    }
+   ]
+  },
+  "Tsuga mertensiana": {
+   "taxon": "Tsuga mertensiana",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452414872/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/452414872/small.jpeg",
+     "credit": "(c) Julio Campis, some rights reserved (CC BY-NC), uploaded by Julio Campis"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104023449/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/104023449/small.jpg",
+     "credit": "(c) Jim Morefield, some rights reserved (CC BY-SA)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210951080/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/210951080/small.jpeg",
+     "credit": "(c) jacquelinerose, some rights reserved (CC BY-NC), uploaded by jacquelinerose"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13702152/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/13702152/small.jpeg",
+     "credit": "(c) mhays, some rights reserved (CC BY-NC), uploaded by mhays"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2839705/large.JPG",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/2839705/small.JPG",
+     "credit": "(c) Warren Cronan, some rights reserved (CC BY-NC), uploaded by Warren Cronan"
+    }
+   ]
+  },
+  "Abies grandis": {
+   "taxon": "Abies grandis",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449915654/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/449915654/small.jpeg",
+     "credit": "(c) Morgan Stickrod, some rights reserved (CC BY-NC), uploaded by Morgan Stickrod"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584376812/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/584376812/small.jpg",
+     "credit": "(c) Elizabeth DeHart, some rights reserved (CC BY-NC), uploaded by Elizabeth DeHart"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270248964/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/270248964/small.jpeg",
+     "credit": "(c) ukiahhaiku, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2914868/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/2914868/small.jpg",
+     "credit": "(c) 2014 Zoya Akulova, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83838154/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/83838154/small.jpeg",
+     "credit": "(c) Tom Okey, some rights reserved (CC BY-NC), uploaded by Tom Okey"
+    }
+   ]
+  },
+  "Abies lasiocarpa": {
+   "taxon": "Abies lasiocarpa",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415845905/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/415845905/small.jpeg",
+     "credit": "(c) Kaden Slone, some rights reserved (CC BY), uploaded by Kaden Slone"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1121970/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/1121970/small.jpg",
+     "credit": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101111669/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/101111669/small.jpeg",
+     "credit": "(c) pbulman, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50633780/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50633780/small.jpg",
+     "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323157960/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/323157960/small.jpeg",
+     "credit": "(c) Adam Kalab, some rights reserved (CC BY-NC), uploaded by Adam Kalab"
+    }
+   ]
+  },
+  "Thuja plicata": {
+   "taxon": "Thuja plicata",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3092467/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3092467/small.jpg",
+     "credit": "(c) Mike Patterson, some rights reserved (CC BY-NC), uploaded by Mike Patterson"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5729/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5729/small.jpg",
+     "credit": "(c) Eric in SF, some rights reserved (CC BY-NC-ND)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81527/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/81527/small.jpg",
+     "credit": "(c) J Brew, some rights reserved (CC BY-SA), uploaded by J Brew"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7846522/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/7846522/small.jpeg",
+     "credit": "(c) Nicholas Sly, some rights reserved (CC BY-NC), uploaded by Nicholas Sly"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146893172/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/146893172/small.jpg",
+     "credit": "(c) jenn_o, some rights reserved (CC BY-NC)"
     }
    ]
   },
@@ -1416,33 +1476,118 @@
     }
    ]
   },
-  "Populus tremuloides": {
-   "taxon": "Populus tremuloides",
+  "Taxus brevifolia": {
+   "taxon": "Taxus brevifolia",
    "photos": [
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706118724/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/706118724/small.jpg",
-     "credit": "(c) Nathan Perkins, some rights reserved (CC BY-NC), uploaded by Nathan Perkins"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99338130/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/99338130/small.jpeg",
+     "credit": "(c) Kelly Dix, some rights reserved (CC BY-NC), uploaded by Kelly Dix"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490186942/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/490186942/small.jpeg",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6456309/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/6456309/small.jpg",
+     "credit": "(c) Don Loarie, some rights reserved (CC BY), uploaded by Don Loarie"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122836386/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/122836386/small.jpg",
+     "credit": "(c) Radd Icenoggle, some rights reserved (CC BY-NC), uploaded by Radd Icenoggle"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206584977/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/206584977/small.jpg",
+     "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13573816/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/13573816/small.jpeg",
+     "credit": "(c) River Wilder, some rights reserved (CC BY-NC), uploaded by River Wilder"
+    }
+   ]
+  },
+  "Salix scouleriana": {
+   "taxon": "Salix scouleriana",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311172740/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/311172740/small.jpg",
+     "credit": "(c) Hunter Jackson, some rights reserved (CC BY-NC), uploaded by Hunter Jackson"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155393222/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/155393222/small.jpeg",
+     "credit": "(c) Barbara L. Wilson, some rights reserved (CC BY-NC), uploaded by Barbara L. Wilson"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154474710/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/154474710/small.jpg",
+     "credit": "(c) Blaine T. Spellman, some rights reserved (CC BY-NC), uploaded by Blaine T. Spellman"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280342163/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/280342163/small.jpg",
+     "credit": "(c) Sue Brady, some rights reserved (CC BY-NC), uploaded by Sue Brady"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149443675/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/149443675/small.jpg",
+     "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds"
+    }
+   ]
+  },
+  "Salix bebbiana": {
+   "taxon": "Salix bebbiana",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43970563/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/43970563/small.jpeg",
+     "credit": "(c) Serguei Ponomarenko, some rights reserved (CC BY-NC), uploaded by Serguei Ponomarenko"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131996794/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/131996794/small.jpeg",
      "credit": "(c) Séraphin Poudrier, some rights reserved (CC BY-NC), uploaded by Séraphin Poudrier"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127169063/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/127169063/small.jpeg",
-     "credit": "(c) csledge, some rights reserved (CC BY-NC), uploaded by csledge"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585642150/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/585642150/small.jpg",
+     "credit": "(c) Daniel Pohl, some rights reserved (CC BY-NC), uploaded by Daniel Pohl"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704870835/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/704870835/small.jpg",
-     "credit": "(c) bburgnaturalist, some rights reserved (CC BY-NC)"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200893950/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/200893950/small.jpg",
+     "credit": "(c) Zack Harris, some rights reserved (CC BY-NC), uploaded by Zack Harris"
+    }
+   ]
+  },
+  "Salix amygdaloides": {
+   "taxon": "Salix amygdaloides",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30609383/large.png",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/30609383/small.png",
+     "credit": "(c) Colin Croft, some rights reserved (CC BY), uploaded by Colin Croft"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706812484/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/706812484/small.jpg",
-     "credit": "(c) cgcarr1952, some rights reserved (CC BY-NC)"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5895951/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/5895951/small.jpeg",
+     "credit": "(c) Owen Clarkin, some rights reserved (CC BY-NC), uploaded by Owen Clarkin"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4655968/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/4655968/small.jpg",
+     "credit": "(c) David Andreas de Rivera Tønnessen, some rights reserved (CC BY-NC), uploaded by David Andreas de Rivera Tønnessen"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18222261/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/18222261/small.jpeg",
+     "credit": "(c) forrestpn, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18222277/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/18222277/small.jpeg",
+     "credit": "(c) forrestpn, some rights reserved (CC BY-NC)"
     }
    ]
   },
@@ -1473,6 +1618,151 @@
      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26666437/large.jpeg",
      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/26666437/small.jpeg",
      "credit": "(c) Noel Sinclair, some rights reserved (CC BY-NC), uploaded by Noel Sinclair"
+    }
+   ]
+  },
+  "Populus angustifolia": {
+   "taxon": "Populus angustifolia",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133734661/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/133734661/small.jpg",
+     "credit": "(c) Eric Hough, some rights reserved (CC BY-NC), uploaded by Eric Hough"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8016755/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/8016755/small.jpg",
+     "credit": "(c) Bryan Hamilton, some rights reserved (CC BY-NC), uploaded by Bryan Hamilton"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177246/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/177246/small.jpg",
+     "credit": "(c) Matt Lavin, some rights reserved (CC BY-SA)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52033233/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/52033233/small.jpg",
+     "credit": "(c) Alex Lamoreaux, some rights reserved (CC BY-NC), uploaded by Alex Lamoreaux"
+    }
+   ]
+  },
+  "Populus deltoides subsp. monilifera": {
+   "taxon": "Populus deltoides monilifera",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113223925/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/113223925/small.jpg",
+     "credit": "(c) mattkorbik, some rights reserved (CC BY-NC), uploaded by mattkorbik"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331286844/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/331286844/small.jpg",
+     "credit": "(c) astro18, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189083862/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/189083862/small.jpg",
+     "credit": "(c) Christian Nunes, some rights reserved (CC BY-NC), uploaded by Christian Nunes"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47807774/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/47807774/small.jpg",
+     "credit": "(c) CK2AZ, some rights reserved (CC BY), uploaded by CK2AZ"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47807767/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/47807767/small.jpg",
+     "credit": "(c) CK2AZ, some rights reserved (CC BY), uploaded by CK2AZ"
+    }
+   ]
+  },
+  "Populus tremuloides": {
+   "taxon": "Populus tremuloides",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706118724/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/706118724/small.jpg",
+     "credit": "(c) Nathan Perkins, some rights reserved (CC BY-NC), uploaded by Nathan Perkins"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490186942/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/490186942/small.jpeg",
+     "credit": "(c) Séraphin Poudrier, some rights reserved (CC BY-NC), uploaded by Séraphin Poudrier"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127169063/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/127169063/small.jpeg",
+     "credit": "(c) csledge, some rights reserved (CC BY-NC), uploaded by csledge"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704870835/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/704870835/small.jpg",
+     "credit": "(c) bburgnaturalist, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706812484/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/706812484/small.jpg",
+     "credit": "(c) cgcarr1952, some rights reserved (CC BY-NC)"
+    }
+   ]
+  },
+  "Alnus incana": {
+   "taxon": "Alnus incana",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369958/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369958/small.jpg",
+     "credit": "\nVassil, no known copyright restrictions (public domain)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50700962/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50700962/small.jpeg",
+     "credit": "(c) Mark Kluge, some rights reserved (CC BY-NC), uploaded by Mark Kluge"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369972/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369972/small.jpg",
+     "credit": "(c) Hladac, some rights reserved (CC BY-SA)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55975598/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/55975598/small.jpeg",
+     "credit": "(c) Jean Besset, some rights reserved (CC BY-NC), uploaded by Jean Besset"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580262142/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/580262142/small.jpg",
+     "credit": "(c) mayajober, some rights reserved (CC BY-NC)"
+    }
+   ]
+  },
+  "Alnus alnobetula subsp. sinuata": {
+   "taxon": "Alnus alnobetula sinuata",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144379283/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/144379283/small.jpeg",
+     "credit": "(c) lyndas, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24908931/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/24908931/small.jpeg",
+     "credit": "(c) Matt Goff, some rights reserved (CC BY-NC-SA), uploaded by Matt Goff"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134215409/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/134215409/small.jpg",
+     "credit": "(c) Cole Gaerber, some rights reserved (CC BY-NC), uploaded by Cole Gaerber"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219352630/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/219352630/small.jpeg",
+     "credit": "(c) Steven Hayward, some rights reserved (CC BY-NC), uploaded by Steven Hayward"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30952999/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/30952999/small.jpg",
+     "credit": "(c) Boris Bolshakov, some rights reserved (CC BY-NC), uploaded by Boris Bolshakov"
     }
    ]
   },
@@ -1536,33 +1826,123 @@
     }
    ]
   },
-  "Alnus incana": {
-   "taxon": "Alnus incana",
+  "Prunus virginiana": {
+   "taxon": "Prunus virginiana",
    "photos": [
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369958/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369958/small.jpg",
-     "credit": "\nVassil, no known copyright restrictions (public domain)"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282563/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282563/small.jpg",
+     "credit": "(c) Dan Mullen, some rights reserved (CC BY-NC-ND)"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50700962/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/50700962/small.jpeg",
-     "credit": "(c) Mark Kluge, some rights reserved (CC BY-NC), uploaded by Mark Kluge"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208731123/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/208731123/small.jpg",
+     "credit": "(c) Douglas Goldman, some rights reserved (CC BY-SA), uploaded by Douglas Goldman"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369972/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/542369972/small.jpg",
-     "credit": "(c) Hladac, some rights reserved (CC BY-SA)"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282564/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282564/small.jpg",
+     "credit": "(c) Brett Whaley, some rights reserved (CC BY-NC)"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55975598/large.jpeg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/55975598/small.jpeg",
-     "credit": "(c) Jean Besset, some rights reserved (CC BY-NC), uploaded by Jean Besset"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282565/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/146282565/small.jpg",
+     "credit": "(c) born1945, some rights reserved (CC BY)"
     },
     {
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580262142/large.jpg",
-     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/580262142/small.jpg",
-     "credit": "(c) mayajober, some rights reserved (CC BY-NC)"
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19337236/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/19337236/small.jpeg",
+     "credit": "(c) Mart Hughes, some rights reserved (CC BY-NC), uploaded by Mart Hughes"
+    }
+   ]
+  },
+  "Prunus emarginata": {
+   "taxon": "Prunus emarginata",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190716534/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/190716534/small.jpeg",
+     "credit": "(c) Jamie, some rights reserved (CC BY-NC), uploaded by Jamie"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492334/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/492334/small.jpg",
+     "credit": "(c) 2009 Barry Breckling, some rights reserved (CC BY-NC-SA)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67338881/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/67338881/small.jpg",
+     "credit": "(c) Bob Hansen, some rights reserved (CC BY-NC), uploaded by Bob Hansen"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19428/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/19428/small.jpg",
+     "credit": "(c) Peter Stevens, some rights reserved (CC BY)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492332/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/492332/small.jpg",
+     "credit": "no rights reserved"
+    }
+   ]
+  },
+  "Amelanchier alnifolia": {
+   "taxon": "Amelanchier alnifolia",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8047816/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/8047816/small.jpg",
+     "credit": "(c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398151230/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/398151230/small.jpg",
+     "credit": "(c) atexter, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42196659/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/42196659/small.jpeg",
+     "credit": "(c) Aaron Wells, some rights reserved (CC BY-NC), uploaded by Aaron Wells"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75906740/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/75906740/small.jpg",
+     "credit": "(c) Kendra Hurley, some rights reserved (CC BY-NC), uploaded by Kendra Hurley"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41709199/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/41709199/small.jpeg",
+     "credit": "(c) Sam Kieschnick, some rights reserved (CC BY), uploaded by Sam Kieschnick"
+    }
+   ]
+  },
+  "Crataegus douglasii": {
+   "taxon": "Crataegus douglasii",
+   "photos": [
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66932638/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/66932638/small.jpg",
+     "credit": "(c) hdcooper, some rights reserved (CC BY-NC)"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7423154/large.jpg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/7423154/small.jpg",
+     "credit": "(c) Jennifer Chandler, some rights reserved (CC BY-NC), uploaded by Jennifer Chandler"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23587672/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/23587672/small.jpeg",
+     "credit": "(c) steve_schmidt, some rights reserved (CC BY-NC), uploaded by steve_schmidt"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78765910/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/78765910/small.jpeg",
+     "credit": "(c) Lena Dietz Chiasson, some rights reserved (CC BY-NC), uploaded by Lena Dietz Chiasson"
+    },
+    {
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22772179/large.jpeg",
+     "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/22772179/small.jpeg",
+     "credit": "(c) citizen1, some rights reserved (CC BY-NC), uploaded by citizen1"
     }
    ]
   },

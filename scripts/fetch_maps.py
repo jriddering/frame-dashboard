@@ -14,6 +14,11 @@ CHOSEN = {
     "Leuconotopicus villosus": "Picoides villosus map.svg", "Dryobates villosus": "Picoides villosus map.svg",
     "Vireo swainsoni": "Vireo swainsoni map.svg", "Regulus calendula": "Corthylio calendula map.svg",
     "Larix lyallii": "Larix lyallii range map 1.png", "Sitta pygmaea": "Sitta pygmaea map.svg",
+    "Dryobates pubescens": "Dryobates pubescens map.svg", "Dumetella carolinensis": "Dumetella carolinensis map.svg",
+    "Salix bebbiana": "Salix bebbiana range map 1.png", "Populus angustifolia": "Populus angustifolia range map 1.png",
+    "Populus deltoides subsp. monilifera": "Populus deltoides range map 1.png",      # the whole species
+    "Alnus alnobetula subsp. sinuata": "Alnus viridis ssp sinuata range map 1.png",
+    "Prunus emarginata": "Prunus emarginata range map 1.png",
 }
 LABELS = [(r"non-?breed|winter|hiver", "Winter"), (r"year|resident", "Year-round"), (r"migra|passage", "Migration"),
           (r"breed|summer", "Summer, nesting"), (r"introduc", "Introduced"), (r"native|natural", "Native")]
@@ -21,7 +26,7 @@ DROPPED = ("Streptopelia decaocto",)     # shows only the native range, with not
 S, Y, W, M = "Summer, nesting", "Year-round", "Winter", "Migration"
 # Color keys that the map's page gives only as text.
 KEYS = {n: [{"color": c, "label": t} for c, t in v] for n, v in {
-    "Poecile atricapillus": [("#008000", Y)], "Pica hudsonia": [("#008000", Y)], "Sitta carolinensis": [("#00ff33", Y)],
+    "Corvus corax": [("#d62d2d", Y)], "Poecile atricapillus": [("#008000", Y)], "Pica hudsonia": [("#008000", Y)], "Sitta carolinensis": [("#00ff33", Y)],
     "Dryocopus pileatus": [("#8d5fd3", Y)], "Haemorhous mexicanus": [("#008000", Y), ("#ffff00", S)],
     "Anas platyrhynchos": [("#00ff00", S), ("#008000", Y), ("#007fff", W)],
     "Passer domesticus": [("#339900", "Native"), ("#00ff33", "Introduced")],

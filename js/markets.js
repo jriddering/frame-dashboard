@@ -16,7 +16,7 @@ function tickerStrip() {
   const p = marketPicks();
   return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : p.length ? p.map(x =>
     '<span><span class="soft">' + esc(x.label) + "</span><br>" + money(x) + " " + change(x) + "</span>").join("") : "<span>Choose what to show here</span>") +
-    '<span class="soft more">' + esc(quoteDate()) + "<br>Edit ›</span></button>";
+    '<span class="soft more">' + esc(quoteDate()) + "<br>Charts ›</span></button>";
 }
 
 function toggleMarket(symbol) {
@@ -26,13 +26,65 @@ function toggleMarket(symbol) {
   renderMarkets();
 }
 
+let marketPick = null, span = "30";      // symbol and time range on the chart
+
+const plainPrice = (x, v) => money({ symbol: x.symbol, price: v });
+
+function marketSeries(symbol) {
+  const h = DB.history && DB.history[symbol];
+  if (!h) return [];
+  const rows = h.days.map((d, i) => ({ d, v: h.close[i] }));
+  if (span === "365") return rows;
+  const from = new Date(); from.setDate(from.getDate() - 30);
+  return rows.filter(r => r.d >= isoDay(from));
+}
+
+// One line, a few round-number gridlines and dates. Touch or drag to read any day.
+const CH = { w: 696, h: 340, l: 6, r: 78, t: 14, b: 34 };
+function priceChart(x, rows) {
+  if (rows.length < 2) return '<p class="nochart soft">Price history has not loaded yet</p>';
+  const lo = Math.min(...rows.map(r => r.v)), hi = Math.max(...rows.map(r => r.v)), room = (hi - lo || hi * .01) * .08;
+  const a = lo - room, b = hi + room, right = CH.w - CH.r, bottom = CH.h - CH.b;
+  const X = i => CH.l + i / (rows.length - 1) * (right - CH.l), Y = v => bottom - (v - a) / (b - a) * (bottom - CH.t);
+  const raw = (b - a) / 4, p = Math.pow(10, Math.floor(Math.log10(raw))), step = [1, 2, 2.5, 5, 10].map(m => m * p).find(m => m >= raw);
+  let s = "";
+  const places = step >= 1 ? 0 : step >= .1 ? 1 : 2;
+  for (let v = Math.ceil(a / step) * step; v <= b; v += step)
+    s += '<path class="grid" d="M' + CH.l + " " + Y(v).toFixed(1) + "H" + right + '"/><text x="' + (right + 10) + '" y="' + (Y(v) + 6).toFixed(1) + '">' + v.toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places }) + "</text>";
+  [0, 1, 2, 3].forEach(k => {
+    const i = Math.round(k / 3 * (rows.length - 1)), when = span === "365" ? fromDay(rows[i].d).toLocaleDateString("en-US", { month: "short", year: "numeric" }) : shortDate(rows[i].d);
+    s += '<text y="' + (CH.h - 8) + '" x="' + X(i) + '" text-anchor="' + (k === 0 ? "start" : k === 3 ? "end" : "middle") + '">' + when + "</text>";
+  });
+  const d = rows.map((r, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(r.v).toFixed(1)).join(""), n = rows.length - 1;
+  s += '<path class="line" d="' + d + '"/><circle class="end" cx="' + X(n) + '" cy="' + Y(rows[n].v) + '" r="6"/><g id="cross" visibility="hidden"><path d="M0 ' + CH.t + "V" + bottom + '"/><circle r="7"/></g>';
+  priceChart.at = px => { const i = Math.max(0, Math.min(n, Math.round((px - CH.l) / (right - CH.l) * n))); return { row: rows[i], x: X(i), y: Y(rows[i].v) }; };
+  return '<svg id="pricechart" width="' + CH.w + '" height="' + CH.h + '" role="img" aria-label="Price of ' + esc(x.label) + '">' + s + "</svg>";
+}
+
+function readChart(e) {
+  const svg = $("pricechart"), c = $("cross");
+  if (!svg || !e.target.closest || e.target.closest("#pricechart") !== svg) return;
+  const p = priceChart.at(e.clientX - svg.getBoundingClientRect().left), x = DB.stocks.quotes.find(q => q.symbol === marketPick);
+  c.setAttribute("visibility", "visible");
+  c.firstChild.setAttribute("transform", "translate(" + p.x + " 0)");
+  c.lastChild.setAttribute("cx", p.x); c.lastChild.setAttribute("cy", p.y);
+  $("chartread").innerHTML = "<b>" + plainPrice(x, p.row.v) + "</b> on " + esc(shortDate(p.row.d)) + (span === "365" ? ", " + p.row.d.slice(0, 4) : "");
+}
+document.addEventListener("pointerdown", readChart);
+document.addEventListener("pointermove", readChart);
+
 function renderMarkets() {
-  const el = $("markets"), on = marketPicks().map(x => x.symbol), full = on.length >= MAX_PICKS;
+  const el = $("markets");
   if (!DB.stocks) { el.innerHTML = '<div class="panel">Prices have not loaded yet</div>'; return; }
-  el.innerHTML = '<div class="mkhead"><div><h1>Markets</h1><p class="soft">' + (full ? "Five are showing on Home. Turn one off to add another." : "Tap to choose up to five for Home. " + on.length + " chosen.") +
-    " Prices from " + esc(quoteDate()) + '.</p></div><button data-tab="home">Done</button></div><div class="mkgrid num">' + DB.stocks.quotes.map(x => {
-    const is = on.includes(x.symbol);
-    return '<button class="panel" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + (!is && full ? " disabled" : "") + '><i></i><span><b>' + esc(x.label) + '</b><small>' + esc(x.name) +
-      '</small></span><span class="val">' + money(x) + "<small>" + change(x) + "</small></span></button>";
-  }).join("") + "</div>";
+  const quotes = DB.stocks.quotes, on = marketPicks().map(q => q.symbol), full = on.length >= MAX_PICKS;
+  const x = quotes.find(q => q.symbol === marketPick) || quotes[0], rows = marketSeries(x.symbol), is = on.includes(x.symbol);
+  marketPick = x.symbol;
+  const move = rows.length > 1 ? (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
+  const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
+  el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(quoteDate()) + "</span></span></div></div>" +
+    '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
+      (move == null ? "" : change({ pct: move }) + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
+    (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : ((1 - x.price / x.high) * 100).toFixed(1) + "% below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
+    '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + (!is && full ? " disabled" : "") + "><i></i><span>Show on Home<small>" + (!is && full ? "Five are already showing. Turn one off first." : on.length + " of " + MAX_PICKS + " chosen") + "</small></span></button></div>";
 }

@@ -11,7 +11,9 @@ MAX_PHOTOS = {"birds.json": 3, "trees.json": 5}
 
 
 def lookup(scientific, limit):
-    hits = get_json(f"{API}?{urlencode({'q': scientific, 'rank': 'species', 'per_page': 10})}")["results"]
+    # iNaturalist writes subspecies without "subsp."
+    scientific, rank = scientific.replace(" subsp.", ""), "subspecies" if "subsp." in scientific else "species"
+    hits = get_json(f"{API}?{urlencode({'q': scientific, 'rank': rank, 'per_page': 10})}")["results"]
     exact = [t for t in hits if t["name"].lower() == scientific.lower()]
     # A renamed species still matches on its old name; accept that only when it is unambiguous.
     taxon = exact[0] if exact else next((t for t in hits if (t.get("matched_term") or "").lower() == scientific.lower()), None)
@@ -45,7 +47,7 @@ def main():
                 problems += 1
                 print(f"  NO PHOTO {item['name']} ({sci})")
                 continue
-            if found["taxon"].lower() != sci.lower():
+            if found["taxon"].lower() != sci.replace(" subsp.", "").lower():
                 print(f"  note: iNaturalist now calls {sci} {found['taxon']}")
             species[sci] = found
     if species != (load("photos.json") or {}).get("species"):

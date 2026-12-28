@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:29:00+00:00",
+ "generated": "2026-12-28T02:48:56+00:00",
  "species": {
   "Colaptes auratus": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Colaptes_auratus_map.svg/1280px-Colaptes_auratus_map.svg.png",
@@ -83,7 +83,12 @@
   "Corvus corax": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Corvus_corax_map.jpg",
    "ratio": 1.832,
-   "legend": [],
+   "legend": [
+    {
+     "color": "#d62d2d",
+     "label": "Year-round"
+    }
+   ],
    "credit": "Unknown author, CC BY-SA 3.0, via Wikimedia Commons"
   },
   "Anas platyrhynchos": {
@@ -466,10 +471,15 @@
    "credit": "Ken Thomas, Public domain, via Wikimedia Commons"
   },
   "Dryobates pubescens": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Picoides_pubescens_distr.png/1280px-Picoides_pubescens_distr.png",
-   "ratio": 1.472,
-   "legend": [],
-   "credit": "Ulrich prokop, CC BY-SA 3.0, via Wikimedia Commons"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dryobates_pubescens_map.svg/1280px-Dryobates_pubescens_map.svg.png",
+   "ratio": 1.197,
+   "legend": [
+    {
+     "color": "#7137c8",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Jebbles, CC0, via Wikimedia Commons"
   },
   "Pandion haliaetus": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Wiki-Pandion_haliaetus.png/1280px-Wiki-Pandion_haliaetus.png",
@@ -793,10 +803,27 @@
    "credit": "Jebbles, CC0, via Wikimedia Commons"
   },
   "Dumetella carolinensis": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dumetella_carolinensis-map.jpg",
-   "ratio": 1.349,
-   "legend": [],
-   "credit": "No machine-readable author provided. Alois Staudacher~common, Public domain, via Wikimedia Commons"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Dumetella_carolinensis_map.svg/1280px-Dumetella_carolinensis_map.svg.png",
+   "ratio": 1.032,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
   },
   "Mergus merganser": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mergus_merganser_distr.png/1280px-Mergus_merganser_distr.png",
@@ -817,60 +844,6 @@
    ],
    "credit": "Andreas Trepte, CC BY-SA 2.5, via Wikimedia Commons"
   },
-  "Pinus ponderosa": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pinus_ponderosa_subspecies_range_map.png",
-   "ratio": 0.816,
-   "legend": [],
-   "credit": "MPF, Public domain, via Wikimedia Commons"
-  },
-  "Pseudotsuga menziesii": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudotsuga_menziesii_levila.png",
-   "ratio": 0.778,
-   "legend": [],
-   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
-  },
-  "Larix occidentalis": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Larix_occidentalis_range_map_1.png/1280px-Larix_occidentalis_range_map_1.png",
-   "ratio": 1.0,
-   "legend": [],
-   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
-  },
-  "Pinus contorta": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pinus_contorta_subspecies_range_map_2.png/1280px-Pinus_contorta_subspecies_range_map_2.png",
-   "ratio": 0.667,
-   "legend": [],
-   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
-  },
-  "Picea engelmannii": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Picea_engelmannii_levila.png",
-   "ratio": 1.333,
-   "legend": [],
-   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
-  },
-  "Abies lasiocarpa": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Abies_lasiocarpa_range_map_2.png/1280px-Abies_lasiocarpa_range_map_2.png",
-   "ratio": 1.0,
-   "legend": [],
-   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
-  },
-  "Abies grandis": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Abies_grandis_range_map_1.png/1280px-Abies_grandis_range_map_1.png",
-   "ratio": 1.0,
-   "legend": [],
-   "credit": "Elbert L. Little, Jr., U.S. Department of Agriculture, Fores, Public domain, via Wikimedia Commons"
-  },
-  "Thuja plicata": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Thuja_plicata_range.png",
-   "ratio": 0.787,
-   "legend": [],
-   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
-  },
-  "Tsuga heterophylla": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tsuga-heterophylla-range.png",
-   "ratio": 0.663,
-   "legend": [],
-   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
-  },
   "Pinus monticola": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Pinus_monticola_range_map_1.png/1280px-Pinus_monticola_range_map_1.png",
    "ratio": 0.771,
@@ -889,11 +862,77 @@
    "legend": [],
    "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
+  "Pinus ponderosa": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pinus_ponderosa_subspecies_range_map.png",
+   "ratio": 0.816,
+   "legend": [],
+   "credit": "MPF, Public domain, via Wikimedia Commons"
+  },
+  "Pinus contorta": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pinus_contorta_subspecies_range_map_2.png/1280px-Pinus_contorta_subspecies_range_map_2.png",
+   "ratio": 0.667,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Larix occidentalis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Larix_occidentalis_range_map_1.png/1280px-Larix_occidentalis_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
   "Larix lyallii": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Larix_lyallii_range_map_1.png/1280px-Larix_lyallii_range_map_1.png",
    "ratio": 1.0,
    "legend": [],
    "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Picea engelmannii": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Picea_engelmannii_levila.png",
+   "ratio": 1.333,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Picea glauca": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Picea_glauca_levila.PNG",
+   "ratio": 1.333,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Pseudotsuga menziesii": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudotsuga_menziesii_levila.png",
+   "ratio": 0.778,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Tsuga heterophylla": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tsuga-heterophylla-range.png",
+   "ratio": 0.663,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Tsuga mertensiana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tsuga_mertensiana_range_map.png/1280px-Tsuga_mertensiana_range_map.png",
+   "ratio": 0.628,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Abies grandis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Abies_grandis_range_map_1.png/1280px-Abies_grandis_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., U.S. Department of Agriculture, Fores, Public domain, via Wikimedia Commons"
+  },
+  "Abies lasiocarpa": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Abies_lasiocarpa_range_map_2.png/1280px-Abies_lasiocarpa_range_map_2.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Thuja plicata": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Thuja_plicata_range.png",
+   "ratio": 0.787,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
   "Juniperus scopulorum": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Juniperus_scopulorum_range_map.jpg",
@@ -901,9 +940,27 @@
    "legend": [],
    "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
-  "Populus tremuloides": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Populus_tremuloides_range_map_2.png/1280px-Populus_tremuloides_range_map_2.png",
+  "Taxus brevifolia": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Taxus_brevifolia_range_map.png",
+   "ratio": 0.683,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Salix scouleriana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Salix_scouleriana_range_map.png/1280px-Salix_scouleriana_range_map.png",
+   "ratio": 0.747,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Salix bebbiana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Salix_bebbiana_range_map_1.png/1280px-Salix_bebbiana_range_map_1.png",
    "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Salix amygdaloides": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Salix_amygdaloides_range_map.png/1280px-Salix_amygdaloides_range_map.png",
+   "ratio": 1.191,
    "legend": [],
    "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
@@ -912,6 +969,36 @@
    "ratio": 0.511,
    "legend": [],
    "credit": "http://www.na.fs.fed.us/spfo/pubs/silvics_manual/volume_2/po, Public domain, via Wikimedia Commons"
+  },
+  "Populus angustifolia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Populus_angustifolia_range_map_1.png/1280px-Populus_angustifolia_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Populus deltoides subsp. monilifera": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Populus_deltoides_range_map_1.png/1280px-Populus_deltoides_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Populus tremuloides": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Populus_tremuloides_range_map_2.png/1280px-Populus_tremuloides_range_map_2.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Alnus incana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alnus_incana_range.svg/1280px-Alnus_incana_range.svg.png",
+   "ratio": 2.801,
+   "legend": [],
+   "credit": "Giovanni Caudullo, CC BY 4.0, via Wikimedia Commons"
+  },
+  "Alnus alnobetula subsp. sinuata": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Alnus_viridis_ssp_sinuata_range_map_1.png/1280px-Alnus_viridis_ssp_sinuata_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
   },
   "Betula papyrifera": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Betula_papyrifera_range_map.jpg/1280px-Betula_papyrifera_range_map.jpg",
@@ -925,11 +1012,29 @@
    "legend": [],
    "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
-  "Alnus incana": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alnus_incana_range.svg/1280px-Alnus_incana_range.svg.png",
-   "ratio": 2.801,
+  "Prunus virginiana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Prunus_virginiana_range_map.jpg/1280px-Prunus_virginiana_range_map.jpg",
+   "ratio": 1.233,
    "legend": [],
-   "credit": "Giovanni Caudullo, CC BY 4.0, via Wikimedia Commons"
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Prunus emarginata": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Prunus_emarginata_range_map_1.png/1280px-Prunus_emarginata_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Amelanchier alnifolia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Amelanchier_alnifolia_range_map.jpg/1280px-Amelanchier_alnifolia_range_map.jpg",
+   "ratio": 1.043,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Crataegus douglasii": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Crataegus_douglasii_range_map.jpg",
+   "ratio": 0.629,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
   },
   "Acer glabrum": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Acer_glabrum_range_map.png",

@@ -86,20 +86,41 @@ main { flex: 1; position: relative; }
 .ticker .soft { font-size: 17px; }
 .ticker .more { text-align: right; }
 
-/* choosing what the Home strip shows */
-.mkhead { display: flex; justify-content: space-between; align-items: center; height: 92px; }
-.mkhead h1 { font-size: 38px; line-height: 1.1; }
-.mkhead button { background: var(--raised); border-radius: 14px; width: 150px; height: 72px; text-align: center; font-size: 24px; }
-.mkgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
-.mkgrid button { display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 16px; height: 98px; font-size: 23px; }
-.mkgrid button:disabled { opacity: .55; }
-.mkgrid b { font-weight: 500; }
-.mkgrid small { display: block; font-size: 17px; color: var(--soft); }
-.mkgrid .val { text-align: right; }
-.mkgrid i { width: 58px; height: 34px; border-radius: 17px; background: #46574d; position: relative; }
-.mkgrid i::after { content: ""; position: absolute; width: 26px; height: 26px; left: 4px; top: 4px; border-radius: 50%; background: var(--text); }
-.mkgrid [aria-checked="true"] i { background: var(--larch); }
-.mkgrid [aria-checked="true"] i::after { left: 28px; background: #17130a; }
+/* markets */
+#markets { display: grid; grid-template-columns: 380px 1fr; gap: 16px; }
+.mklist.list button { min-height: 62px; padding: 4px 16px; font-size: 21px; line-height: 1.2; }
+.mklist.list button[aria-current] { box-shadow: inset 5px 0 var(--larch); }
+.mkdetail { display: flex; flex-direction: column; justify-content: space-between; padding: 18px 26px; }
+.mktop { display: flex; justify-content: space-between; }
+.mktop h1 { font-size: 36px; line-height: 1.15; }
+.mkprice { text-align: right; }
+.mkprice b { display: block; font-size: 36px; line-height: 1.15; font-weight: 400; }
+.mkbar { display: flex; align-items: center; gap: 10px; }
+.mkbar button { width: 124px; height: 60px; border-radius: 12px; background: var(--raised); text-align: center; font-size: 21px; }
+.mkbar button[aria-current] { background: var(--larch); color: #17130a; font-weight: 500; }
+.mkbar p { margin-left: auto; font-size: 21px; }
+.mkbar b { font-weight: 500; }
+#pricechart { display: block; touch-action: none; }
+#pricechart text { fill: var(--soft); font-size: 17px; }
+#pricechart .grid { stroke: var(--line); }
+#pricechart .line { fill: none; stroke: var(--larch); stroke-width: 3; stroke-linejoin: round; }
+#pricechart .end, #cross circle { fill: var(--larch); stroke: var(--panel); stroke-width: 2; }
+#cross path { stroke: var(--text); stroke-width: 1.5; }
+.nochart { height: 340px; display: flex; align-items: center; justify-content: center; }
+.range52 { display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center; }
+.range52 span { display: block; font-size: 17px; }
+.range52 b { font-size: 24px; font-weight: 500; line-height: 1.2; }
+.range52 > div:last-child { text-align: right; }
+.track { position: relative; height: 8px; border-radius: 4px; background: #46574d; }
+.track i { position: absolute; top: -7px; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: var(--larch); border: 3px solid var(--panel); }
+.track p { position: absolute; top: 20px; left: 0; right: 0; text-align: center; font-size: 17px; }
+.mkhome { display: flex; align-items: center; gap: 16px; height: 64px; font-size: 21px; line-height: 1.2; }
+.mkhome:disabled { opacity: .6; }
+.mkhome small { display: block; font-size: 17px; color: var(--soft); }
+.mkhome i { width: 58px; height: 34px; border-radius: 17px; background: #46574d; position: relative; flex: none; }
+.mkhome i::after { content: ""; position: absolute; width: 26px; height: 26px; left: 4px; top: 4px; border-radius: 50%; background: var(--text); }
+.mkhome[aria-checked="true"] i { background: var(--larch); }
+.mkhome[aria-checked="true"] i::after { left: 28px; background: #17130a; }
 .up { color: #9bdc9b; } .down { color: var(--warn); }
 
 /* snow */
@@ -134,10 +155,11 @@ main { flex: 1; position: relative; }
 .thumbs button[aria-current] { border-color: var(--larch); }
 .thumbs .mapbtn { background: #0f1613; font-size: 18px; line-height: 1.15; text-align: center; }
 .range { background: #eef3f6; height: 100%; }
-.range img { width: 600px; height: 600px; }
-.key { position: absolute; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; gap: 4px 20px; padding: 10px 14px; background: #0f1613; font-size: 18px; }
-.key i { display: inline-block; width: 18px; height: 18px; border-radius: 4px; margin-right: 8px; vertical-align: -3px; }
-.range img { margin-top: 46px; }
+.range img { width: 600px; height: 610px; }
+.keyrow { display: flex; align-items: center; gap: 16px; margin-top: 12px; }
+.keyrow i { width: 44px; height: 44px; border-radius: 10px; border: 2px solid var(--soft); flex: none; }
+.keyrow b { display: block; font-size: 26px; line-height: 1.2; font-weight: 500; }
+.keyrow span { font-size: 20px; color: var(--soft); }
 .thumbs img { width: 100%; height: 100%; object-fit: cover; }
 .info { display: flex; flex-direction: column; min-height: 0; }
 .info h1 { font: 46px/1.1 var(--serif); }
