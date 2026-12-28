@@ -8,15 +8,25 @@ function marketPicks() {
   try { saved = JSON.parse(localStorage.getItem("markets")); } catch (e) { /* unreadable: use the defaults */ }
   return Array.isArray(saved) ? q.filter(x => saved.includes(x.symbol)) : q.filter(x => x.show);
 }
-const money = x => x.price == null ? "–" : (x.symbol[0] === "^" ? "" : "$") + x.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const change = x => x.pct == null ? "" : '<span class="' + (x.pct < 0 ? "down" : "up") + '">' + (x.pct < 0 ? "−" : "+") + Math.abs(x.pct).toFixed(2) + "%</span>";
-const quoteDate = () => { const t = DB.stocks && DB.stocks.quotes.map(x => x.time).filter(Boolean).sort().pop(); return t ? shortDate(isoDay(new Date(t))) : ""; };
+const unitOf = x => x.unit != null ? x.unit : x.symbol[0] === "^" ? "" : "$";       // "$", "%" for a yield, or "" for an index
+const plainPrice = (x, v) => v == null ? "–" : (unitOf(x) === "$" ? "$" : "") + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + (unitOf(x) === "%" ? "%" : "");
+const money = x => plainPrice(x, x.price);
+const moved = (n, unit) => n == null ? "" : Math.abs(n) < .005 ? '<span class="soft">0.00' + unit + "</span>" : '<span class="' + (n < 0 ? "down" : "up") + '">' + (n < 0 ? "−" : "+") + Math.abs(n).toFixed(2) + unit + "</span>";
+// A yield is already a percentage, so its change is given in points, not percent of a percent.
+const change = x => unitOf(x) === "%" ? moved(x.change, " pts") : moved(x.pct, "%");
+const priceDay = x => x.time ? shortDate(isoDay(new Date(x.time))) : "";
+// The date most prices share. Bitcoin and oil also trade when the stock market is closed, so they can be newer.
+function quoteDate() {
+  const n = {};
+  (DB.stocks ? DB.stocks.quotes : []).map(priceDay).filter(Boolean).forEach(d => { n[d] = (n[d] || 0) + 1; });
+  return Object.keys(n).sort((a, b) => n[b] - n[a])[0] || "";
+}
 
 function tickerStrip() {
   const p = marketPicks(), batches = [];
   for (let i = 0; i < p.length; i += PER_BATCH) batches.push(p.slice(i, i + PER_BATCH));
   if (batchShown >= batches.length) batchShown = 0;
-  const quote = x => '<span><span class="soft">' + esc(x.label) + "</span><br>" + money(x) + " " + change(x) + "</span>";
+  const quote = x => '<span><span class="soft">' + esc(x.label) + (priceDay(x) && priceDay(x) !== quoteDate() ? ", " + esc(priceDay(x)) : "") + "</span><br>" + money(x) + " " + change(x) + "</span>";
   return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : !p.length ? "<span>Choose what to show here</span>" :
     '<span class="batches">' + batches.map((b, i) => '<span class="batch' + (i === batchShown ? " on" : "") + '">' + b.map(quote).join("") + "</span>").join("") + "</span>") +
     '<span class="soft more">' + esc(quoteDate()) + "<br>Charts ›</span></button>";
@@ -37,12 +47,11 @@ function toggleMarket(symbol) {
 
 let marketPick = null, span = "30";      // symbol and time range on the chart
 
-const plainPrice = (x, v) => money({ symbol: x.symbol, price: v });
-
 function marketSeries(symbol) {
   const h = DB.history && DB.history[symbol];
   if (!h) return [];
-  const rows = h.days.map((d, i) => ({ d, v: h.close[i] }));
+  const now = isoDay(new Date());      // Bitcoin's day changes at midnight in London, so its latest can be dated tomorrow
+  const rows = h.days.map((d, i) => ({ d: d > now ? now : d, v: h.close[i] }));
   if (span === "365") return rows;
   const from = new Date(); from.setDate(from.getDate() - 30);
   return rows.filter(r => r.d >= isoDay(from));
@@ -88,12 +97,16 @@ function renderMarkets() {
   const quotes = DB.stocks.quotes, on = marketPicks().map(q => q.symbol);
   const x = quotes.find(q => q.symbol === marketPick) || quotes[0], rows = marketSeries(x.symbol), is = on.includes(x.symbol);
   marketPick = x.symbol;
-  const move = rows.length > 1 ? (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
+  const move = rows.length > 1 ? unitOf(x) === "%" ? x.price - rows[0].v : (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
   const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
+  const old = el.querySelector(".mklist"), top = old ? old.scrollTop : 0;
   el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
-      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(quoteDate()) + "</span></span></div></div>" +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(priceDay(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
-      (move == null ? "" : change({ pct: move }) + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
-    (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : ((1 - x.price / x.high) * 100).toFixed(1) + "% below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
+      (move == null ? "" : moved(move, unitOf(x) === "%" ? " pts" : "%") + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
+    (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : (unitOf(x) === "%" ? (x.high - x.price).toFixed(2) + " pts" : ((1 - x.price / x.high) * 100).toFixed(1) + "%") + " below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
     '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + "><i></i><span>Show on Home<small>" + on.length + " chosen" + (on.length > PER_BATCH ? ", shown " + PER_BATCH + " at a time" : "") + "</small></span></button></div>";
+  el.querySelector(".mklist").scrollTop = top;
+  const on1 = el.querySelector(".mklist [aria-current]");
+  if (on1) on1.scrollIntoView({ block: "nearest" });
 }
