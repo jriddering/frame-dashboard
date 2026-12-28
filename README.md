@@ -43,12 +43,13 @@ All are optional. The matching feature stays off until they are set.
 
 - `FIREBASE_SERVICE_ACCOUNT`: the full service account JSON, for resort reports
 - `ICAL_URL` and `CALENDAR_KEY`: both are needed for the calendar. This repo is public, so events are always
-  encrypted before they are saved. Open the page once on the frame with `#k=<CALENDAR_KEY>` at the end of the address.
+  encrypted before they are saved. Set `ICAL_URL` first, then run the command below with the frame connected with adb. It makes the
+  key, saves it to GitHub and gives it to the frame without showing it.
 
-Make a key with:
+Calendar key:
 
 ```powershell
-python -c "import secrets; print(secrets.token_urlsafe(32))"
+python scripts/setup_calendar_key.py
 ```
 
 ## Run locally
