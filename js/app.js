@@ -1,5 +1,5 @@
 "use strict";
-const FILES = ["weather", "snow", "season", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
+const FILES = ["weather", "snow", "season", "areas", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card
@@ -38,7 +38,7 @@ async function loadData() {
 loadData.seen = {};
 
 function goHome() {
-  pick.birds = pick.trees = resortPick = marketPick = dayPick = null;
+  pick.birds = pick.trees = resortPick = areaPick = officePick = marketPick = dayPick = null;
   monthStep = 0;
   talkOpen = false;
   span = "30";
@@ -57,7 +57,9 @@ document.addEventListener("click", e => {
   else if (d.go) show(d.go);
   else if (d.talk) { talkOpen = true; renderWeather(); }
   else if (d.place) { talkOpen = false; placePick = Number(d.place); renderWeather(); }
-  else if (d.resort !== undefined) { resortPick = d.resort || null; resortTab = "conditions"; renderSnow(); }
+  else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }
+  else if (d.area !== undefined) { areaPick = d.area || null; officePick = null; renderSnow(); }
+  else if (d.office !== undefined) { officePick = d.office || null; renderSnow(); }
   else if (d.resortTab) { resortTab = d.resortTab; renderSnow(); }
   else if (d.step) stepSpecies(tab, d.step);
   else if (d.market) toggleMarket(d.market);

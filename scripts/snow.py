@@ -3,6 +3,7 @@ from datetime import date
 from statistics import median
 
 from common import get_json, load, miles, now_iso, save
+import areas as area_pages
 import resorts
 
 # ---- settings
@@ -127,3 +128,7 @@ def build():
     save("snow.json", {"generated": now_iso(), "snowline": cur["generated"],
                        "reports": {"status": rep["status"], "date": rep["date"], "days": rep["days"]},
                        "outlook": outlook(cur, areas, stations), "resorts": out})
+    try:
+        area_pages.build(cur, places, stations, areas, grid)
+    except Exception as e:
+        print(f"  snow: area pages failed ({type(e).__name__}: {e}); keeping the last ones")

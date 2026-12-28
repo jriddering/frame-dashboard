@@ -216,6 +216,23 @@ main { flex: 1; position: relative; }
 .snowrows b { font-weight: 500; text-align: right; }
 .d0 { background: #36617c; } .d1 { background: #4a86a8; } .d2 { background: #6cabc9; } .d3 { background: #9dd0e4; } .d4 { background: #e6f6fc; }
 
+.arearows > * { width: 100%; display: grid; grid-template-columns: 1fr 112px 112px 26px; align-items: center; text-align: right; }
+.arearows > div { font-size: 17px; }
+.arearows button { height: 54px; padding: 0; border-top: 1px solid var(--line); font-size: 23px; }
+.arearows span:first-child { text-align: left; }
+.back { height: 52px; margin-bottom: 12px; padding: 0 20px 0 14px; border-radius: 12px; background: var(--raised); font-size: 20px; }
+.more { height: 52px; margin-top: 14px; padding: 0 18px; border-radius: 12px; background: var(--raised); font-size: 20px; }
+.office h2 { margin-top: 0; }
+.detail .point { padding-left: 22px; position: relative; margin-top: 8px; font-size: 21px; line-height: 1.4; }
+.detail .point::before { content: ""; position: absolute; left: 4px; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--larch); }
+.places { table-layout: fixed; }
+.places th { width: 82px; } .places th:first-child { width: auto; }
+.places td { font-size: 20px; padding: 7px 0; }
+.places small { color: var(--soft); font-size: 16px; white-space: nowrap; }
+.fulltalk h2 { font-size: 24px; color: var(--larch); }
+.fulltalk h3 { margin-top: 12px; font-size: 21px; font-weight: 500; }
+.fulltalk p:not(.point) { margin-top: 10px; font-size: 21px; line-height: 1.45; }
+
 /* birds and trees */
 .species { display: grid; grid-template-columns: 600px 1fr; gap: 20px; height: 764px; }
 .photo { position: relative; border-radius: 16px; overflow: hidden; background: var(--panel); height: 100%; }

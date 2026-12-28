@@ -64,12 +64,15 @@ function meteogram(hours) {
   return '<div class="mlabels">' + labels + '</div><div class="mscroll"><svg width="' + w + '" height="' + total + '">' + s + "</svg></div>";
 }
 
+const discussionText = d => d.sections.map(s => "<h2>" + esc(s.title) + "</h2>" +
+  s.rows.map(([kind, text]) => kind === "li" ? '<p class="point">' + esc(text) + "</p>" : kind === "h" ? "<h3>" + esc(text) + "</h3>" : "<p>" + esc(text) + "</p>").join("")).join("");
+const issuedAt = iso => weekday(isoDay(new Date(iso)), "long").replace("Today", "today") + " at " + timeOf(iso);
+
 function discussionPanel(d) {
   if (!d) return '<div class="panel talk"><p>The forecast discussion has not loaded yet</p></div>';
-  const day = isoDay(new Date(d.issued)), old = hoursOld(d.issued) > 24;
+  const old = hoursOld(d.issued) > 24;
   return '<div class="panel talk"><div><h1>Forecast discussion</h1><p class="' + (old ? "alert" : "soft") + '">National Weather Service Missoula, ' +
-    esc(weekday(day, "long").replace("Today", "today") + " at " + timeOf(d.issued)) + "</p>" + d.sections.map(s => "<h2>" + esc(s.title) + "</h2>" +
-      s.rows.map(([kind, text]) => kind === "li" ? '<p class="point">' + esc(text) + "</p>" : kind === "h" ? "<h3>" + esc(text) + "</h3>" : "<p>" + esc(text) + "</p>").join("")).join("") + "</div></div>";
+    esc(issuedAt(d.issued)) + "</p>" + discussionText(d) + "</div></div>";
 }
 
 function renderWeather() {

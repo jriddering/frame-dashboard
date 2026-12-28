@@ -3,6 +3,7 @@ const OUTLOOK = "outlook";
 const NOT_OPENING = ["Maverick"];     // same as the scraper's report page; update each season
 let resortPick = null;    // null = 5-day chart, OUTLOOK = snow forecast by area, otherwise a resort name
 let resortTab = "conditions";
+let areaPick = null, officePick = null;      // a mountain area, and the forecast office whose full discussion is open
 
 function mayBeOld(r) {
   const day = DB.snow.reports.date;
@@ -50,13 +51,46 @@ function bars(days) {
 
 const fact = (label, val) => "<div><b class='num'>" + val + "</b><span>" + esc(label) + "</span></div>";
 
+const back = (attr, label) => '<button class="back" ' + attr + ">‹ " + esc(label) + "</button>";
+
 function outlookDetail() {
+  if (officePick) return officeDetail();
+  if (areaPick) return areaDetail();
   const o = DB.snow.outlook;
-  const table = list => '<table class="rows num"><tr><th></th><th>Next 3 days</th><th>Next 7 days</th></tr>' + list.map(a =>
-    "<tr><td>" + esc(a.name) + "</td><td>" + inches(a.s3) + "</td><td>" + inches(a.s7) + "</td></tr>").join("") + "</table>";
+  const table = list => '<div class="arearows num"><div class="soft"><span></span><span>Next 3 days</span><span>Next 7 days</span><span></span></div>' + list.map(a =>
+    '<button data-area="' + esc(a.name) + '"><span>' + esc(a.name) + "</span><span>" + inches(a.s3) + "</span><span>" + inches(a.s7) + '</span><span class="soft">›</span></button>').join("") + "</div>";
   return "<h1>" + esc(o.headline) + "</h1><h2>Near Missoula</h2>" + table(o.areas.filter(a => a.near)) +
     "<h2>Farther out</h2>" + table(o.areas.filter(a => !a.near)) +
     '<p class="soft" style="margin-top:14px;font-size:17px">Typical mountain snowfall in each area, from National Weather Service forecasts via Snowline.</p>';
+}
+
+// Forecasters' key points, warnings, avalanche danger, daily snow and every place in one mountain area.
+function areaDetail() {
+  const o = DB.snow.outlook.areas.find(a => a.name === areaPick), all = DB.areas, a = all && all.areas[areaPick];
+  let h = back('data-area=""', "All areas") + "<h1>" + esc(areaPick) + "</h1>";
+  if (!a) return h + '<p class="line">Details for this area have not loaded yet</p>';
+  h += a.alerts.filter(w => new Date(w.ends) > Date.now()).map(w => '<p class="alert line">' + esc(w.event) + " until " + esc(issuedAt(w.ends)) + ", " + esc(w.where) + "</p>").join("");
+  a.offices.forEach(id => {
+    const f = all.offices[id];
+    if (!f || !(f.bullets.length || f.sections.length)) return;
+    h += '<div class="says office"><h2>' + esc(f.office) + " forecasters" + (f.issued ? ", " + esc(issuedAt(f.issued)) : "") + "</h2>" + f.bullets.map(b => '<p class="point">' + esc(b) + "</p>").join("") +
+      (f.sections.length ? '<button class="more" data-office="' + esc(id) + '">Full ' + esc(f.office) + " discussion ›</button>" : "") + "</div>";
+  });
+  if (o && o.days.length) h += "<h2>Typical mountain snow by day</h2>" + bars(o.days);
+  if (a.avalanche.length) h += "<h2>Backcountry avalanche danger</h2>" + a.avalanche.map(z => '<p class="line"><span class="level l' + Number(z.level) + '">' + esc(z.danger) + "</span> " + esc(z.zone) + "</p>").join("");
+  const group = (kind, title, note) => {
+    const list = a.places.filter(p => p.kind === kind);
+    return !list.length ? "" : "<h2>" + title + '</h2><table class="rows places num"><tr><th>' + note + "</th><th>Depth</th><th>3 days</th><th>7 days</th>" + (kind === "peak" ? "" : "<th>Season</th>") + "</tr>" + list.map(p =>
+      "<tr><td>" + esc(p.name) + (p.elev ? " <small>" + feet(p.elev) + "</small>" : "") + "</td><td>" + (p.ground == null ? "–" : (p.about ? "~" : "") + inches(p.ground)) + "</td><td>" + inches(p.s3) + "</td><td>" + inches(p.s7) + "</td>" +
+      (kind === "peak" ? "" : "<td>" + known(p.season, "%") + "</td>") + "</tr>").join("") + "</table>";
+  };
+  return h + group("peak", "Passes and ski areas", "~ is modeled depth") + group("snotel", "SNOTEL sites", "Season is snow water vs. median") + group("town", "Towns", "Season is snowfall vs. normal");
+}
+
+function officeDetail() {
+  const f = DB.areas && DB.areas.offices[officePick];
+  return '<div class="fulltalk">' + back('data-office=""', areaPick || "Area") + "<h1>" + esc(f ? f.office : "") + " forecast discussion</h1>" +
+    (f && f.sections.length ? '<p class="soft">National Weather Service, ' + esc(issuedAt(f.issued)) + "</p>" + discussionText(f) : "<p>The discussion has not loaded yet</p>") + "</div>";
 }
 
 const facts = list => '<div class="facts three">' + list.map(x => fact(x[0], x[1])).join("") + "</div>";
@@ -137,18 +171,20 @@ function resortDetail(r) {
     RESORT_TABS[resortTab][1](r);
 }
 
-let snowShown = "";
+let snowShown = "", snowView = "";
 function renderSnow() {
   const el = $("snow");
   if (!DB.snow) { el.innerHTML = '<div class="panel">Snow data has not loaded yet</div>'; snowShown = ""; return; }
   const r = DB.snow.resorts.find(x => x.name === resortPick);
   // Nothing new to show: leave the page alone, so scrolling and the season chart are not reset.
-  const what = [resortPick, resortTab, DB.snow.generated, DB.season && DB.season.generated, isoDay(new Date())].join("|");
+  const view = [resortPick, resortTab, areaPick, officePick].join("|"), what = [view, DB.snow.generated, DB.areas && DB.areas.generated, DB.season && DB.season.generated, isoDay(new Date())].join("|");
   if (el.firstChild && what === snowShown) return;
   snowShown = what;
-  const old = el.querySelector(".list"), top = old ? old.scrollTop : 0;
+  const old = el.querySelector(".list"), top = old ? old.scrollTop : 0, was = el.querySelector(".detail"), down = was && view === snowView ? was.scrollTop : 0;
+  snowView = view;
   el.innerHTML = '<div class="panel list">' + snowList() + '</div><div class="panel detail">' + (r ? resortDetail(r) : resortPick === OUTLOOK ? outlookDetail() : snowChart()) + "</div>";
   el.querySelector(".list").scrollTop = top;
+  el.querySelector(".detail").scrollTop = down;      // new data keeps your place; a new page starts at the top
   const on = el.querySelector(".list [aria-current]");
   if (on) on.scrollIntoView({ block: "nearest" });
 }
