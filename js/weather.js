@@ -1,6 +1,6 @@
 "use strict";
 let placePick = 0;        // which place is showing, shared by the Home card and this tab
-let talkOpen = false;     // the forecast discussion is showing in place of the charts
+let wxPane = "";          // "talk" (forecast discussion) or "alerts" when one is showing in place of the charts
 
 // Charts and the hourly grid are one drawing, so every value lines up under its hour.
 const COL = 46, HEAD = 48, ROW = 29;
@@ -79,19 +79,20 @@ function renderWeather() {
   const el = $("weather"), w = DB.weather;
   if (!w) { el.innerHTML = '<div class="panel">Weather has not loaded yet</div>'; return; }
   const old = el.querySelector(".mscroll"), left = old ? old.scrollLeft : 0, was = el.querySelector(".talk"), top = was ? was.scrollTop : 0;
-  const p = w.places[placePick], n = p.now;
+  const p = w.places[placePick], n = p.now, warned = nws.current(), made = p.updated || w.generated;
   // Drop hours that have passed since the data was made.
   const hours = p.hours.filter(h => new Date(h.t).getTime() + 36e5 > Date.now());
   const wind = n.wind == null ? "" : n.wind < 3 ? "Calm" : "Wind " + (n.dir ? n.dir + " " : "") + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
-  const stale = hoursOld(w.generated) > 3;
-  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && !talkOpen ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
-    '<button data-talk="1"' + (talkOpen ? " aria-current" : "") + ">Discussion</button>" +
-    '<div class="wxnow"><div style="text-align:right">' + esc(n.text) + (p.alerts.length ? '<div class="alert">' + esc(p.alerts.map(a => a.event).join(", ")) + "</div>" : "") +
-    '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(w.generated))).replace("Today", "today") + " " + timeOf(w.generated))
+  const stale = hoursOld(made) > 3;
+  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && !wxPane ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
+    '<button data-pane="talk"' + (wxPane === "talk" ? " aria-current" : "") + ">Discussion</button>" +
+    (warned.length || wxPane === "alerts" ? '<button data-pane="alerts" class="' + (warned.length ? warned[0].level : "") + '"' + (wxPane === "alerts" ? " aria-current" : "") + ">Alerts" + (warned.length > 1 ? " (" + warned.length + ")" : "") + "</button>" : "") +
+    '<div class="wxnow"><div style="text-align:right">' + esc(n.text) +
+    '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(made))).replace("Today", "today") + " " + timeOf(made))
       : n.observed ? "At the airport, " + timeOf(n.time) : "Forecast for this hour") + "</div></div>" +
     wxIcon(n.text, n.isDay) + '<b class="num">' + deg(n.temp) + "</b><div>" + esc(wind) + '<div class="soft">' + (n.rh == null ? "" : "Humidity " + n.rh + "%") + "</div></div></div></div>" +
-    (talkOpen ? discussionPanel(w.discussion) : '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");
+    (wxPane === "alerts" ? alertsPanel() : wxPane === "talk" ? discussionPanel(w.discussion) : '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");
   const sc = el.querySelector(".mscroll");
   if (sc) sc.scrollLeft = left;
-  if (talkOpen) el.querySelector(".talk").scrollTop = top;
+  if (wxPane) el.querySelector(".talk").scrollTop = top;
 }

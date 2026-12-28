@@ -1,4 +1,5 @@
 """National Weather Service conditions and forecasts -> data/weather.json (no key needed).
+The page loads the same things itself (js/nws.js); this file is its fallback and holds the discussion.
 Turah has no NWS station, so its current conditions are the forecast for this hour."""
 import re
 from datetime import datetime, timedelta, timezone
@@ -18,6 +19,7 @@ DAYS = 7
 HOURS = 72
 MAX_OBS_AGE_HOURS = 2.5
 NWS = "https://api.weather.gov"
+ALERT_FIELDS = ("event", "sent", "onset", "ends", "expires", "senderName", "description", "instruction")
 DUR_RE = re.compile(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?")
 COMPASS = "N NNE NE ENE E ESE SE SSE S SSW SW WSW W WNW NW NNW".split()
 
@@ -132,8 +134,8 @@ def one(place):
         now = obs
     return {"id": place["id"], "name": place["name"], "elev": round(value(grid, "elevation") * 3.28084),
             "now": {**now, "isDay": h["day"]}, "days": daily(periods, snow_by_day(grid)), "hours": hours,
-            "alerts": [{"event": a["properties"]["event"],
-                        "ends": a["properties"].get("ends") or a["properties"].get("expires")} for a in alerts]}
+            "alerts": [{k: a["properties"].get(k) for k in ALERT_FIELDS} for a in alerts
+                       if a["properties"].get("status") == "Actual"]}
 
 
 def build():

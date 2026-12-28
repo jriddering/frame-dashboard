@@ -12,14 +12,13 @@ function tickClock() {
 function weatherCard() {
   const w = DB.weather;
   const layer = (p, i) => {
-    const n = p.now, a = p.alerts[0], today = isoDay(new Date());
+    const n = p.now, today = isoDay(new Date());
     const wind = n.wind == null ? "" : n.wind < 3 ? ", calm" : ", wind " + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
-    const old = hoursOld(w.generated) > 3;
-    const note = old ? "Last updated " + weekday(isoDay(new Date(w.generated))).replace("Today", "today") + " " + timeOf(w.generated)
+    const old = hoursOld(p.updated || w.generated) > 3;
+    const note = old ? "Last updated " + weekday(isoDay(new Date(p.updated || w.generated))).replace("Today", "today") + " " + timeOf(p.updated || w.generated)
       : n.observed ? "Measured at the airport, " + timeOf(n.time) : "Forecast for this hour";
     return '<div class="place' + (i === placePick ? " on" : "") + '"><div class="temp num"><span>' + esc(p.name) + "</span>" + wxIcon(n.text, n.isDay) + deg(n.temp) +
-      '</div><div class="cond">' + esc(n.text + wind) + (a ? '<div class="alert">' + esc(a.event) + (p.alerts.length > 1 ? " +" + (p.alerts.length - 1) : "") + "</div>"
-        : '<div class="' + (old ? "alert" : "soft") + '">' + esc(note) + "</div>") + '</div><div class="days">' +
+      '</div><div class="cond"><div class="say">' + esc(n.text + wind) + '</div><div class="' + (old ? "alert" : "soft") + '">' + esc(note) + '</div></div><div class="days">' +
       p.days.filter(d => d.date >= today).slice(0, 5).map(d => d.hi == null && d.date === today
         // Once the day's high has passed, only tonight's low is left to show.
         ? "<div><span>Tonight</span>" + wxIcon(d.text, false) + '<span class="num"><span class="soft">Low</span> <b>' + deg(d.lo) + '</b></span><span class="soft num">' + (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>"
@@ -113,15 +112,15 @@ function agenda() {
 const eventRows = rows => rows.map((r, i) => '<div class="event' + (i && rows[i - 1].day === r.day ? " same" : "") + '"><span class="soft">' +
   (i && rows[i - 1].day === r.day ? "" : weekday(r.day) + ", " + shortDate(r.day)) + "</span><span>" + dot(r) + esc(r.title) + '</span><span class="soft">' + esc(r.when) + "</span></div>").join("");
 
-const HOME_EVENTS = 5;
+const HOME_EVENTS = 5, EVENTS_BY_ALERT = 3;      // an alert takes the room of two rows
 function eventsCard() {
   if (!events) return '<div class="panel events"><h2>Coming up</h2><p class="soft">The calendar is not connected on this screen</p></div>';
   const rows = agenda();
   return '<button class="panel events" data-go="calendar"><h2>Coming up <span>Full month ›</span></h2>' +
-    (eventRows(rows.slice(0, HOME_EVENTS)) || "<p>Nothing in the next two weeks</p>") + "</button>";
+    (eventRows(rows.slice(0, nws.current().length ? EVENTS_BY_ALERT : HOME_EVENTS)) || "<p>Nothing in the next two weeks</p>") + "</button>";
 }
 function renderHome() {
-  $("home").innerHTML = '<div class="col">' + weatherCard() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
+  $("home").innerHTML = '<div class="col">' + weatherCard() + alertBanner() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
   tickClock();
   document.querySelectorAll("#home .cond").forEach(el => el.classList.toggle("tight", el.offsetHeight > 56));      // three lines would cross the forecast row
   const p = document.querySelector(".pheno p");          // long notes step down a little so the bird keeps its space

@@ -1,6 +1,7 @@
 "use strict";
 const FILES = ["weather", "snow", "season", "areas", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
+const ALERTS_MS = 3 * 60 * 1000;       // ask the Weather Service about warnings
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card, and each batch in the price strip
 const RELOAD_HOUR = 3;                 // once a night, load any new version of the page itself
@@ -31,16 +32,25 @@ async function loadData() {
   await importNotes();
   const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
   if (readNotes.last !== own) { readNotes.last = own; changed = true; }
+  nws.apply();
   await unlockCalendar();
   if (changed || !loadData.done) RENDER[tab]();
   loadData.done = true;
+  loadLive();
 }
 loadData.seen = {};
+
+// Not awaited by loadData: the saved copy shows at once and the live one replaces it a moment later.
+async function loadLive() {
+  const redraw = () => { if (tab === "home" || tab === "weather") RENDER[tab](); };
+  nws.loadAlerts().then(changed => { if (changed) redraw(); });
+  if (await nws.loadPlaces()) { nws.apply(); redraw(); }
+}
 
 function goHome() {
   pick.birds = pick.trees = resortPick = areaPick = officePick = marketPick = dayPick = null;
   monthStep = 0;
-  talkOpen = false;
+  wxPane = "";
   span = "30";
   $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
@@ -55,8 +65,8 @@ document.addEventListener("click", e => {
   if (d.tab === "home" && tab === "home") loadData();     // tapping Home while on Home refreshes it
   else if (d.tab) show(d.tab);
   else if (d.go) show(d.go);
-  else if (d.talk) { talkOpen = true; renderWeather(); }
-  else if (d.place) { talkOpen = false; placePick = Number(d.place); renderWeather(); }
+  else if (d.pane) { if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
+  else if (d.place) { wxPane = ""; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }
   else if (d.area !== undefined) { areaPick = d.area || null; officePick = null; renderSnow(); }
   else if (d.office !== undefined) { officePick = d.office || null; renderSnow(); }
@@ -86,6 +96,7 @@ setInterval(() => {
   if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > IDLE_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
 }, 5000);
 
+setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
 setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");
 checkNight();

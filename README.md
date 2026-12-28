@@ -1,7 +1,7 @@
 # Frame Dashboard
 
 A touch dashboard for a wall-mounted 10.1" Onn photo frame (1280x800, Android 13, WebView 106).
-It is a static page on GitHub Pages. A GitHub Action is scheduled every 15 minutes to refresh the data, but GitHub often skips runs, sometimes for hours.
+It is a static page on GitHub Pages. A GitHub Action is scheduled every 15 minutes to refresh the data, but GitHub often skips runs, sometimes for hours. The frame therefore loads weather and alerts itself from the National Weather Service (`js/nws.js`), weather every 15 minutes and alerts every 3. `data/weather.json` is the fallback, and holds the forecast discussion. If you change a place, change it in both `js/nws.js` and `scripts/weather.py`.
 
 ## Files you can edit
 
