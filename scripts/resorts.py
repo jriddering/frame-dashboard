@@ -2,6 +2,7 @@
 Needs the FIREBASE_SERVICE_ACCOUNT environment variable (the service account JSON itself)."""
 import json
 import os
+import re
 from urllib.parse import quote
 
 COLLECTION = "snow_reports"
@@ -32,11 +33,28 @@ def number(x):
     return round(n, 1) if n == n and abs(n) < 1e5 else None
 
 
+COMMENT_LENGTH = 600
+NOTHING = ("", "n/a", "none", "null", "nan", "no major bulletin found.")
+
+
+def text(key, x):
+    s = re.sub(r"\s+", " ", str(x or "")).strip()
+    if key in ("lifts_open", "runs_open"):
+        s = re.sub(r"(\d)\.0\b", r"\1", s)                                    # "7.0" -> "7"
+        s = re.sub(r"(\d)\s*(?:/|of)\s*(\d)", r"\1 of \2", s)               # "4 / 5", "4of 4" -> "4 of 5"
+    if len(s) > COMMENT_LENGTH:
+        s = s[:COMMENT_LENGTH].rsplit(" ", 1)[0].rstrip(" ,.;:-") + "…"
+    return None if s.lower() in NOTHING else s
+
+
 def clean(doc):
     out = {k: number(doc.get(k)) for k in NUMBERS}
     for k in TEXTS:
-        s = str(doc.get(k) or "").strip()
-        out[k] = None if s.lower() in ("", "n/a", "none", "null", "nan") else s[:400]
+        out[k] = text(k, doc.get(k))
+    # The scraper adds this tag when a resort's own page has not been updated.
+    if out["comments"] and "[STALE]" in out["comments"]:
+        out["stale"] = True
+        out["comments"] = text("comments", out["comments"].replace("[STALE]", ""))
     new = [v for v in (out["snow_24h_summit"], out["snow_24h_base"]) if v is not None]
     out["new24"] = max(new) if new else None
     return out

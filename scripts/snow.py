@@ -94,6 +94,9 @@ def build():
         rep = {"status": "error", "date": (old.get("reports") or {}).get("date"),
                "by_name": {r["name"]: r["report"] for r in old.get("resorts", []) if r.get("report")}}
 
+    odd = sorted(str(n) for n in set(rep["by_name"]) - set(RESORTS))
+    if odd:
+        print("  snow: reports for resorts not on the list:", ", ".join(odd))
     hills = [p for p in places if p["kind"] != "town" and cur["forecast"].get(grid(p))]
     points = hills + [s for s in stations if cur["forecast"].get(grid(s))]
     out = []

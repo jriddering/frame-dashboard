@@ -33,7 +33,7 @@ function resortDetail(r) {
   let h = "<h1>" + esc(r.name) + "</h1><div class='soft'>" + r.miles + " miles from Missoula, straight line</div>";
   if (p) {
     const old = st.date && (Date.now() - fromDay(st.date)) / 864e5 > 2;
-    h += "<h2>Resort report" + (st.date ? ", " + esc(shortDate(st.date)) : "") + (old ? ' <span class="alert">(old)</span>' : "") + '</h2><div class="facts">' +
+    h += "<h2>Resort report" + (st.date ? ", " + esc(shortDate(st.date)) : "") + (old || p.stale ? ' <span class="alert">(may be old)</span>' : "") + '</h2><div class="facts">' +
       fact("New in 24 hours", inches(p.new24)) + fact("Overnight", inches(p.snow_overnight)) + fact("Base", inches(p.base_depth)) + fact("Summit", inches(p.summit_depth)) + "</div>";
     const extra = [["Lifts open", p.lifts_open], ["Runs open", p.runs_open], ["Surface", p.conditions_surface]].filter(x => x[1]);
     if (extra.length) h += '<p style="margin-top:10px">' + extra.map(x => '<span class="soft">' + x[0] + ":</span> " + esc(x[1])).join("&emsp;") + "</p>";
