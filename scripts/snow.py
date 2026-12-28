@@ -8,7 +8,7 @@ import resorts
 
 # ---- settings
 SNOWLINE = "https://mtmalapps.github.io/snowline/data"
-HOME = (46.8721, -113.9940)             # Missoula; resorts are listed nearest first
+HOME = (46.8721, -113.9940)             # Missoula; downtown
 NEAR_AREAS = ("missoula", "bitterroot", "flathead", "pintler", "stjoe", "panhandle")
 MIN_INCHES = 1.0                        # an area counts as "getting snow" from this amount
 FORECAST_MAX_MILES = 12                 # farthest forecast point allowed to stand in for a resort
@@ -23,6 +23,28 @@ RESORTS = {
     "Great Divide": (46.748900, -112.328513), "Bear Paw": (48.162084, -109.679937),
     "Silver Mountain": (47.499070, -116.119163), "Turner Mountain": (48.609788, -115.648756),
     "Schweitzer": (48.377785, -116.633436), "Fernie": (49.4650, -115.0920),
+}
+# Driving miles from downtown Missoula to the base area by normal winter roads. Looked up once with
+# OpenStreetMap routing (OSRM); the shortest summer routes over forest roads were ruled out.
+DRIVING_MILES = {
+    "Snowbowl": 13,
+    "Discovery": 93,
+    "Lost Trail": 97,
+    "Lookout Pass": 105,
+    "Blacktail": 121,
+    "Great Divide": 127,
+    "Silver Mountain": 130,
+    "Big Mountain": 144,
+    "Maverick": 169,
+    "Teton Pass": 196,
+    "Turner Mountain": 215,
+    "Bridger Bowl": 217,
+    "Showdown": 223,
+    "Schweitzer": 223,
+    "Fernie": 234,
+    "Big Sky": 242,
+    "Bear Paw": 286,
+    "Red Lodge Mountain": 358,
 }
 
 
@@ -114,7 +136,7 @@ def build():
         zone_id = cur["avyByStation"].get(p["id"]) if p else None
         z = next((z for z in cur["avyZones"] if z["id"] == zone_id), None)
         out.append({
-            "name": name, "miles": round(miles(*HOME, lat, lon)), "report": rep["by_name"].get(name),
+            "name": name, "miles": DRIVING_MILES[name], "report": rep["by_name"].get(name),
             "recent": rep["recent"].get(name),
             "modeled": (cur["modeled"].get(p["id"]) or {}).get("depth") if p else None,
             "forecast": fc and {"point": p["name"], "away": d, "elev": fc["elevFt"], "s24": fc["s24"],

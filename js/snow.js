@@ -166,7 +166,7 @@ const RESORT_TABS = { conditions: ["Conditions", conditionsTab], snotel: ["SNOTE
 
 function resortDetail(r) {
   const p = r.report, day = p && /^\d{4}-\d\d-\d\d/.exec(p.last_updated || "");
-  return "<h1>" + esc(r.name) + '</h1><div class="soft">' + r.miles + " miles from Missoula" + (day ? ". Reported " + esc(shortDate(day[0])) : "") + (mayBeOld(r) ? ", " + OLD : "") + "</div>" +
+  return "<h1>" + esc(r.name) + '</h1><div class="soft">' + r.miles + " driving miles from Missoula" + (day ? ". Reported " + esc(shortDate(day[0])) : "") + (mayBeOld(r) ? ", " + OLD : "") + "</div>" +
     '<div class="tabs">' + Object.keys(RESORT_TABS).map(k => '<button data-resort-tab="' + k + '"' + (k === resortTab ? " aria-current" : "") + ">" + RESORT_TABS[k][0] + "</button>").join("") + "</div>" +
     RESORT_TABS[resortTab][1](r);
 }
