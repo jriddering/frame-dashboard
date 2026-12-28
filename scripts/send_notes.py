@@ -1,5 +1,5 @@
-"""Copy the naturalist notes from private/phenology.json to the frame. They are never published.
-Needs the frame connected with adb. Run again after editing the notes."""
+"""Copy the naturalist notes (private/phenology.json) and calendar colors (private/event_colors.json) to the frame.
+They are never published. Needs the frame connected with adb. Run again after editing either file."""
 import json
 import re
 import subprocess
@@ -11,7 +11,8 @@ from pathlib import Path
 PORT = 8771
 WAIT_SECONDS = 60
 HOME_BUTTON = ("48", "62")              # tapping Home while on Home makes the page look for notes
-NOTES = Path(__file__).resolve().parent.parent / "private" / "phenology.json"
+PRIVATE = Path(__file__).resolve().parent.parent / "private"
+NOTES, COLORS = PRIVATE / "phenology.json", PRIVATE / "event_colors.json"
 done = threading.Event()
 
 
@@ -35,8 +36,9 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", "application/json")
         self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
-        self.wfile.write(BODY)
-        done.set()
+        self.wfile.write(FILES.get(self.path, b"{}"))
+        if self.path == "/colors.json":      # the page asks for this one last
+            done.set()
 
     def log_message(self, *args):
         pass
@@ -49,7 +51,8 @@ def adb(*args):
 
 if __name__ == "__main__":
     notes = clean(json.loads(NOTES.read_text(encoding="utf-8")))
-    BODY = json.dumps(notes, ensure_ascii=False).encode()
+    colors = json.loads(COLORS.read_text(encoding="utf-8")) if COLORS.exists() else []
+    FILES = {"/notes.json": json.dumps(notes, ensure_ascii=False).encode(), "/colors.json": json.dumps(colors).encode()}
     server = HTTPServer(("127.0.0.1", PORT), Handler)
     threading.Thread(target=server.serve_forever, daemon=True).start()
     adb("reverse", f"tcp:{PORT}", f"tcp:{PORT}")
@@ -60,5 +63,5 @@ if __name__ == "__main__":
                 break
     finally:
         adb("reverse", "--remove", f"tcp:{PORT}")
-    print(f"Sent {len(notes)} notes to the frame" if done.is_set() else "The frame did not ask for the notes. Is the dashboard showing?")
+    print(f"Sent {len(notes)} notes and {len(colors)} colors to the frame" if done.is_set() else "The frame did not ask for the notes. Is the dashboard showing?")
     sys.exit(0 if done.is_set() else 1)

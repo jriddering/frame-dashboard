@@ -22,6 +22,8 @@ The 50 birds are the most-reported species in eBird data from 2018 to 2026 (via 
 The notes come from a printed calendar, so they are never published. They stay in `private/phenology.json`, which git
 ignores, and on the frame itself. To send them, connect the frame with adb, leave the dashboard on Home, and run
 `python scripts/send_notes.py` (add the device name if more than one is connected).
+The same command sends calendar colors from `private/event_colors.json`, a list like
+`[{"match": "dentist", "color": "#f6bf26"}]` that colors any event with that text in its title. The first match wins.
 Run it again if Fully's data is cleared. A date with no note shows the most recent earlier one and its date.
 
 ## Generated files (do not edit)
@@ -44,9 +46,7 @@ Sunrise, sunset and moon phase are calculated on the page (`js/sky.js`).
 All are optional. The matching feature stays off until they are set.
 
 - `FIREBASE_SERVICE_ACCOUNT`: the full service account JSON, for resort reports
-- `CALENDAR_FEED_URL`: web app address of `scripts/calendar_feed.gs`, for every ticked calendar with its Google colors.
-  It is used in place of `ICAL_URL` when both are set. Anyone with this address can read the calendars, so keep it secret.
-- `ICAL_URL` and `CALENDAR_KEY`: the simpler way, for one calendar without colors. This repo is public, so events are always
+- `ICAL_URL` and `CALENDAR_KEY`: both are needed for the calendar. This repo is public, so events are always
   encrypted before they are saved. Set `ICAL_URL` first, then run the command below with the frame connected with adb. It makes the
   key, saves it to GitHub and gives it to the frame without showing it.
 

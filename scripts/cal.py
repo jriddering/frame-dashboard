@@ -1,13 +1,11 @@
 """Calendar events, last month through six months ahead -> data/calendar.json, always encrypted (this repo is public).
-Needs CALENDAR_KEY (32 random bytes, base64url) and one address: CALENDAR_FEED_URL (our own Google script,
-scripts/calendar_feed.gs, which has colors) or ICAL_URL (Google's .ics address for one calendar).
-With the key or both addresses missing, no events are fetched or published."""
+Needs two secrets: ICAL_URL (the .ics address) and CALENDAR_KEY (32 random bytes, base64url).
+With either one missing, no events are fetched or published."""
 import base64
 import hashlib
 import hmac
 import json
 import os
-import re
 import urllib.request
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
@@ -42,28 +40,9 @@ def read_events(ics, today=None):
         item = {"title": str(e.get("SUMMARY", "Busy")), "start": start.isoformat(), "end": end.isoformat(), "allDay": all_day}
         if e.get("LOCATION"):
             item["place"] = str(e["LOCATION"])
-        if e.get("COLOR"):
-            item["color"] = str(e["COLOR"])
         out.append(item)
-    print("calendar address includes colors:", any("color" in x for x in out))
-    return in_order(out)
-
-
-def read_feed(text):
-    """Events from scripts/calendar_feed.gs."""
-    out = []
-    for e in json.loads(text)["events"]:
-        item = {"title": str(e["title"]), "start": e["start"], "end": e["end"], "allDay": bool(e["allDay"])}
-        if e.get("place"):
-            item["place"] = str(e["place"])
-        if re.fullmatch(r"#[0-9a-fA-F]{6}", e.get("color") or ""):
-            item["color"] = e["color"].lower()
-        out.append(item)
-    return in_order(out)
-
-
-def in_order(events):
-    return sorted(events, key=lambda x: (x["start"][:10], not x["allDay"], x["start"], x["title"]))
+    out.sort(key=lambda x: (x["start"][:10], not x["allDay"], x["start"], x["title"]))
+    return out
 
 
 def encrypt(events, key_text):
@@ -81,16 +60,15 @@ def encrypt(events, key_text):
 
 
 def build():
-    feed, key = os.environ.get("CALENDAR_FEED_URL"), os.environ.get("CALENDAR_KEY")
-    url = feed or os.environ.get("ICAL_URL")
+    url, key = os.environ.get("ICAL_URL"), os.environ.get("CALENDAR_KEY")
     if not (url and key):
         save("calendar.json", {"status": "off"})
         return
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            text = r.read()
-        body = encrypt(read_feed(text) if feed else read_events(text), key)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ics = r.read()
+        body = encrypt(read_events(ics), key)
     except Exception as e:
         # The message could contain the private address, so report only the type.
         raise RuntimeError(f"calendar failed: {type(e).__name__}") from None

@@ -29,7 +29,8 @@ async function loadData() {
     } catch (e) { console.warn("Could not load " + f, e); }
   }));
   await importNotes();
-  if (readNotes.last !== localStorage.getItem("notes")) { readNotes.last = localStorage.getItem("notes"); changed = true; }
+  const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
+  if (readNotes.last !== own) { readNotes.last = own; changed = true; }
   await unlockCalendar();
   if (changed || !loadData.done) RENDER[tab]();
   loadData.done = true;

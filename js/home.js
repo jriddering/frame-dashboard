@@ -43,9 +43,10 @@ function readNotes() { try { return JSON.parse(localStorage.getItem("notes")) ||
 async function importNotes() {
   if (!/; wv\)/.test(navigator.userAgent)) return;      // only the frame ever receives notes
   try {
-    const r = await fetch("http://127.0.0.1:8771/notes.json");
-    const notes = await r.json();
+    const get = async name => (await fetch("http://127.0.0.1:8771/" + name + ".json")).json();
+    const notes = await get("notes");
     if (Object.keys(notes).length) localStorage.setItem("notes", JSON.stringify(notes));
+    localStorage.setItem("eventColors", JSON.stringify(await get("colors")));
   } catch (e) { /* normal: nothing is being sent */ }
 }
 function notesCard() {
@@ -98,12 +99,12 @@ function agenda() {
     const day = first < day0 ? day0 : first;      // something already under way counts as today
     if (BIRTHDAY.test(e.title)) {
       const name = e.title.replace(/\bhappy\b/i, "").replace(/(['’]s)?\s*\b(birthday|b-?day)\b/i, "").replace(/^[\s:!,-]+|[\s:!,-]+$/g, "") || e.title;
-      if (!shared[day]) rows.push(shared[day] = { day, color: e.color, names: [], when: "" });
+      if (!shared[day]) rows.push(shared[day] = { day, names: [], when: "" });
       if (!shared[day].names.some(x => x.toLowerCase() === name.toLowerCase())) shared[day].names.push(name);
       return;
     }
     const last = lastDay(e);
-    rows.push({ day, color: e.color, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
+    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
   });
   rows.forEach(r => { if (r.names) r.title = r.names.length === 1 && BIRTHDAY.test(r.names[0]) ? r.names[0] : (r.names.length > 1 ? "Birthdays: " : "Birthday: ") + r.names.join(", "); });
   return rows.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);

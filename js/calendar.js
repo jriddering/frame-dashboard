@@ -13,15 +13,20 @@ const onDay = day => (events || []).filter(e => e.start.slice(0, 10) <= day && l
   .sort((a, b) => (isBar(b) - isBar(a)) || (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
 const isBar = e => e.allDay || lastDay(e) > e.start.slice(0, 10);      // drawn as a filled bar, as Google does
 
-// Google's color for an event, with dark or light text, whichever reads better on it.
-const hue = e => /^#[0-9a-f]{6}$/i.test(e.color || "") ? e.color : "";
+// Google's calendar address leaves out event colors, so they are matched by title. The list lives only on the frame (see README).
+function readColors() { try { return JSON.parse(localStorage.getItem("eventColors")) || []; } catch (e) { return []; } }
+function hue(e) {
+  const rule = readColors().find(r => e.title.toLowerCase().includes(r.match.toLowerCase()));
+  return rule && /^#[0-9a-f]{6}$/i.test(rule.color) ? rule.color : "";
+}
+// Dark or light text, whichever reads better on the color.
 function barStyle(e) {
   const c = hue(e);
   if (!c) return "";
   const [r, g, b] = [1, 3, 5].map(i => Math.pow(parseInt(c.slice(i, i + 2), 16) / 255, 2.2));
   return ' style="background:' + c + ";color:" + (.2126 * r + .7152 * g + .0722 * b > .18 ? "#0f1613" : "#fff") + '"';
 }
-const dot = e => hue(e) ? '<em style="background:' + hue(e) + '"></em>' : "";
+const dot = e => readColors().length ? '<em style="background:' + (hue(e) || "var(--lilac)") + '"></em>' : "";
 
 function dayCell(day, month, room) {
   const list = onDay(day), shown = list.length > room ? list.slice(0, room - 1) : list, t = isoDay(new Date());
