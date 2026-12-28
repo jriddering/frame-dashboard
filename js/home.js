@@ -98,19 +98,19 @@ function agenda() {
     const day = first < day0 ? day0 : first;      // something already under way counts as today
     if (BIRTHDAY.test(e.title)) {
       const name = e.title.replace(/\bhappy\b/i, "").replace(/(['’]s)?\s*\b(birthday|b-?day)\b/i, "").replace(/^[\s:!,-]+|[\s:!,-]+$/g, "") || e.title;
-      if (!shared[day]) rows.push(shared[day] = { day, names: [], when: "" });
+      if (!shared[day]) rows.push(shared[day] = { day, color: e.color, names: [], when: "" });
       if (!shared[day].names.some(x => x.toLowerCase() === name.toLowerCase())) shared[day].names.push(name);
       return;
     }
     const last = lastDay(e);
-    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
+    rows.push({ day, color: e.color, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
   });
   rows.forEach(r => { if (r.names) r.title = r.names.length === 1 && BIRTHDAY.test(r.names[0]) ? r.names[0] : (r.names.length > 1 ? "Birthdays: " : "Birthday: ") + r.names.join(", "); });
   return rows.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
 }
 // The date shows once for each day.
 const eventRows = rows => rows.map((r, i) => '<div class="event' + (i && rows[i - 1].day === r.day ? " same" : "") + '"><span class="soft">' +
-  (i && rows[i - 1].day === r.day ? "" : weekday(r.day) + ", " + shortDate(r.day)) + "</span><span>" + esc(r.title) + '</span><span class="soft">' + esc(r.when) + "</span></div>").join("");
+  (i && rows[i - 1].day === r.day ? "" : weekday(r.day) + ", " + shortDate(r.day)) + "</span><span>" + dot(r) + esc(r.title) + '</span><span class="soft">' + esc(r.when) + "</span></div>").join("");
 
 const HOME_EVENTS = 5;
 function eventsCard() {

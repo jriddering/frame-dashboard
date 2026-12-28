@@ -44,7 +44,9 @@ Sunrise, sunset and moon phase are calculated on the page (`js/sky.js`).
 All are optional. The matching feature stays off until they are set.
 
 - `FIREBASE_SERVICE_ACCOUNT`: the full service account JSON, for resort reports
-- `ICAL_URL` and `CALENDAR_KEY`: both are needed for the calendar. This repo is public, so events are always
+- `CALENDAR_FEED_URL`: web app address of `scripts/calendar_feed.gs`, for every ticked calendar with its Google colors.
+  It is used in place of `ICAL_URL` when both are set. Anyone with this address can read the calendars, so keep it secret.
+- `ICAL_URL` and `CALENDAR_KEY`: the simpler way, for one calendar without colors. This repo is public, so events are always
   encrypted before they are saved. Set `ICAL_URL` first, then run the command below with the frame connected with adb. It makes the
   key, saves it to GitHub and gives it to the frame without showing it.
 

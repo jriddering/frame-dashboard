@@ -13,11 +13,21 @@ const onDay = day => (events || []).filter(e => e.start.slice(0, 10) <= day && l
   .sort((a, b) => (isBar(b) - isBar(a)) || (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
 const isBar = e => e.allDay || lastDay(e) > e.start.slice(0, 10);      // drawn as a filled bar, as Google does
 
+// Google's color for an event, with dark or light text, whichever reads better on it.
+const hue = e => /^#[0-9a-f]{6}$/i.test(e.color || "") ? e.color : "";
+function barStyle(e) {
+  const c = hue(e);
+  if (!c) return "";
+  const [r, g, b] = [1, 3, 5].map(i => Math.pow(parseInt(c.slice(i, i + 2), 16) / 255, 2.2));
+  return ' style="background:' + c + ";color:" + (.2126 * r + .7152 * g + .0722 * b > .18 ? "#0f1613" : "#fff") + '"';
+}
+const dot = e => hue(e) ? '<em style="background:' + hue(e) + '"></em>' : "";
+
 function dayCell(day, month, room) {
   const list = onDay(day), shown = list.length > room ? list.slice(0, room - 1) : list, t = isoDay(new Date());
   return '<button class="day' + (day.slice(0, 7) === month ? "" : " other") + (day === t ? " today" : "") + '" data-day="' + day + '" aria-label="' +
     esc(fromDay(day).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }) + ", " + list.length + (list.length === 1 ? " entry" : " entries")) + '"><b class="num">' + Number(day.slice(8)) + "</b>" +
-    shown.map(e => '<span class="' + (isBar(e) ? "bar" : "timed") + '">' + (isBar(e) ? "" : "<i>" + clock(e.start).replace(" ", "").replace("M", "").toLowerCase() + "</i> ") + esc(e.title) + "</span>").join("") +
+    shown.map(e => '<span class="' + (isBar(e) ? "bar" : "timed") + '"' + (isBar(e) ? barStyle(e) : "") + ">" + (isBar(e) ? "" : dot(e) + "<i>" + clock(e.start).replace(" ", "").replace("M", "").toLowerCase() + "</i> ") + esc(e.title) + "</span>").join("") +
     (shown.length < list.length ? '<span class="more">+' + (list.length - shown.length) + " more</span>" : "") + "</button>";
 }
 
@@ -30,7 +40,7 @@ function dayPanel(day) {
   };
   return '<button class="shade" data-day="" aria-label="Close"></button><div class="daybox" role="dialog"><header><button data-day="' + addDays(day, -1) + '" aria-label="Previous day">‹</button><h1>' +
     esc(fromDay(day).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })) + '</h1><button data-day="' + addDays(day, 1) + '" aria-label="Next day">›</button></header><div class="entries">' +
-    (list.map(e => '<div><span class="soft">' + esc(when(e)) + "</span><p>" + esc(e.title) + (e.place ? '<small class="soft">' + esc(e.place) + "</small>" : "") + "</p></div>").join("") || '<p class="none soft">Nothing on this day</p>') +
+    (list.map(e => '<div><span class="soft">' + esc(when(e)) + "</span><p>" + dot(e) + esc(e.title) + (e.place ? '<small class="soft">' + esc(e.place) + "</small>" : "") + "</p></div>").join("") || '<p class="none soft">Nothing on this day</p>') +
     '</div><button class="close" data-day="">Close</button></div>';
 }
 

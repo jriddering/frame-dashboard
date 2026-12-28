@@ -98,6 +98,8 @@ main { flex: 1; position: relative; }
 .day .bar { background: #453c5e; border-radius: 5px; }
 .day .timed i { font-style: normal; color: var(--lilac); }
 .day .more { color: var(--soft); }
+#calendar em, .event em { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; border: 1px solid #ffffff59; }
+#calendar .entries em, .event em { width: 14px; height: 14px; margin-right: 10px; }
 /* one day's entries */
 .shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #080c0acc; }
 .daybox { position: absolute; top: 50px; left: 212px; width: 760px; max-height: 700px; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px 24px; }

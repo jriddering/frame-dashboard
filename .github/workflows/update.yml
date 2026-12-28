@@ -33,6 +33,7 @@ jobs:
       - name: Refresh live data
         env:
           ICAL_URL: ${{ secrets.ICAL_URL }}
+          CALENDAR_FEED_URL: ${{ secrets.CALENDAR_FEED_URL }}
           CALENDAR_KEY: ${{ secrets.CALENDAR_KEY }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: python scripts/update_data.py
