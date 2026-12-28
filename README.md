@@ -18,7 +18,7 @@ Run `git pull` before editing on your computer, because the action commits new d
 
 | File | Source |
 |---|---|
-| `weather.json` | National Weather Service |
+| `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. |
 | `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), plus resort reports from Firestore |
 | `stocks.json` | Yahoo's unofficial chart endpoint, which could stop working without notice |
 | `calendar.json` | Google Calendar, encrypted |

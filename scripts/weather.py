@@ -1,20 +1,69 @@
-"""National Weather Service conditions, forecast and alerts -> data/weather.json (no key needed)."""
+"""National Weather Service conditions and forecasts -> data/weather.json (no key needed).
+Turah has no NWS station, so its current conditions are the forecast for this hour."""
+import re
+from datetime import datetime, timedelta, timezone
+
 from common import get_json, now_iso, save
 
 # ---- settings
-PLACE = "Missoula"
-LAT, LON = 46.8721, -113.9940
-STATION = "KMSO"
+# Turah's point is 0.8 mi west of town on purpose: the square over the town averages in the hills (4,600 ft),
+# while this one sits at 3,399 ft, close to the valley floor.
+PLACES = [
+    {"id": "turah", "name": "Turah", "lat": 46.8236, "lon": -113.8296, "station": None},
+    {"id": "missoula", "name": "Missoula", "lat": 46.8721, "lon": -113.9940, "station": "KMSO"},
+]
 DAYS = 5
+HOURS = 72
+MAX_OBS_AGE_HOURS = 2.5
 NWS = "https://api.weather.gov"
+DUR_RE = re.compile(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?")
+COMPASS = "N NNE NE ENE E ESE SE SSE S SSW SW WSW W WNW NW NNW".split()
 
 
 def f_from_c(c):
     return None if c is None else round(c * 9 / 5 + 32)
 
 
+def mph(kmh):
+    return None if kmh is None else round(kmh * 0.621371)
+
+
 def value(props, key):
     return (props.get(key) or {}).get("value")
+
+
+def by_hour(layer, spread=False):
+    """NWS grid layer -> {UTC hour: value}. Totals (rain, snow) are spread evenly over their period."""
+    out = {}
+    for v in (layer or {}).get("values", []):
+        if v["value"] is None:
+            continue
+        start, dur = v["validTime"].split("/")
+        d, h, m = (int(x or 0) for x in DUR_RE.fullmatch(dur).groups())
+        n = max(1, int(timedelta(days=d, hours=h, minutes=m).total_seconds() // 3600))
+        t = datetime.fromisoformat(start).astimezone(timezone.utc)
+        for i in range(n):
+            out[t + timedelta(hours=i)] = v["value"] / n if spread else v["value"]
+    return out
+
+
+def hourly(periods, grid):
+    gust, wet, snow = by_hour(grid.get("windGust")), by_hour(grid.get("quantitativePrecipitation"), True), \
+        by_hour(grid.get("snowfallAmount"), True)
+    rows = []
+    now = datetime.now(timezone.utc)
+    for p in periods:
+        t = datetime.fromisoformat(p["startTime"]).astimezone(timezone.utc)
+        if t + timedelta(hours=1) <= now:
+            continue
+        speeds = [int(x) for x in re.findall(r"\d+", p["windSpeed"] or "")]
+        rows.append({"t": p["startTime"], "temp": p["temperature"], "rh": value(p, "relativeHumidity"),
+                     "dir": p["windDirection"], "wind": max(speeds) if speeds else None, "gust": mph(gust.get(t)),
+                     "pop": value(p, "probabilityOfPrecipitation"),
+                     "wet": None if t not in wet else round(wet[t] / 25.4, 3),
+                     "snow": None if t not in snow else round(snow[t] / 25.4, 2),
+                     "text": p["shortForecast"], "day": p["isDaytime"]})
+    return rows[:HOURS]
 
 
 def daily(periods):
@@ -37,30 +86,44 @@ def daily(periods):
     return [days[k] for k in sorted(days)][:DAYS]
 
 
-def build():
-    point = get_json(f"{NWS}/points/{LAT},{LON}")["properties"]
-    periods = get_json(point["forecast"])["properties"]["periods"]
-    hour = get_json(point["forecastHourly"])["properties"]["periods"][0]
+def observation(station):
+    """Latest station reading, or None if it is missing or old."""
+    if not station:
+        return None
     try:
-        obs = get_json(f"{NWS}/stations/{STATION}/observations/latest")["properties"]
+        o = get_json(f"{NWS}/stations/{station}/observations/latest")["properties"]
     except Exception as e:
-        print(f"  weather: no observation ({e}); using the hourly forecast")
-        obs = {}
-    temp, wind, gust = f_from_c(value(obs, "temperature")), value(obs, "windSpeed"), value(obs, "windGust")
-    observed = temp is not None
-    alerts = get_json(f"{NWS}/alerts/active?point={LAT},{LON}")["features"]
-    save("weather.json", {
-        "generated": now_iso(), "place": PLACE,
-        "now": {
-            "temp": temp if observed else hour["temperature"],
-            "text": (obs.get("textDescription") if observed else None) or hour["shortForecast"],
-            "wind": None if wind is None else round(wind * 0.621371),
-            "gust": None if gust is None else round(gust * 0.621371),
-            "observed": observed, "time": obs.get("timestamp") if observed else hour["startTime"],
-            "isDay": hour["isDaytime"],
-        },
-        "next": {"name": periods[0]["name"], "text": periods[0]["detailedForecast"]},
-        "days": daily(periods),
-        "alerts": [{"event": a["properties"]["event"], "ends": a["properties"].get("ends")
-                    or a["properties"].get("expires")} for a in alerts],
-    })
+        print(f"  weather: {station} not available ({type(e).__name__})")
+        return None
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(o["timestamp"])
+    if value(o, "temperature") is None or age > timedelta(hours=MAX_OBS_AGE_HOURS):
+        return None
+    deg = value(o, "windDirection")
+    rh = value(o, "relativeHumidity")
+    return {"temp": f_from_c(value(o, "temperature")), "text": o.get("textDescription"),
+            "rh": None if rh is None else round(rh), "wind": mph(value(o, "windSpeed")),
+            "gust": mph(value(o, "windGust")), "dir": None if deg is None else COMPASS[round(deg / 22.5) % 16],
+            "time": o["timestamp"], "observed": True}
+
+
+def one(place):
+    point = get_json(f"{NWS}/points/{place['lat']},{place['lon']}")["properties"]
+    periods = get_json(point["forecast"])["properties"]["periods"]
+    grid = get_json(point["forecastGridData"])["properties"]
+    hours = hourly(get_json(point["forecastHourly"])["properties"]["periods"], grid)
+    alerts = get_json(f"{NWS}/alerts/active?point={place['lat']},{place['lon']}")["features"]
+    h = hours[0]
+    now = {"temp": h["temp"], "text": h["text"], "rh": h["rh"], "wind": h["wind"], "gust": h["gust"],
+           "dir": h["dir"], "time": h["t"], "observed": False}
+    obs = observation(place["station"])
+    if obs:
+        obs["text"] = obs["text"] or h["text"]
+        now = obs
+    return {"id": place["id"], "name": place["name"], "elev": round(value(grid, "elevation") * 3.28084),
+            "now": {**now, "isDay": h["day"]}, "days": daily(periods), "hours": hours,
+            "alerts": [{"event": a["properties"]["event"],
+                        "ends": a["properties"].get("ends") or a["properties"].get("expires")} for a in alerts]}
+
+
+def build():
+    save("weather.json", {"generated": now_iso(), "places": [one(p) for p in PLACES]})

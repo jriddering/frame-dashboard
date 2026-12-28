@@ -14,10 +14,10 @@ h1, h2 { font-weight: 500; }
 .soft { color: var(--soft); }
 .num { font-variant-numeric: tabular-nums; }
 
-#rail { width: 124px; display: flex; flex-direction: column; gap: 8px; padding: 12px 10px; background: #0a0f0d; }
-#rail button { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
-  border-radius: 16px; font-size: 21px; color: var(--soft); }
-#rail svg { width: 52px; height: 52px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+#rail { width: 96px; display: flex; flex-direction: column; gap: 6px; padding: 18px 8px; background: #0a0f0d; }
+#rail button { height: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  border-radius: 14px; font-size: 18px; color: var(--soft); }
+#rail svg { width: 36px; height: 36px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 #rail button[aria-current] { background: var(--larch); color: #17130a; font-weight: 500; }
 
 main { flex: 1; position: relative; }
@@ -26,15 +26,19 @@ main { flex: 1; position: relative; }
 .panel h2 { font-size: 21px; color: var(--soft); }
 
 /* home */
-#home { display: grid; grid-template-columns: 636px 1fr; grid-template-rows: 318px 1fr 58px; gap: 16px; }
-.nowcard { display: flex; flex-direction: column; justify-content: space-between; }
-.nowtop { display: flex; justify-content: space-between; align-items: flex-start; }
-#clock { font-size: 92px; line-height: .95; font-weight: 300; letter-spacing: -2px; }
-#clock small { font-size: 32px; letter-spacing: 0; margin-left: 8px; }
-#date { font-size: 25px; margin-top: 8px; }
-.temp { display: flex; align-items: center; justify-content: flex-end; gap: 12px; font-size: 80px; line-height: .95; font-weight: 300; }
-.temp svg { width: 78px; height: 78px; }
-.cond { text-align: right; margin-top: 8px; font-size: 21px; max-width: 290px; }
+#home { display: grid; grid-template-columns: 660px 1fr; grid-template-rows: 318px 1fr 58px; gap: 16px; }
+.nowcard { position: relative; display: block; width: 100%; }
+.clockbox { position: absolute; left: 22px; top: 18px; }
+#clock { font-size: 88px; line-height: .95; font-weight: 300; letter-spacing: -2px; }
+#clock small { font-size: 30px; letter-spacing: 0; margin-left: 8px; }
+#date { font-size: 24px; margin-top: 8px; }
+.place { position: absolute; left: 22px; right: 22px; top: 18px; bottom: 14px; opacity: 0; transition: opacity 1.2s; }
+.place.on { opacity: 1; }
+.temp { display: flex; align-items: center; justify-content: flex-end; gap: 10px; font-size: 72px; line-height: 1; font-weight: 300; }
+.temp span { font-size: 28px; font-weight: 500; color: var(--larch); }
+.temp svg { width: 62px; height: 62px; }
+.cond { text-align: right; margin: 6px 0 0 auto; font-size: 20px; max-width: 330px; }
+.nowcard .days { position: absolute; left: 0; right: 0; bottom: 0; }
 .days { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); padding-top: 12px; }
 .days div { display: flex; flex-direction: column; align-items: center; gap: 2px; }
 .days svg { width: 42px; height: 42px; }
@@ -109,3 +113,22 @@ main { flex: 1; position: relative; }
 .controls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-top: 14px; }
 .controls button { background: var(--raised); border-radius: 14px; height: 84px; text-align: center; font-size: 24px; }
 button:active { opacity: .7; }
+
+/* weather detail */
+#weather { display: flex; flex-direction: column; gap: 12px; }
+.wxhead { display: flex; align-items: center; gap: 12px; height: 84px; }
+.wxhead button { width: 172px; height: 76px; border-radius: 14px; background: var(--panel); text-align: center; font-size: 25px; color: var(--soft); }
+.wxhead button[aria-current] { background: var(--larch); color: #17130a; font-weight: 500; }
+.wxnow { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 21px; }
+.wxnow svg { width: 56px; height: 56px; }
+.wxnow b { font-size: 60px; font-weight: 300; line-height: 1; }
+.meteo { flex: 1; display: flex; padding: 10px 0 10px 18px; }
+.mlabels { width: 122px; flex: none; font-size: 18px; }
+.mlabels div { display: flex; flex-direction: column; justify-content: center; }
+.mlabels small { color: var(--soft); font-size: 16px; }
+.mscroll { overflow-x: auto; flex: 1; scrollbar-width: none; }
+.mscroll::-webkit-scrollbar { display: none; }
+.mscroll svg { display: block; }
+.mscroll text { fill: var(--text); font-size: 18px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.mscroll text.dim { fill: var(--soft); }
+.mscroll text.dayname { text-anchor: start; font-weight: 500; fill: var(--larch); }

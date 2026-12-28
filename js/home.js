@@ -8,22 +8,31 @@ function tickClock() {
   $("date").textContent = d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
 }
 
+// The clock stays put while the weather beside it fades between places.
 function weatherCard() {
   const w = DB.weather;
-  let right = '<div class="cond soft">Weather has not loaded yet</div>', days = "";
-  if (w) {
-    const n = w.now, a = w.alerts[0];
-    const wind = n.wind == null ? "" : n.wind < 3 ? ", calm" : ", wind " + n.wind + (n.gust ? " to " + n.gust : "") + " mph";
-    const old = hoursOld(w.generated) > 3 ? '<div class="alert">As of ' + esc(weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated)) + "</div>" : "";
-    right = '<div class="temp num">' + wxIcon(n.text, n.isDay) + deg(n.temp) + '</div><div class="cond">' + esc(n.text + wind) +
-      (a ? '<div class="alert">' + esc(a.event) + (w.alerts.length > 1 ? " +" + (w.alerts.length - 1) : "") + "</div>" : "") + old + "</div>";
-    const today = isoDay(new Date());
-    days = w.days.filter(d => d.date >= today).map(d => '<div><span>' + weekday(d.date) + "</span>" + wxIcon(d.text, true) +
-      '<span class="num"><b>' + deg(d.hi) + '</b> <span class="soft">' + deg(d.lo) + '</span></span><span class="soft num">' +
-      (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>").join("");
-  }
-  return '<div class="panel nowcard"><div class="nowtop"><div><div id="clock" class="num"></div><div id="date"></div></div><div>' +
-    right + '</div></div><div class="days">' + days + "</div></div>";
+  const layer = (p, i) => {
+    const n = p.now, a = p.alerts[0], today = isoDay(new Date());
+    const wind = n.wind == null ? "" : n.wind < 3 ? ", calm" : ", wind " + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
+    const old = hoursOld(w.generated) > 3;
+    const note = old ? "Last updated " + weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated)
+      : n.observed ? "Airport at " + timeOf(n.time) : "Forecast for this hour";
+    return '<div class="place' + (i === placePick ? " on" : "") + '"><div class="temp num"><span>' + esc(p.name) + "</span>" + wxIcon(n.text, n.isDay) + deg(n.temp) +
+      '</div><div class="cond">' + esc(n.text + wind) + (a ? '<div class="alert">' + esc(a.event) + (p.alerts.length > 1 ? " +" + (p.alerts.length - 1) : "") + "</div>"
+        : '<div class="' + (old ? "alert" : "soft") + '">' + esc(note) + "</div>") + '</div><div class="days">' +
+      p.days.filter(d => d.date >= today).map(d => "<div><span>" + weekday(d.date) + "</span>" + wxIcon(d.text, true) +
+        '<span class="num"><b>' + deg(d.hi) + '</b> <span class="soft">' + deg(d.lo) + '</span></span><span class="soft num">' +
+        (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>").join("") + "</div></div>";
+  };
+  return '<button class="panel nowcard" data-go="weather"><div class="clockbox"><div id="clock" class="num"></div><div id="date"></div></div>' +
+    (w ? w.places.map(layer).join("") : '<div class="cond soft">Weather has not loaded yet</div>') + "</button>";
+}
+
+function fadeWeather() {
+  const layers = document.querySelectorAll("#home .place");
+  if (tab !== "home" || layers.length < 2) return;
+  placePick = (placePick + 1) % layers.length;
+  layers.forEach((el, i) => el.classList.toggle("on", i === placePick));
 }
 
 function phenologyCard() {

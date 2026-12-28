@@ -2,11 +2,12 @@
 const FILES = ["weather", "snow", "stocks", "calendar", "phenology", "birds", "trees", "photos"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
+const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card
 const RELOAD_HOUR = 3;                 // once a night, load any new version of the page itself
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
 const started = Date.now();
 
-const RENDER = { home: renderHome, snow: renderSnow, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
+const RENDER = { home: renderHome, weather: renderWeather, snow: renderSnow, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
 
 function show(name) {
   tab = name;
@@ -35,6 +36,7 @@ loadData.seen = {};
 
 function goHome() {
   pick.birds = pick.trees = resortPick = null;
+  $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
   $("snow").innerHTML = "";
   show("home");
@@ -46,6 +48,7 @@ document.addEventListener("click", e => {
   const d = b.dataset;
   if (d.tab) show(d.tab);
   else if (d.go) show(d.go);
+  else if (d.place) { placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; renderSnow(); }
   else if (d.step) stepSpecies(tab, d.step);
   else if (d.shot) { shot[tab] = Number(d.shot); renderSpecies(tab); }
@@ -66,5 +69,6 @@ setInterval(() => {
   if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > IDLE_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
 }, 5000);
 
+setInterval(fadeWeather, FADE_MS);
 show("home");
 loadData();
