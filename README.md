@@ -46,3 +46,14 @@ python scripts/update_data.py
 python scripts/fetch_photos.py
 python -m http.server 8770
 ```
+
+## Setting up the frame again
+
+1. Install Fully Kiosk Browser and set its Start URL to `https://jriddering.github.io/frame-dashboard/`.
+2. In Fully: turn on Fullscreen Mode, Keep Screen On and Launch on Boot, and set Screen Orientation to Landscape.
+   Allow "Display over other apps" and notifications.
+3. Allow Fully in the frame's own background manager, or it will not start after a restart:
+   `adb shell am start -n com.softwinner.awmanager/.AwManager`
+4. Keep Frameo installed. It manages the Wi-Fi.
+
+To change Fully's settings, swipe in from the left edge of the screen.
