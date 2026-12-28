@@ -37,7 +37,8 @@ async function loadData() {
 loadData.seen = {};
 
 function goHome() {
-  pick.birds = pick.trees = resortPick = marketPick = null;
+  pick.birds = pick.trees = resortPick = marketPick = dayPick = null;
+  monthStep = 0;
   span = "30";
   $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
@@ -57,6 +58,8 @@ document.addEventListener("click", e => {
   else if (d.step) stepSpecies(tab, d.step);
   else if (d.market) toggleMarket(d.market);
   else if (d.quote) { marketPick = d.quote; renderMarkets(); }
+  else if (d.month) { monthStep = d.month === "0" ? 0 : monthStep + Number(d.month); renderCalendar(); }
+  else if (d.day !== undefined) { dayPick = d.day || null; renderCalendar(); }
   else if (d.span) { span = d.span; renderMarkets(); }
   else if (d.shot) { shot[tab] = d.shot; renderSpecies(tab); }
 });

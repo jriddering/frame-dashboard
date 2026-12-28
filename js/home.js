@@ -89,18 +89,21 @@ function birdTeaser() {
 // Calendar rows, soonest first. Birthdays on the same day share one row.
 const BIRTHDAY = /\b(birthday|b-?day)\b/i;
 function agenda() {
-  const now = Date.now(), day0 = isoDay(new Date()), rows = [], shared = {};
+  const now = Date.now(), day0 = isoDay(new Date()), until = new Date(), rows = [], shared = {};
+  until.setDate(until.getDate() + 14);
   events.forEach(e => {
     if ((e.allDay ? fromDay(e.end).getTime() - 432e5 : new Date(e.end).getTime()) <= now) return;
-    const first = e.start.slice(0, 10), day = first < day0 ? day0 : first;      // something already under way counts as today
+    const first = e.start.slice(0, 10);
+    if (first > isoDay(until)) return;
+    const day = first < day0 ? day0 : first;      // something already under way counts as today
     if (BIRTHDAY.test(e.title)) {
       const name = e.title.replace(/\bhappy\b/i, "").replace(/(['’]s)?\s*\b(birthday|b-?day)\b/i, "").replace(/^[\s:!,-]+|[\s:!,-]+$/g, "") || e.title;
       if (!shared[day]) rows.push(shared[day] = { day, names: [], when: "" });
       if (!shared[day].names.some(x => x.toLowerCase() === name.toLowerCase())) shared[day].names.push(name);
       return;
     }
-    const last = e.allDay ? new Date(fromDay(e.end).getTime() - 864e5) : new Date(e.end);
-    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (isoDay(last) > day ? "to " + shortDate(isoDay(last)) : "") : timeOf(e.start).replace(":00", "") });
+    const last = lastDay(e);
+    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
   });
   rows.forEach(r => { if (r.names) r.title = r.names.length === 1 && BIRTHDAY.test(r.names[0]) ? r.names[0] : (r.names.length > 1 ? "Birthdays: " : "Birthday: ") + r.names.join(", "); });
   return rows.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
@@ -113,14 +116,9 @@ const HOME_EVENTS = 5;
 function eventsCard() {
   if (!events) return '<div class="panel events"><h2>Coming up</h2><p class="soft">The calendar is not connected on this screen</p></div>';
   const rows = agenda();
-  return '<button class="panel events" data-go="calendar"><h2>Coming up <span>Next 2 weeks ›</span></h2>' +
+  return '<button class="panel events" data-go="calendar"><h2>Coming up <span>Full month ›</span></h2>' +
     (eventRows(rows.slice(0, HOME_EVENTS)) || "<p>Nothing in the next two weeks</p>") + "</button>";
 }
-function renderCalendar() {
-  const rows = events ? agenda() : [];
-  $("calendar").innerHTML = '<div class="panel agenda"><h1>Next 2 weeks</h1>' + (eventRows(rows) || '<p class="soft">' + (events ? "Nothing in the next two weeks" : "The calendar is not connected on this screen") + "</p>") + "</div>";
-}
-
 function renderHome() {
   $("home").innerHTML = '<div class="col">' + weatherCard() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
   tickClock();

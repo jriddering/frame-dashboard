@@ -31,7 +31,7 @@ Run it again if Fully's data is cleared. A date with no note shows the most rece
 | `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. |
 | `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), plus resort reports from Firestore |
 | `stocks.json`, `history.json` | Prices and a year of daily closes from Yahoo's unofficial chart endpoint, which could stop working without notice |
-| `calendar.json` | Google Calendar, encrypted |
+| `calendar.json` | Google Calendar, last month through six months ahead, encrypted |
 | `photos.json` | iNaturalist, openly licensed photos only, with credits |
 | `maps.json` | Range maps from Wikimedia Commons, with credits. Made by hand with `scripts/fetch_maps.py`. |
 

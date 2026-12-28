@@ -1,7 +1,7 @@
 /* Built for the frame's screen: 1280x800, Android WebView 106 (no CSS nesting, color-mix or subgrid). */
 :root {
   --ground: #0f1613; --panel: #19231e; --raised: #24322b; --line: #35463d;
-  --text: #f3eee1; --soft: #b9c4b8; --larch: #f0b43c; --snow: #a9dcee; --warn: #ff9a76;
+  --text: #f3eee1; --soft: #b9c4b8; --larch: #f0b43c; --snow: #a9dcee; --warn: #ff9a76; --lilac: #cbb8f5;
   --serif: "Noto Serif", Georgia, serif;
 }
 * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
@@ -74,18 +74,50 @@ main { flex: 1; position: relative; }
 .events h2 { display: flex; justify-content: space-between; width: 100%; margin-bottom: 4px; }
 .event { display: grid; grid-template-columns: 146px 1fr auto; gap: 14px; width: 100%; font-size: 22px; line-height: 1.3; margin-top: 8px; }
 .event span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.agenda { height: 764px; overflow-y: auto; padding: 26px 34px; scrollbar-width: none; }
-.agenda::-webkit-scrollbar { display: none; }
-.agenda h1 { font-size: 36px; line-height: 1.15; margin-bottom: 14px; }
-.agenda .event { grid-template-columns: 190px 1fr auto; font-size: 25px; margin: 0; padding: 13px 0; border-top: 1px solid var(--line); }
-.agenda .event.same { border-top: 0; padding-top: 0; }
-.agenda .event span:nth-child(2) { white-space: normal; }
+/* card titles by topic */
+.events h2 { color: var(--lilac); }
+.snowcard h2 { color: var(--snow); }
+.panel h2 span { color: var(--soft); }
+/* month calendar */
+#calendar { display: flex; flex-direction: column; }
+.monthbar { display: flex; gap: 10px; align-items: center; height: 60px; flex: none; }
+.monthbar h1 { font-size: 36px; flex: 1; }
+.monthbar button, .daybox header button { width: 72px; height: 60px; border-radius: 12px; background: var(--raised); text-align: center; font-size: 34px; line-height: 1; }
+.monthbar button[data-month="0"] { width: 110px; font-size: 21px; }
+.monthbar button:disabled { opacity: .35; }
+.weekdays, .month { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; }
+.weekdays { margin: 8px 0 4px; font-size: 18px; padding-left: 10px; flex: none; }
+.month { flex: 1; min-height: 0; }
+.day { background: var(--panel); border-radius: 10px; padding: 4px 6px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 2px; text-align: left; min-height: 0; }
+.day.other { background: transparent; }
+.day.other b, .day.other span { opacity: .6; }
+.day b { font-size: 19px; line-height: 24px; font-weight: 500; padding: 0 4px; min-width: 28px; text-align: center; }
+.day.today { box-shadow: inset 0 0 0 2px var(--larch); }
+.day.today b { background: var(--larch); color: #17130a; border-radius: 12px; }
+.day span { width: 100%; font-size: 16px; line-height: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 5px; flex: none; }
+.day .bar { background: #453c5e; border-radius: 5px; }
+.day .timed i { font-style: normal; color: var(--lilac); }
+.day .more { color: var(--soft); }
+/* one day's entries */
+.shade { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #080c0acc; }
+.daybox { position: absolute; top: 50px; left: 212px; width: 760px; max-height: 700px; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px 24px; }
+.daybox header { display: flex; align-items: center; justify-content: space-between; }
+.daybox h1 { font-size: 32px; }
+.entries { margin: 14px 0; overflow-y: auto; min-height: 120px; scrollbar-width: none; }
+.entries::-webkit-scrollbar { display: none; }
+.entries div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 13px 4px; border-top: 1px solid var(--line); font-size: 24px; line-height: 1.3; }
+.entries div .soft { font-size: 20px; line-height: 31px; }
+.entries small { display: block; }
+.entries p { overflow-wrap: anywhere; }
+.entries .none { padding: 34px 0; text-align: center; font-size: 22px; }
+.close { height: 60px; border-radius: 12px; background: var(--raised); text-align: center; font-size: 22px; flex: none; }
 .teaser { flex: 1; min-height: 0; position: relative; padding: 0; width: 100%; display: block; }
 .teaser img { position: absolute; top: 0; left: 0; object-position: 50% 30%; width: 100%; height: 100%; object-fit: cover; }
 .teaser div { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 14px; background: #0f1613e8; }
 .teaser strong { font: 28px/1.2 var(--serif); display: block; }
 .teaser p { font-size: 19px; }
 .teaser p.soft, .teaser span { font-size: 17px; }
+.teaser span.soft { color: #a8d8a0; }
 .ticker { grid-column: 1 / 3; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 22px; font-size: 20px; line-height: 1.2; }
 .ticker .soft { font-size: 17px; }
 .ticker .more { text-align: right; }
