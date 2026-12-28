@@ -75,7 +75,7 @@ function renderWeather() {
   el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
     '<div class="wxnow"><div style="text-align:right">' + esc(n.text) + (p.alerts.length ? '<div class="alert">' + esc(p.alerts.map(a => a.event).join(", ")) + "</div>" : "") +
     '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(w.generated))) + " " + timeOf(w.generated))
-      : n.observed ? "Measured at the airport, " + timeOf(n.time) : "Forecast for this hour, no station here") + "</div></div>" +
+      : n.observed ? "Measured at Missoula airport, " + timeOf(n.time) : "Weather Service forecast for this hour") + "</div></div>" +
     wxIcon(n.text, n.isDay) + '<b class="num">' + deg(n.temp) + "</b><div>" + esc(wind) + '<div class="soft">' + (n.rh == null ? "" : "Humidity " + n.rh + "%") + "</div></div></div></div>" +
     '<div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>";
   const sc = el.querySelector(".mscroll");

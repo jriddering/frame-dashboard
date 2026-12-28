@@ -67,13 +67,16 @@ def outlook(cur, areas, stations):
     chances = [(d["date"], r["name"]) for r in near for d in r["days"] if d["snow"] >= MIN_INCHES]
     if chances:
         first = min(chances)[0]
+        following = {"date": first, "areas": 0}
         names = [r["name"] for r in near if any(d["date"] == first and d["snow"] >= MIN_INCHES for d in r["days"])]
+        following["areas"] = len(names)
         head = f"Next mountain snow nearby: {day_name(first)}, {names[0]}"
         head += f" and {len(names) - 1} more area{'s' if len(names) > 2 else ''}." if len(names) > 1 else "."
     else:
+        following = None
         head = "No area near Missoula has an inch of snow in one day in the 7-day forecast."
     top = rows[0] if rows and (rows[0]["s7"] or 0) >= MIN_INCHES else None
-    return {"headline": head, "biggest": top and {"name": top["name"], "s7": top["s7"]}, "areas": rows}
+    return {"headline": head, "next": following, "biggest": top and {"name": top["name"], "s7": top["s7"]}, "areas": rows}
 
 
 def build():

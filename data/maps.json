@@ -1,0 +1,941 @@
+{
+ "generated": "2026-12-28T02:29:00+00:00",
+ "species": {
+  "Colaptes auratus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Colaptes_auratus_map.svg/1280px-Colaptes_auratus_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#afc6e9",
+     "label": "Winter"
+    },
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Cephas, CC0, via Wikimedia Commons"
+  },
+  "Poecile atricapillus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Poecile_atricapillus_map.svg/1280px-Poecile_atricapillus_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Pica hudsonia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pica_hudsonia_map.svg/1280px-Pica_hudsonia_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Turdus migratorius": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Turdus_migratorius_map.svg/1280px-Turdus_migratorius_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Sturnus vulgaris": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Sturnus_vulgaris_map.png/1280px-Sturnus_vulgaris_map.png",
+   "ratio": 2.142,
+   "legend": [
+    {
+     "color": "#f0df0f",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#0080ff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "MPF, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Corvus corax": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Corvus_corax_map.jpg",
+   "ratio": 1.832,
+   "legend": [],
+   "credit": "Unknown author, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Anas platyrhynchos": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/AnasPlatyrhynchosIUCN2019_2.png/1280px-AnasPlatyrhynchosIUCN2019_2.png",
+   "ratio": 2.155,
+   "legend": [
+    {
+     "color": "#00ff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#007fff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "SanoAK : Alexander Kürthy, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Melospiza melodia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Melospiza_melodia_map.svg/1280px-Melospiza_melodia_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    },
+    {
+     "color": "#aa87de",
+     "label": "Year-round"
+    },
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Haemorhous mexicanus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Carpodacus_mexicanus_map.svg/1280px-Carpodacus_mexicanus_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Branta canadensis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Branta_canadensis_map.png/1280px-Branta_canadensis_map.png",
+   "ratio": 1.847,
+   "legend": [
+    {
+     "color": "#1111EE",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Unknown author, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Corvus brachyrhynchos": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Corvus_brachyrhynchos_map.svg/1280px-Corvus_brachyrhynchos_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Agelaius phoeniceus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Agelaius_phoeniceus.svg/1280px-Agelaius_phoeniceus.svg.png",
+   "ratio": 0.992,
+   "legend": [
+    {
+     "color": "#2C5AA0",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#5AA02C",
+     "label": "Year-round"
+    },
+    {
+     "color": "#D45500",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Sitta canadensis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sitta_canadensis_map.svg/1280px-Sitta_canadensis_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Buteo jamaicensis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Buteo_jamaicensis_map.svg/1280px-Buteo_jamaicensis_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Passer domesticus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/PasserDomesticusDistribution.png/1280px-PasserDomesticusDistribution.png",
+   "ratio": 2.014,
+   "legend": [
+    {
+     "color": "#339900",
+     "label": "Native"
+    },
+    {
+     "color": "#00ff33",
+     "label": "Introduced"
+    }
+   ],
+   "credit": "User:Cactus26, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Junco hyemalis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Junco_hyemalis_map.svg/1280px-Junco_hyemalis_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Spinus tristis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Carduelis_tristis_map.svg/1280px-Carduelis_tristis_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#FF9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8D5FD3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87AADE",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Columba livia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Columba_livia_distribution_map.png/1280px-Columba_livia_distribution_map.png",
+   "ratio": 2.28,
+   "legend": [
+    {
+     "color": "#800000",
+     "label": "Native"
+    },
+    {
+     "color": "#ff8080",
+     "label": "Introduced"
+    }
+   ],
+   "credit": "Viktor Kravtchenko, CC BY 3.0, via Wikimedia Commons"
+  },
+  "Bombycilla cedrorum": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bombycilla_cedrorum_map.svg/1280px-Bombycilla_cedrorum_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Haliaeetus leucocephalus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Haliaeetus_leucocephalus_map.svg/1280px-Haliaeetus_leucocephalus_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#FF9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8D5FD3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87AADE",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Tachycineta bicolor": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tree_Swallow-rangemap.gif",
+   "ratio": 1.333,
+   "legend": [
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#ffcc00",
+     "label": "Migration"
+    },
+    {
+     "color": "#0000e0",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Ken Thomas, Public domain, via Wikimedia Commons"
+  },
+  "Setophaga aestiva": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Setophaga_aestiva_map.png/1280px-Setophaga_aestiva_map.png",
+   "ratio": 0.933,
+   "legend": [
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#99ffcc",
+     "label": "Migration"
+    },
+    {
+     "color": "#0033ff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "MPF, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Spinus pinus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Spinus_pinus_map.svg/1280px-Spinus_pinus_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Sturnella neglecta": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sturnella_neglecta_map.svg/1280px-Sturnella_neglecta_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#0000ff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Setophaga coronata": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Setophaga_coronata_map.svg/1280px-Setophaga_coronata_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#5f8dd3",
+     "label": "Winter"
+    },
+    {
+     "color": "#ff6600",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#ffd42a",
+     "label": "Migration"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Charadrius vociferus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Charadrius_vociferus_map.svg/1280px-Charadrius_vociferus_map.svg.png",
+   "ratio": 1.032,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Ardea herodias": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Great_Blue_Heron-rangemap.gif",
+   "ratio": 1.333,
+   "legend": [
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#00c000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#0000e0",
+     "label": "Winter"
+    },
+    {
+     "color": "#ffcc00",
+     "label": "Migration"
+    }
+   ],
+   "credit": "Ken Thomas, Public domain, via Wikimedia Commons"
+  },
+  "Dryobates pubescens": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Picoides_pubescens_distr.png/1280px-Picoides_pubescens_distr.png",
+   "ratio": 1.472,
+   "legend": [],
+   "credit": "Ulrich prokop, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Pandion haliaetus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Wiki-Pandion_haliaetus.png/1280px-Wiki-Pandion_haliaetus.png",
+   "ratio": 2.251,
+   "legend": [],
+   "credit": "Zoologist, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Contopus sordidulus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Contopus_sordidulus_map.svg/1280px-Contopus_sordidulus_map.svg.png",
+   "ratio": 1.032,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Megaceryle alcyon": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Belted_Kingfisher.png",
+   "ratio": 1.486,
+   "legend": [
+    {
+     "color": "#ffff00",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#007fff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Nrg800, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Falco sparverius": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Falco_sparverius_range_map.svg/1280px-Falco_sparverius_range_map.svg.png",
+   "ratio": 0.728,
+   "legend": [
+    {
+     "color": "#936aa2",
+     "label": "Year-round"
+    },
+    {
+     "color": "#cf6925",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#00ffff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Focus, Public domain, via Wikimedia Commons"
+  },
+  "Spizella passerina": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Spizella_passerina_map.svg/1280px-Spizella_passerina_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Hesperiphona vespertina": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coccothraustes_vespertinus_map.svg/1280px-Coccothraustes_vespertinus_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#8D5FD3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87AADE",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Regulus calendula": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Corthylio_calendula_map.svg/1280px-Corthylio_calendula_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    },
+    {
+     "color": "#ffdd55",
+     "label": "Migration"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Cathartes aura": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Cathartes_aura_map.svg/1280px-Cathartes_aura_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Troglodytes aedon": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Troglodytes_aedon_map.svg/1280px-Troglodytes_aedon_map.svg.png",
+   "ratio": 0.961,
+   "legend": [
+    {
+     "color": "#FF9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#8D5FD3",
+     "label": "Year-round"
+    },
+    {
+     "color": "#87AADE",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Sitta carolinensis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sitta_carolinensis_map.png/1280px-Sitta_carolinensis_map.png",
+   "ratio": 0.875,
+   "legend": [
+    {
+     "color": "#00ff33",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "derivative work: Jimfbleak ( talk ) North_america_blank_rang, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Loxia curvirostra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/LoxiaCurvirostraIUCN2019-3.png/1280px-LoxiaCurvirostraIUCN2019-3.png",
+   "ratio": 3.104,
+   "legend": [
+    {
+     "color": "#008000",
+     "label": "Year-round"
+    },
+    {
+     "color": "#007fff",
+     "label": "Winter"
+    }
+   ],
+   "credit": "SanoAK : Alexander Kürthy, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Piranga ludoviciana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Piranga_ludoviciana_map.svg/1280px-Piranga_ludoviciana_map.svg.png",
+   "ratio": 1.032,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Tyrannus tyrannus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tyrannus_tyrannus_map.svg/1280px-Tyrannus_tyrannus_map.svg.png",
+   "ratio": 0.926,
+   "legend": [
+    {
+     "color": "#ff9955",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#ffdd55",
+     "label": "Migration"
+    },
+    {
+     "color": "#87aade",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Dryocopus pileatus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hylatomus_pileatus_map.svg/1280px-Hylatomus_pileatus_map.svg.png",
+   "ratio": 1.0,
+   "legend": [
+    {
+     "color": "#8d5fd3",
+     "label": "Year-round"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Vireo swainsoni": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vireo_swainsoni_map.svg/1280px-Vireo_swainsoni_map.svg.png",
+   "ratio": 0.866,
+   "legend": [
+    {
+     "color": "#f2d700",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#91d900",
+     "label": "Year-round"
+    },
+    {
+     "color": "#9CCBE8",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Aa77zz, CC0, via Wikimedia Commons"
+  },
+  "Molothrus ater": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Molothus_ater_Map.svg/1280px-Molothus_ater_Map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#2a5a9f",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#8a9a2b",
+     "label": "Year-round"
+    },
+    {
+     "color": "#e05020",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "Lophodytes cucullatus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lophodytes_cucullatus_map.svg/1280px-Lophodytes_cucullatus_map.svg.png",
+   "ratio": 0.859,
+   "legend": [
+    {
+     "color": "#FF7F2A",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#FFDD55",
+     "label": "Migration"
+    },
+    {
+     "color": "#7137C8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#5F8DD3",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  "Zenaida macroura": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Zenaida_macroura_map.svg/1280px-Zenaida_macroura_map.svg.png",
+   "ratio": 1.336,
+   "legend": [
+    {
+     "color": "#5f9ed3",
+     "label": "Winter"
+    },
+    {
+     "color": "#eb8608",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#7162c8",
+     "label": "Year-round"
+    },
+    {
+     "color": "#ff0000",
+     "label": "Introduced"
+    }
+   ],
+   "credit": "Jebbles, CC0, via Wikimedia Commons"
+  },
+  "Dumetella carolinensis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dumetella_carolinensis-map.jpg",
+   "ratio": 1.349,
+   "legend": [],
+   "credit": "No machine-readable author provided. Alois Staudacher~common, Public domain, via Wikimedia Commons"
+  },
+  "Mergus merganser": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mergus_merganser_distr.png/1280px-Mergus_merganser_distr.png",
+   "ratio": 1.988,
+   "legend": [
+    {
+     "color": "#f0e020",
+     "label": "Summer, nesting"
+    },
+    {
+     "color": "#4a9a20",
+     "label": "Year-round"
+    },
+    {
+     "color": "#3f8fef",
+     "label": "Winter"
+    }
+   ],
+   "credit": "Andreas Trepte, CC BY-SA 2.5, via Wikimedia Commons"
+  },
+  "Pinus ponderosa": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pinus_ponderosa_subspecies_range_map.png",
+   "ratio": 0.816,
+   "legend": [],
+   "credit": "MPF, Public domain, via Wikimedia Commons"
+  },
+  "Pseudotsuga menziesii": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudotsuga_menziesii_levila.png",
+   "ratio": 0.778,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Larix occidentalis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Larix_occidentalis_range_map_1.png/1280px-Larix_occidentalis_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Pinus contorta": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pinus_contorta_subspecies_range_map_2.png/1280px-Pinus_contorta_subspecies_range_map_2.png",
+   "ratio": 0.667,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Picea engelmannii": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Picea_engelmannii_levila.png",
+   "ratio": 1.333,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Abies lasiocarpa": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Abies_lasiocarpa_range_map_2.png/1280px-Abies_lasiocarpa_range_map_2.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Abies grandis": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Abies_grandis_range_map_1.png/1280px-Abies_grandis_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., U.S. Department of Agriculture, Fores, Public domain, via Wikimedia Commons"
+  },
+  "Thuja plicata": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Thuja_plicata_range.png",
+   "ratio": 0.787,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Tsuga heterophylla": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Tsuga-heterophylla-range.png",
+   "ratio": 0.663,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Pinus monticola": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Pinus_monticola_range_map_1.png/1280px-Pinus_monticola_range_map_1.png",
+   "ratio": 0.771,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Pinus albicaulis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pinus_albicaulis_levila.png",
+   "ratio": 1.333,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Pinus flexilis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pinus_flexilis_levila.png",
+   "ratio": 0.931,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Larix lyallii": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Larix_lyallii_range_map_1.png/1280px-Larix_lyallii_range_map_1.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "Elbert L. Little, Jr., of the U.S. Department of Agriculture, Public domain, via Wikimedia Commons"
+  },
+  "Juniperus scopulorum": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Juniperus_scopulorum_range_map.jpg",
+   "ratio": 0.635,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Populus tremuloides": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Populus_tremuloides_range_map_2.png/1280px-Populus_tremuloides_range_map_2.png",
+   "ratio": 1.0,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Populus trichocarpa": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/PopulusTrichocarpaRange.jpg",
+   "ratio": 0.511,
+   "legend": [],
+   "credit": "http://www.na.fs.fed.us/spfo/pubs/silvics_manual/volume_2/po, Public domain, via Wikimedia Commons"
+  },
+  "Betula papyrifera": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Betula_papyrifera_range_map.jpg/1280px-Betula_papyrifera_range_map.jpg",
+   "ratio": 1.335,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Betula occidentalis": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Betula_occidentalis_range_map.jpg",
+   "ratio": 0.735,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  },
+  "Alnus incana": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alnus_incana_range.svg/1280px-Alnus_incana_range.svg.png",
+   "ratio": 2.801,
+   "legend": [],
+   "credit": "Giovanni Caudullo, CC BY 4.0, via Wikimedia Commons"
+  },
+  "Acer glabrum": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Acer_glabrum_range_map.png",
+   "ratio": 0.75,
+   "legend": [],
+   "credit": "U.S. Geological Survey, Public domain, via Wikimedia Commons"
+  }
+ }
+}

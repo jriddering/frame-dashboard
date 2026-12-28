@@ -2,6 +2,7 @@
 Turah has no NWS station, so its current conditions are the forecast for this hour."""
 import re
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from common import get_json, now_iso, save
 
@@ -12,7 +13,7 @@ PLACES = [
     {"id": "turah", "name": "Turah", "lat": 46.8236, "lon": -113.8296, "station": None},
     {"id": "missoula", "name": "Missoula", "lat": 46.8721, "lon": -113.9940, "station": "KMSO"},
 ]
-DAYS = 5
+DAYS = 7
 HOURS = 72
 MAX_OBS_AGE_HOURS = 2.5
 NWS = "https://api.weather.gov"
@@ -66,7 +67,16 @@ def hourly(periods, grid):
     return rows[:HOURS]
 
 
-def daily(periods):
+def snow_by_day(grid):
+    """Forecast inches of new snow for each local date."""
+    out = {}
+    for t, mm in by_hour(grid.get("snowfallAmount"), True).items():
+        d = t.astimezone(ZoneInfo("America/Denver")).date().isoformat()
+        out[d] = out.get(d, 0) + mm / 25.4
+    return out
+
+
+def daily(periods, snow):
     """Pair NWS day/night periods into one row per date."""
     days = {}
     for p in periods:
@@ -83,7 +93,7 @@ def daily(periods):
         else:
             d["lo"] = p["temperature"]
             d["text"] = d["text"] or p["shortForecast"]
-    return [days[k] for k in sorted(days)][:DAYS]
+    return [{**days[k], "snow": None if k not in snow else round(snow[k], 1)} for k in sorted(days)][:DAYS]
 
 
 def observation(station):
@@ -120,7 +130,7 @@ def one(place):
         obs["text"] = obs["text"] or h["text"]
         now = obs
     return {"id": place["id"], "name": place["name"], "elev": round(value(grid, "elevation") * 3.28084),
-            "now": {**now, "isDay": h["day"]}, "days": daily(periods), "hours": hours,
+            "now": {**now, "isDay": h["day"]}, "days": daily(periods, snow_by_day(grid)), "hours": hours,
             "alerts": [{"event": a["properties"]["event"],
                         "ends": a["properties"].get("ends") or a["properties"].get("expires")} for a in alerts]}
 

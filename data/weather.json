@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:09:15+00:00",
+ "generated": "2026-12-28T02:28:59+00:00",
  "places": [
   {
    "id": "turah",
@@ -22,35 +22,56 @@
      "hi": null,
      "lo": 11,
      "text": "Widespread Frost",
-     "pop": 0
+     "pop": 0,
+     "snow": 0.0
     },
     {
      "date": "2026-12-28",
      "hi": 33,
      "lo": 20,
      "text": "Patchy Freezing Fog then Partly Sunny",
-     "pop": 0
+     "pop": 0,
+     "snow": 0.0
     },
     {
      "date": "2026-12-29",
      "hi": 36,
      "lo": 25,
      "text": "Patchy Freezing Fog then Partly Sunny",
-     "pop": 3
+     "pop": 3,
+     "snow": 0.0
     },
     {
      "date": "2026-12-30",
      "hi": 39,
      "lo": 30,
      "text": "Widespread Frost then Chance Light Snow",
-     "pop": 27
+     "pop": 27,
+     "snow": 0.0
     },
     {
      "date": "2026-12-31",
      "hi": 40,
      "lo": 31,
      "text": "Slight Chance Light Snow",
-     "pop": 23
+     "pop": 23,
+     "snow": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 40,
+     "lo": 31,
+     "text": "Slight Chance Light Snow",
+     "pop": 40,
+     "snow": 0.1
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 38,
+     "lo": 27,
+     "text": "Chance Light Snow",
+     "pop": 40,
+     "snow": 0.0
     }
    ],
    "hours": [
@@ -998,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 28,
+    "temp": 30,
     "text": "Clear",
-    "rh": 80,
-    "wind": 3,
+    "rh": 74,
+    "wind": 0,
     "gust": null,
-    "dir": "ENE",
-    "time": "2026-12-28T01:50:00+00:00",
+    "dir": "N",
+    "time": "2026-12-28T02:05:00+00:00",
     "observed": true,
     "isDay": false
    },
@@ -1014,35 +1035,56 @@
      "hi": null,
      "lo": 18,
      "text": "Widespread Frost",
-     "pop": 0
+     "pop": 0,
+     "snow": 0.0
     },
     {
      "date": "2026-12-28",
      "hi": 33,
      "lo": 18,
      "text": "Patchy Freezing Fog then Mostly Cloudy",
-     "pop": 0
+     "pop": 0,
+     "snow": 0.0
     },
     {
      "date": "2026-12-29",
      "hi": 33,
      "lo": 25,
      "text": "Patchy Freezing Fog then Widespread Frost",
-     "pop": 2
+     "pop": 2,
+     "snow": 0.0
     },
     {
      "date": "2026-12-30",
      "hi": 38,
      "lo": 28,
      "text": "Mostly Cloudy then Chance Rain And Snow",
-     "pop": 29
+     "pop": 29,
+     "snow": 0.0
     },
     {
      "date": "2026-12-31",
      "hi": 39,
      "lo": 29,
      "text": "Chance Light Snow",
-     "pop": 29
+     "pop": 29,
+     "snow": 0.0
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 38,
+     "lo": 29,
+     "text": "Slight Chance Rain And Snow",
+     "pop": 39,
+     "snow": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 36,
+     "lo": 24,
+     "text": "Chance Light Snow",
+     "pop": 39,
+     "snow": 0.0
     }
    ],
    "hours": [

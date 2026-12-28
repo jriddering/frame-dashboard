@@ -1,5 +1,14 @@
 [
- "VTI",
- "FZROX",
- "FZILX"
+ {"symbol": "^GSPC", "label": "S&P 500", "name": "500 large US companies", "show": true},
+ {"symbol": "^DWCF", "label": "Total US Market", "name": "Dow Jones US Total Stock Market Index", "show": true},
+ {"symbol": "VTI", "label": "VTI", "name": "Vanguard Total Stock Market ETF", "show": true},
+ {"symbol": "FZROX", "label": "FZROX", "name": "Fidelity ZERO Total Market Index", "show": true},
+ {"symbol": "FZILX", "label": "FZILX", "name": "Fidelity ZERO International Index", "show": true},
+ {"symbol": "^IXIC", "label": "Nasdaq", "name": "Nasdaq Composite", "show": false},
+ {"symbol": "^DJI", "label": "Dow", "name": "Dow Jones Industrial Average", "show": false},
+ {"symbol": "^RUT", "label": "Russell 2000", "name": "2,000 smaller US companies", "show": false},
+ {"symbol": "VT", "label": "VT", "name": "Vanguard Total World Stock ETF", "show": false},
+ {"symbol": "VXUS", "label": "VXUS", "name": "Vanguard Total International ETF", "show": false},
+ {"symbol": "BND", "label": "BND", "name": "Vanguard Total Bond Market ETF", "show": false},
+ {"symbol": "GLD", "label": "Gold (GLD)", "name": "SPDR Gold Shares ETF", "show": false}
 ]

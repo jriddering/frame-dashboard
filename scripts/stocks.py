@@ -9,12 +9,13 @@ from common import get_json, load, now_iso, save
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/{}?range=10d&interval=1d"
 
 
-def one(symbol):
+def one(item):
+    symbol = item["symbol"]
     res = get_json(URL.format(quote(symbol)), tries=2)["chart"]["result"][0]
     closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
     price = res["meta"]["regularMarketPrice"]
     prev = closes[-2] if len(closes) > 1 else None
-    return {"symbol": symbol, "price": round(price, 2),
+    return {**item, "price": round(price, 2),
             "change": None if prev is None else round(price - prev, 2),
             "pct": None if prev is None else round((price / prev - 1) * 100, 2),
             "time": datetime.fromtimestamp(res["meta"]["regularMarketTime"], timezone.utc).isoformat()}
@@ -28,8 +29,8 @@ def build():
             quotes.append(one(s))
             good += 1
         except Exception as e:
-            print(f"  stocks: {s} failed ({e})")
-            quotes.append(old.get(s) or {"symbol": s, "price": None, "change": None, "pct": None, "time": None})
+            print(f"  stocks: {s['symbol']} failed ({e})")
+            quotes.append({"price": None, "change": None, "pct": None, "time": None, **old.get(s["symbol"], {}), **s})
     if not good:
         raise RuntimeError("no quotes loaded")
     save("stocks.json", {"generated": now_iso(), "quotes": quotes})

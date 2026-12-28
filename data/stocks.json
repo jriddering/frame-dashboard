@@ -1,8 +1,31 @@
 {
- "generated": "2026-12-28T02:09:15+00:00",
+ "generated": "2026-12-28T02:29:01+00:00",
  "quotes": [
   {
+   "symbol": "^GSPC",
+   "label": "S&P 500",
+   "name": "500 large US companies",
+   "show": true,
+   "price": 7430.93,
+   "change": 52.49,
+   "pct": 0.71,
+   "time": "2026-12-24T18:41:06+00:00"
+  },
+  {
+   "symbol": "^DWCF",
+   "label": "Total US Market",
+   "name": "Dow Jones US Total Stock Market Index",
+   "show": true,
+   "price": 73315.04,
+   "change": 505.42,
+   "pct": 0.69,
+   "time": "2026-12-24T20:45:51+00:00"
+  },
+  {
    "symbol": "VTI",
+   "label": "VTI",
+   "name": "Vanguard Total Stock Market ETF",
+   "show": true,
    "price": 364.72,
    "change": 2.61,
    "pct": 0.72,
@@ -10,6 +33,9 @@
   },
   {
    "symbol": "FZROX",
+   "label": "FZROX",
+   "name": "Fidelity ZERO Total Market Index",
+   "show": true,
    "price": 25.7,
    "change": 0.18,
    "pct": 0.71,
@@ -17,10 +43,83 @@
   },
   {
    "symbol": "FZILX",
+   "label": "FZILX",
+   "name": "Fidelity ZERO International Index",
+   "show": true,
    "price": 15.5,
    "change": 0.07,
    "pct": 0.45,
    "time": "2026-12-25T01:02:16+00:00"
+  },
+  {
+   "symbol": "^IXIC",
+   "label": "Nasdaq",
+   "name": "Nasdaq Composite",
+   "show": false,
+   "price": 25187.15,
+   "change": 158.19,
+   "pct": 0.63,
+   "time": "2026-12-24T19:15:59+00:00"
+  },
+  {
+   "symbol": "^DJI",
+   "label": "Dow",
+   "name": "Dow Jones Industrial Average",
+   "show": false,
+   "price": 50539.15,
+   "change": 432.69,
+   "pct": 0.86,
+   "time": "2026-12-24T18:50:51+00:00"
+  },
+  {
+   "symbol": "^RUT",
+   "label": "Russell 2000",
+   "name": "2,000 smaller US companies",
+   "show": false,
+   "price": 2701.4,
+   "change": 12.62,
+   "pct": 0.47,
+   "time": "2026-12-24T18:22:02+00:00"
+  },
+  {
+   "symbol": "VT",
+   "label": "VT",
+   "name": "Vanguard Total World Stock ETF",
+   "show": false,
+   "price": 150.92,
+   "change": 1.03,
+   "pct": 0.69,
+   "time": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "symbol": "VXUS",
+   "label": "VXUS",
+   "name": "Vanguard Total International ETF",
+   "show": false,
+   "price": 78.5,
+   "change": 0.54,
+   "pct": 0.69,
+   "time": "2026-12-24T18:00:00+00:00"
+  },
+  {
+   "symbol": "BND",
+   "label": "BND",
+   "name": "Vanguard Total Bond Market ETF",
+   "show": false,
+   "price": 70.76,
+   "change": 0.01,
+   "pct": 0.01,
+   "time": "2026-12-24T18:00:01+00:00"
+  },
+  {
+   "symbol": "GLD",
+   "label": "Gold (GLD)",
+   "name": "SPDR Gold Shares ETF",
+   "show": false,
+   "price": 332.44,
+   "change": 1.13,
+   "pct": 0.34,
+   "time": "2026-12-24T18:00:00+00:00"
   }
  ]
 }

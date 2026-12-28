@@ -7,17 +7,22 @@ It is a static page on GitHub Pages. A GitHub Action refreshes the data every 30
 
 | File | What it holds |
 |---|---|
-| `data/phenology.json` | Daily notes, keyed by `MM-DD`: `"04-15": "Glacier lilies are up."` |
 | `data/birds.json`, `data/trees.json` | Species cards. Photos for new species are found automatically. |
-| `data/bird_weeks.json` | Which bird shows in each week of the year (53 names, Monday to Sunday) |
+| `data/bird_days.json` | Which bird shows on each date |
 | `data/birds_later.json` | Bird cards set aside for a later set; not shown |
-| `data/watchlist.json` | Ticker symbols |
+| `data/watchlist.json` | Symbols offered on the Markets screen. `"show": true` puts one on Home until someone chooses on the frame. |
 
-On a day with no note, the page shows the most recent earlier one and its date. Entries marked `"sample": true` are placeholders.
 Run `git pull` before editing on your computer, because the action commits new data to this repo.
 
-The 35 birds are the most-reported species in eBird checklists from 2018 to 2026 (via GBIF) for western Montana and
-north and central Idaho. Each week's bird is one that is usually around that month.
+The 50 birds are the most-reported species in eBird data from 2018 to 2026 (via GBIF) within about 40 miles of Missoula.
+`ranks` in `birds.json` is each bird's place in January through December. A date only gets a bird common that month.
+
+## Naturalist notes
+
+The notes come from a printed calendar, so they are never published. They stay in `private/phenology.json`, which git
+ignores, and on the frame itself. To send them, connect the frame with adb, leave the dashboard on Home, and run
+`python scripts/send_notes.py` (add the device name if more than one is connected).
+Run it again if Fully's data is cleared. A date with no note shows the most recent earlier one and its date.
 
 ## Generated files (do not edit)
 
@@ -28,6 +33,9 @@ north and central Idaho. Each week's bird is one that is usually around that mon
 | `stocks.json` | Yahoo's unofficial chart endpoint, which could stop working without notice |
 | `calendar.json` | Google Calendar, encrypted |
 | `photos.json` | iNaturalist, openly licensed photos only, with credits |
+| `maps.json` | Range maps from Wikimedia Commons, with credits. Made by hand with `scripts/fetch_maps.py`. |
+
+Sunrise, sunset and moon phase are calculated on the page (`js/sky.js`).
 
 ## Secrets (GitHub: Settings > Secrets and variables > Actions)
 
