@@ -124,6 +124,9 @@ main { flex: 1; position: relative; }
 .teaser span.soft { color: #a8d8a0; }
 .ticker { grid-column: 1 / 3; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 22px; font-size: 20px; line-height: 1.2; }
 .ticker .soft { font-size: 17px; }
+.batches { flex: 1; align-self: stretch; position: relative; }
+.batch { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; opacity: 0; transition: opacity 1.2s; white-space: nowrap; }
+.batch.on { opacity: 1; }
 .ticker .more { text-align: right; }
 
 /* markets */
@@ -221,7 +224,7 @@ main { flex: 1; position: relative; }
 .arearows button { height: 54px; padding: 0; border-top: 1px solid var(--line); font-size: 23px; }
 .arearows span:first-child { text-align: left; }
 .back { height: 52px; margin-bottom: 12px; padding: 0 20px 0 14px; border-radius: 12px; background: var(--raised); font-size: 20px; }
-.more { height: 52px; margin-top: 14px; padding: 0 18px; border-radius: 12px; background: var(--raised); font-size: 20px; }
+.office .more { height: 52px; margin-top: 14px; padding: 0 18px; border-radius: 12px; background: var(--raised); font-size: 20px; }
 .office h2 { margin-top: 0; }
 .detail .point { padding-left: 22px; position: relative; margin-top: 8px; font-size: 21px; line-height: 1.4; }
 .detail .point::before { content: ""; position: absolute; left: 4px; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--larch); }

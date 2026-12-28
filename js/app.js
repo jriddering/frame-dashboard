@@ -2,7 +2,7 @@
 const FILES = ["weather", "snow", "season", "areas", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
 const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
-const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card
+const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card, and each batch in the price strip
 const RELOAD_HOUR = 3;                 // once a night, load any new version of the page itself
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
 const started = Date.now();
@@ -86,7 +86,7 @@ setInterval(() => {
   if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > IDLE_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
 }, 5000);
 
-setInterval(fadeWeather, FADE_MS);
+setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");
 checkNight();
 loadData();

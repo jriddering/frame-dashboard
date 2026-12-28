@@ -1,28 +1,37 @@
 "use strict";
-const MAX_PICKS = 5;      // how many fit across the Home strip
+const PER_BATCH = 5;      // how many fit across the Home strip; more than this take turns
+let batchShown = 0;
 
 function marketPicks() {
   const q = DB.stocks ? DB.stocks.quotes : [];
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem("markets")); } catch (e) { /* unreadable: use the defaults */ }
-  const use = Array.isArray(saved) ? q.filter(x => saved.includes(x.symbol)) : q.filter(x => x.show);
-  return use.slice(0, MAX_PICKS);
+  return Array.isArray(saved) ? q.filter(x => saved.includes(x.symbol)) : q.filter(x => x.show);
 }
 const money = x => x.price == null ? "–" : (x.symbol[0] === "^" ? "" : "$") + x.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const change = x => x.pct == null ? "" : '<span class="' + (x.pct < 0 ? "down" : "up") + '">' + (x.pct < 0 ? "−" : "+") + Math.abs(x.pct).toFixed(2) + "%</span>";
 const quoteDate = () => { const t = DB.stocks && DB.stocks.quotes.map(x => x.time).filter(Boolean).sort().pop(); return t ? shortDate(isoDay(new Date(t))) : ""; };
 
 function tickerStrip() {
-  const p = marketPicks();
-  return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : p.length ? p.map(x =>
-    '<span><span class="soft">' + esc(x.label) + "</span><br>" + money(x) + " " + change(x) + "</span>").join("") : "<span>Choose what to show here</span>") +
+  const p = marketPicks(), batches = [];
+  for (let i = 0; i < p.length; i += PER_BATCH) batches.push(p.slice(i, i + PER_BATCH));
+  if (batchShown >= batches.length) batchShown = 0;
+  const quote = x => '<span><span class="soft">' + esc(x.label) + "</span><br>" + money(x) + " " + change(x) + "</span>";
+  return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : !p.length ? "<span>Choose what to show here</span>" :
+    '<span class="batches">' + batches.map((b, i) => '<span class="batch' + (i === batchShown ? " on" : "") + '">' + b.map(quote).join("") + "</span>").join("") + "</span>") +
     '<span class="soft more">' + esc(quoteDate()) + "<br>Charts ›</span></button>";
+}
+
+function fadeMarkets() {
+  const all = document.querySelectorAll("#home .batch");
+  if (tab !== "home" || all.length < 2) return;
+  batchShown = (batchShown + 1) % all.length;
+  all.forEach((el, i) => el.classList.toggle("on", i === batchShown));
 }
 
 function toggleMarket(symbol) {
   const on = marketPicks().map(x => x.symbol);
-  if (on.includes(symbol)) localStorage.setItem("markets", JSON.stringify(on.filter(s => s !== symbol)));
-  else if (on.length < MAX_PICKS) localStorage.setItem("markets", JSON.stringify(on.concat(symbol)));
+  localStorage.setItem("markets", JSON.stringify(on.includes(symbol) ? on.filter(s => s !== symbol) : on.concat(symbol)));
   renderMarkets();
 }
 
@@ -76,7 +85,7 @@ document.addEventListener("pointermove", readChart);
 function renderMarkets() {
   const el = $("markets");
   if (!DB.stocks) { el.innerHTML = '<div class="panel">Prices have not loaded yet</div>'; return; }
-  const quotes = DB.stocks.quotes, on = marketPicks().map(q => q.symbol), full = on.length >= MAX_PICKS;
+  const quotes = DB.stocks.quotes, on = marketPicks().map(q => q.symbol);
   const x = quotes.find(q => q.symbol === marketPick) || quotes[0], rows = marketSeries(x.symbol), is = on.includes(x.symbol);
   marketPick = x.symbol;
   const move = rows.length > 1 ? (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
@@ -86,5 +95,5 @@ function renderMarkets() {
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
       (move == null ? "" : change({ pct: move }) + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
     (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : ((1 - x.price / x.high) * 100).toFixed(1) + "% below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
-    '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + (!is && full ? " disabled" : "") + "><i></i><span>Show on Home<small>" + (!is && full ? "Five are already showing. Turn one off first." : on.length + " of " + MAX_PICKS + " chosen") + "</small></span></button></div>";
+    '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + "><i></i><span>Show on Home<small>" + on.length + " chosen" + (on.length > PER_BATCH ? ", shown " + PER_BATCH + " at a time" : "") + "</small></span></button></div>";
 }

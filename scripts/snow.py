@@ -8,7 +8,7 @@ import resorts
 
 # ---- settings
 SNOWLINE = "https://mtmalapps.github.io/snowline/data"
-HOME = (46.8721, -113.9940)             # Missoula; downtown
+HOME = (46.8721, -113.9940)             # downtown Missoula
 NEAR_AREAS = ("missoula", "bitterroot", "flathead", "pintler", "stjoe", "panhandle")
 MIN_INCHES = 1.0                        # an area counts as "getting snow" from this amount
 FORECAST_MAX_MILES = 12                 # farthest forecast point allowed to stand in for a resort

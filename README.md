@@ -10,7 +10,7 @@ It is a static page on GitHub Pages. A GitHub Action refreshes the data every 30
 | `data/birds.json`, `data/trees.json` | Species cards. Photos for new species are found automatically. |
 | `data/bird_days.json` | Which bird shows on each date |
 | `data/birds_later.json` | Bird cards set aside for a later set; not shown |
-| `data/watchlist.json` | Symbols offered on the Markets screen. `"show": true` puts one on Home until someone chooses on the frame. |
+| `data/watchlist.json` | Symbols offered on the Markets screen. `"show": true` puts one on Home until someone chooses on the frame. More than five take turns, five at a time. |
 
 Run `git pull` before editing on your computer, because the action commits new data to this repo.
 
