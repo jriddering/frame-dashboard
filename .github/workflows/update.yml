@@ -1,0 +1,68 @@
+# Refresh the data files, commit them, and publish the site to GitHub Pages.
+name: Update and publish
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"     # every 30 minutes (GitHub may start it late)
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+env:
+  TZ: America/Denver
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Refresh live data
+        env:
+          ICAL_URL: ${{ secrets.ICAL_URL }}
+          CALENDAR_KEY: ${{ secrets.CALENDAR_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python scripts/update_data.py
+      - name: Find photos for any new species
+        run: python scripts/fetch_photos.py
+      - name: Commit changed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weather.json data/snow.json data/stocks.json data/calendar.json data/photos.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Update data"
+          git pull -q --rebase origin main
+          git push -q
+      - name: Assemble site
+        run: mkdir _site && cp -r index.html css js data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Ponderosa Pine",
+  "scientific": "Pinus ponderosa",
+  "type": "conifer",
+  "bark": "Orange, puzzle-piece plates on old trees; can smell like vanilla",
+  "leaves": "Long needles, 5 to 10 in., mostly in bundles of 3",
+  "fruit": "Egg-shaped cones, 3 to 6 in., with a sharp prickle on each scale",
+  "habitat": "Dry valleys and south-facing foothills, usually below about 5,500 ft"
+ },
+ {
+  "name": "Douglas-fir",
+  "scientific": "Pseudotsuga menziesii",
+  "type": "conifer",
+  "bark": "Thick, deeply furrowed and gray-brown on old trees",
+  "leaves": "Soft, flat single needles; buds are pointed and reddish brown",
+  "fruit": "Hanging cones with 3-pointed \"mouse tail\" bracts between the scales",
+  "habitat": "Widespread from valley edges to mid-mountain"
+ },
+ {
+  "name": "Western Larch",
+  "scientific": "Larix occidentalis",
+  "type": "conifer",
+  "bark": "Cinnamon-red plates, a bit like ponderosa",
+  "leaves": "Soft needles in tufts of 15 to 30; gold in October, then dropped",
+  "fruit": "Small cones, 1 to 1.5 in., with thin bracts sticking out",
+  "habitat": "Moist mid-elevation slopes, mostly west of the Divide"
+ },
+ {
+  "name": "Lodgepole Pine",
+  "scientific": "Pinus contorta",
+  "type": "conifer",
+  "bark": "Thin, scaly, gray to orange-brown",
+  "leaves": "Twisted needles, 1 to 3 in., in bundles of 2",
+  "fruit": "Small, hard, lopsided cones; many stay sealed until heated by fire",
+  "habitat": "Dense, even-aged stands at mid to high elevation"
+ },
+ {
+  "name": "Engelmann Spruce",
+  "scientific": "Picea engelmannii",
+  "type": "conifer",
+  "bark": "Thin, loose, reddish-brown to gray flakes",
+  "leaves": "Sharp, four-sided needles that roll between your fingers",
+  "fruit": "Hanging cones, 1 to 2.5 in., with papery, ragged scales",
+  "habitat": "Cool, moist draws and high forest"
+ },
+ {
+  "name": "Subalpine Fir",
+  "scientific": "Abies lasiocarpa",
+  "type": "conifer",
+  "bark": "Smooth gray with resin blisters; cracks with age",
+  "leaves": "Flat, blunt needles that sweep upward",
+  "fruit": "Upright, dark purple cones that fall apart on the tree",
+  "habitat": "High forest to treeline; narrow, spire-shaped crown"
+ },
+ {
+  "name": "Grand Fir",
+  "scientific": "Abies grandis",
+  "type": "conifer",
+  "bark": "Smooth gray with resin blisters when young; furrowed later",
+  "leaves": "Flat, shiny needles in two flat rows; citrus smell when crushed",
+  "fruit": "Upright green to brownish cones that fall apart on the tree",
+  "habitat": "Moist, lower to mid-elevation forest in the west"
+ },
+ {
+  "name": "Western Redcedar",
+  "scientific": "Thuja plicata",
+  "type": "conifer",
+  "bark": "Stringy, reddish-brown strips; wide, fluted base",
+  "leaves": "Flat, glossy sprays of overlapping scales",
+  "fruit": "Tiny woody cones, about half an inch, held upright",
+  "habitat": "Wet, shady valley bottoms and ravines in the northwest"
+ },
+ {
+  "name": "Western Hemlock",
+  "scientific": "Tsuga heterophylla",
+  "type": "conifer",
+  "bark": "Thin and scaly, with shallow furrows on old trees",
+  "leaves": "Short, flat needles of uneven length; the treetop droops",
+  "fruit": "Small hanging cones, about 1 in.",
+  "habitat": "Moist, shady forest in far northwest Montana and north Idaho"
+ },
+ {
+  "name": "Western White Pine",
+  "scientific": "Pinus monticola",
+  "type": "conifer",
+  "bark": "Gray, breaking into small squares on old trees",
+  "leaves": "Soft, blue-green needles in bundles of 5",
+  "fruit": "Long, slender, curved cones, 5 to 10 in.",
+  "habitat": "Moist northwest forest; much reduced by blister rust"
+ },
+ {
+  "name": "Whitebark Pine",
+  "scientific": "Pinus albicaulis",
+  "type": "conifer",
+  "bark": "Pale gray to whitish; smooth, then scaly",
+  "leaves": "Stout needles, 1.5 to 3 in., in bundles of 5",
+  "fruit": "Purple-brown cones that stay closed; nutcrackers pull them apart",
+  "habitat": "Windy ridges and treeline; often many-stemmed. A threatened species"
+ },
+ {
+  "name": "Limber Pine",
+  "scientific": "Pinus flexilis",
+  "type": "conifer",
+  "bark": "Smooth and pale when young; dark and furrowed later",
+  "leaves": "Needles in bundles of 5 on very flexible twigs",
+  "fruit": "Green to tan cones, 3 to 6 in., that open and fall whole",
+  "habitat": "Dry, windy, rocky ground, especially the Rocky Mountain Front"
+ },
+ {
+  "name": "Subalpine Larch",
+  "scientific": "Larix lyallii",
+  "type": "conifer",
+  "bark": "Thin and gray; reddish-brown and furrowed with age",
+  "leaves": "Soft tufts of 30 to 40; new twigs are woolly; gold in fall",
+  "fruit": "Cones 1.5 to 2 in., with long bracts sticking out",
+  "habitat": "Rocky treeline basins, such as the high Bitterroots"
+ },
+ {
+  "name": "Rocky Mountain Juniper",
+  "scientific": "Juniperus scopulorum",
+  "type": "conifer",
+  "bark": "Thin, stringy and reddish brown",
+  "leaves": "Tiny, blue-green to gray scales pressed to the twig",
+  "fruit": "Round, waxy blue \"berries\" that are really cones",
+  "habitat": "Dry, rocky hillsides and river breaks"
+ },
+ {
+  "name": "Quaking Aspen",
+  "scientific": "Populus tremuloides",
+  "type": "broadleaf",
+  "bark": "Smooth, pale greenish white with black scars",
+  "leaves": "Round leaves with fine teeth; flat stems make them flutter",
+  "fruit": "Drooping catkins that release cottony seed",
+  "habitat": "Moist meadow edges and slopes; groves often share one root system"
+ },
+ {
+  "name": "Black Cottonwood",
+  "scientific": "Populus trichocarpa",
+  "type": "broadleaf",
+  "bark": "Gray and deeply furrowed on big trunks",
+  "leaves": "Pointed leaves, shiny green above and pale below; sticky, sweet-smelling buds",
+  "fruit": "Strings of round capsules that shed \"cotton\" in early summer",
+  "habitat": "Riverbanks and floodplains"
+ },
+ {
+  "name": "Paper Birch",
+  "scientific": "Betula papyrifera",
+  "type": "broadleaf",
+  "bark": "White to pinkish bark that peels in papery sheets",
+  "leaves": "Oval, pointed leaves with double-toothed edges",
+  "fruit": "Hanging catkins that break apart in fall",
+  "habitat": "Moist forest and streamsides, mainly in the northwest"
+ },
+ {
+  "name": "Water Birch",
+  "scientific": "Betula occidentalis",
+  "type": "broadleaf",
+  "bark": "Shiny, dark reddish brown with pale lines; does not peel",
+  "leaves": "Small, oval, sharply toothed leaves",
+  "fruit": "Small catkins that break apart when ripe",
+  "habitat": "Streambanks; usually grows in clumps"
+ },
+ {
+  "name": "Thinleaf Alder",
+  "scientific": "Alnus incana",
+  "type": "broadleaf",
+  "bark": "Smooth, gray to reddish brown with pale dots",
+  "leaves": "Oval leaves with double teeth and sunken, straight veins",
+  "fruit": "Small, woody, cone-like fruits that last through winter",
+  "habitat": "Streamsides and wet ground; often a tall, many-stemmed shrub"
+ },
+ {
+  "name": "Rocky Mountain Maple",
+  "scientific": "Acer glabrum",
+  "type": "broadleaf",
+  "bark": "Smooth, gray to reddish-brown; young twigs are red",
+  "leaves": "Toothed leaves with 3 to 5 lobes, in opposite pairs",
+  "fruit": "Paired winged seeds, often tinged red",
+  "habitat": "Moist slopes and canyons; a small tree or tall shrub"
+ }
+]

@@ -1,0 +1,70 @@
+"use strict";
+const FILES = ["weather", "snow", "stocks", "calendar", "phenology", "birds", "trees", "photos"];
+const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
+const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
+const RELOAD_HOUR = 3;                 // once a night, load any new version of the page itself
+let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
+const started = Date.now();
+
+const RENDER = { home: renderHome, snow: renderSnow, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
+
+function show(name) {
+  tab = name;
+  document.querySelectorAll(".view").forEach(v => { v.hidden = v.id !== name; });
+  document.querySelectorAll("#rail button").forEach(b => b.toggleAttribute("aria-current", b.dataset.tab === name));
+  RENDER[name]();
+}
+
+// A file that fails to load keeps its previous copy on screen.
+async function loadData() {
+  lastLoad = Date.now();
+  let changed = false;
+  await Promise.all(FILES.map(async f => {
+    try {
+      const r = await fetch("data/" + f + ".json", { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      const text = await r.text();
+      if (text !== loadData.seen[f]) { DB[f] = JSON.parse(text); loadData.seen[f] = text; changed = true; }
+    } catch (e) { console.warn("Could not load " + f, e); }
+  }));
+  await unlockCalendar();
+  if (changed || !loadData.done) RENDER[tab]();
+  loadData.done = true;
+}
+loadData.seen = {};
+
+function goHome() {
+  pick.birds = pick.trees = resortPick = null;
+  shot.birds = shot.trees = 0;
+  $("snow").innerHTML = "";
+  show("home");
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const d = b.dataset;
+  if (d.tab) show(d.tab);
+  else if (d.go) show(d.go);
+  else if (d.resort !== undefined) { resortPick = d.resort || null; renderSnow(); }
+  else if (d.step) stepSpecies(tab, d.step);
+  else if (d.shot) { shot[tab] = Number(d.shot); renderSpecies(tab); }
+});
+["pointerdown", "scroll"].forEach(t => document.addEventListener(t, () => { lastTouch = Date.now(); }, { capture: true, passive: true }));
+document.addEventListener("contextmenu", e => e.preventDefault());
+
+async function nightlyReload() {
+  try { if ((await fetch("index.html", { cache: "no-cache" })).ok) location.reload(); } catch (e) { /* offline: stay as we are */ }
+}
+
+setInterval(() => {
+  const now = new Date();
+  tickClock();
+  if (tab !== "home" && now - lastTouch > IDLE_MS) goHome();
+  if (now - lastLoad > REFRESH_MS) loadData();
+  if (isoDay(now) !== today) { today = isoDay(now); goHome(); }
+  if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > IDLE_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
+}, 5000);
+
+show("home");
+loadData();

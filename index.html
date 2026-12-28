@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, user-scalable=no">
+<meta name="robots" content="noindex">
+<title>Missoula Wall Dashboard</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<nav id="rail" aria-label="Views">
+  <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg>Home</button>
+  <button data-tab="snow"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 2.5-4L22 20zM6.8 11l2.2 2 2.1-2"/></svg>Snow</button>
+  <button data-tab="birds"><svg viewBox="0 0 24 24"><path d="M21 7.5 17.8 6A4.2 4.2 0 0 0 10 8.200L3 17h8.500a6.500 6.500 0 0 0 6.500-6.500V9zM11 17v3.500M14 16.500v4M14.500 7.800h.01"/></svg>Birds</button>
+  <button data-tab="trees"><svg viewBox="0 0 24 24"><path d="M12 2.500 7 9h2.500L5 15h3l-4 4.500h16L16 15h3l-4.500-6H17zM12 19.500V22"/></svg>Trees</button>
+</nav>
+<main>
+  <section id="home" class="view"></section>
+  <section id="snow" class="view" hidden></section>
+  <section id="birds" class="view" hidden></section>
+  <section id="trees" class="view" hidden></section>
+</main>
+<script src="js/util.js"></script>
+<script src="js/home.js"></script>
+<script src="js/snow.js"></script>
+<script src="js/species.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

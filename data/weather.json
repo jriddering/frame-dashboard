@@ -1,0 +1,55 @@
+{
+ "generated": "2026-12-27T23:58:06+00:00",
+ "place": "Missoula",
+ "now": {
+  "temp": 36,
+  "text": "Cloudy",
+  "wind": 6,
+  "gust": null,
+  "observed": true,
+  "time": "2026-12-27T23:20:00+00:00",
+  "isDay": true
+ },
+ "next": {
+  "name": "This Afternoon",
+  "text": "Widespread frost. Mostly sunny. High near 37, with temperatures falling to around 31 in the afternoon. North northeast wind around 2 mph."
+ },
+ "days": [
+  {
+   "date": "2026-12-27",
+   "hi": 37,
+   "lo": 18,
+   "text": "Widespread Frost",
+   "pop": 1
+  },
+  {
+   "date": "2026-12-28",
+   "hi": 33,
+   "lo": 18,
+   "text": "Patchy Freezing Fog then Mostly Cloudy",
+   "pop": 0
+  },
+  {
+   "date": "2026-12-29",
+   "hi": 33,
+   "lo": 25,
+   "text": "Patchy Freezing Fog then Widespread Frost",
+   "pop": 2
+  },
+  {
+   "date": "2026-12-30",
+   "hi": 38,
+   "lo": 28,
+   "text": "Mostly Cloudy then Chance Rain And Snow",
+   "pop": 29
+  },
+  {
+   "date": "2026-12-31",
+   "hi": 39,
+   "lo": 29,
+   "text": "Chance Light Snow",
+   "pop": 29
+  }
+ ],
+ "alerts": []
+}

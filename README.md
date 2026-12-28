@@ -1,0 +1,48 @@
+# Frame Dashboard
+
+A touch dashboard for a wall-mounted 10.1" Onn photo frame (1280x800, Android 13, WebView 106).
+It is a static page on GitHub Pages. A GitHub Action refreshes the data every 30 minutes.
+
+## Files you can edit
+
+| File | What it holds |
+|---|---|
+| `data/phenology.json` | Daily notes, keyed by `MM-DD`: `"04-15": "Glacier lilies are up."` |
+| `data/birds.json`, `data/trees.json` | Species cards. Photos for new species are found automatically. |
+| `data/watchlist.json` | Ticker symbols |
+
+On a day with no note, the page shows the most recent earlier one and its date. Entries marked `"sample": true` are placeholders.
+Run `git pull` before editing on your computer, because the action commits new data to this repo.
+
+## Generated files (do not edit)
+
+| File | Source |
+|---|---|
+| `weather.json` | National Weather Service |
+| `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), plus resort reports from Firestore |
+| `stocks.json` | Yahoo's unofficial chart endpoint, which could stop working without notice |
+| `calendar.json` | Google Calendar, encrypted |
+| `photos.json` | iNaturalist, openly licensed photos only, with credits |
+
+## Secrets (GitHub: Settings > Secrets and variables > Actions)
+
+All are optional. The matching feature stays off until they are set.
+
+- `FIREBASE_SERVICE_ACCOUNT`: the full service account JSON, for resort reports
+- `ICAL_URL` and `CALENDAR_KEY`: both are needed for the calendar. This repo is public, so events are always
+  encrypted before they are saved. Open the page once on the frame with `#k=<CALENDAR_KEY>` at the end of the address.
+
+Make a key with:
+
+```powershell
+python -c "import secrets; print(secrets.token_urlsafe(32))"
+```
+
+## Run locally
+
+```powershell
+pip install -r requirements.txt
+python scripts/update_data.py
+python scripts/fetch_photos.py
+python -m http.server 8770
+```
