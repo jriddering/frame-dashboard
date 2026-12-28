@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T04:11:48+00:00",
+ "generated": "2026-12-28T04:18:20+00:00",
  "snowline": "2026-12-27T23:49:13+00:00",
  "reports": {
   "status": "ok",
@@ -694,7 +694,7 @@
  "resorts": [
   {
    "name": "Snowbowl",
-   "miles": 11,
+   "miles": 13,
    "report": {
     "snow_24h_summit": 1.0,
     "snow_24h_base": 1.0,
@@ -818,7 +818,7 @@
   },
   {
    "name": "Discovery",
-   "miles": 55,
+   "miles": 93,
    "report": {
     "snow_24h_summit": null,
     "snow_24h_base": 2.0,
@@ -937,128 +937,8 @@
    "avalanche": null
   },
   {
-   "name": "Great Divide",
-   "miles": 79,
-   "report": {
-    "snow_24h_summit": null,
-    "snow_24h_base": 2.0,
-    "snow_48h_summit": null,
-    "snow_48h_base": null,
-    "snow_overnight": 2.0,
-    "base_depth": 12.0,
-    "summit_depth": 20.0,
-    "temp_base": null,
-    "temp_summit": null,
-    "wind_speed": null,
-    "lifts_open": "3 of 6",
-    "runs_open": "93 of 100",
-    "conditions_surface": null,
-    "last_updated": "2026-12-27",
-    "comments": null,
-    "new24": 2.0,
-    "new48": null,
-    "status": "Open",
-    "station": {
-     "name": "Nevada Ridge",
-     "elev": 7030.0,
-     "triplet": "903:MT:SNTL",
-     "new": 1.0,
-     "depth": 28.0,
-     "swe": 6.0,
-     "sweNew": null,
-     "temp": 20.8,
-     "observed": "2026-12-27 11:00",
-     "median": "111%"
-    },
-    "next48": {
-     "snow": 0.3,
-     "water": 0.03,
-     "hi": 30.0,
-     "lo": 17.0,
-     "chance": 29.0,
-     "level": 2230.0,
-     "windMin": 2.0,
-     "windMax": 23.0,
-     "gust": 36.0,
-     "words": "Mostly Sunny then Patchy Blowing Snow, Partly Cloudy, Partly Sunny",
-     "weekMin": 1.0,
-     "weekMax": 2.2
-    }
-   },
-   "recent": [
-    2.0,
-    null,
-    null,
-    null,
-    2.0
-   ],
-   "modeled": 11,
-   "forecast": {
-    "point": "Great Divide",
-    "away": 0.8,
-    "elev": 6463,
-    "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.3,
-    "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 25,
-      "lo": 17
-     },
-     {
-      "date": "2026-12-28",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 17
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0,
-      "hi": 30,
-      "lo": 19
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 29,
-      "lo": 17
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.2,
-      "hi": 31,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.1,
-      "hi": 30,
-      "lo": 25
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 22
-     }
-    ]
-   },
-   "snotel": {
-    "name": "Nevada Ridge",
-    "away": 10.7,
-    "depth": 27,
-    "d24": 0,
-    "swe": 5.9,
-    "sweMed": 5.4,
-    "date": "2026-12-26"
-   },
-   "avalanche": null
-  },
-  {
    "name": "Lost Trail",
-   "miles": 81,
+   "miles": 97,
    "report": {
     "snow_24h_summit": null,
     "snow_24h_base": 2.0,
@@ -1181,128 +1061,8 @@
    }
   },
   {
-   "name": "Blacktail",
-   "miles": 81,
-   "report": {
-    "snow_24h_summit": null,
-    "snow_24h_base": 0.0,
-    "snow_48h_summit": null,
-    "snow_48h_base": 3.0,
-    "snow_overnight": null,
-    "base_depth": null,
-    "summit_depth": 27.0,
-    "temp_base": 21.0,
-    "temp_summit": null,
-    "wind_speed": 9.0,
-    "lifts_open": "4 of 4",
-    "runs_open": "100",
-    "conditions_surface": "Packed Powder, Machine Groomed",
-    "last_updated": "2026-12-27 05:07 AM",
-    "comments": "Sunday Funday - Today's Morning Update Good morning from Blacktail Mountain! We're up and running this morning under clearing skies and warming temperatures, and that's a nice way to spend a Sunday on the mountain. At 11 am, it's 33 degrees at the summit with light and variable winds out of the west from 2-5 mph. With 100% of lifts open and 18 trails groomed today on the Crystal, Olympic, and Thunderhead lifts, finding your place on the mountain on the slopes, not standing in line waiting is the Blacktail Way. We're glad you're here! Expect the weather to be variable with clearing skies, and…",
-    "new24": 0.0,
-    "new48": 3.0,
-    "status": "Open",
-    "station": {
-     "name": "Blacktail Mtn",
-     "elev": 5660.0,
-     "triplet": "1144:MT:SNTL",
-     "new": 0.0,
-     "depth": 22.0,
-     "swe": 4.9,
-     "sweNew": null,
-     "temp": 24.3,
-     "observed": "2026-12-27 10:00",
-     "median": "117%"
-    },
-    "next48": {
-     "snow": 0.3,
-     "water": 0.03,
-     "hi": 26.0,
-     "lo": 11.0,
-     "chance": 30.0,
-     "level": 1969.0,
-     "windMin": 1.0,
-     "windMax": 14.0,
-     "gust": 25.0,
-     "words": "Mostly Cloudy then Widespread Frost, Widespread Frost",
-     "weekMin": 0.0,
-     "weekMax": 0.0
-    }
-   },
-   "recent": [
-    11.0,
-    1.0,
-    3.0,
-    0.0,
-    0.0
-   ],
-   "modeled": null,
-   "forecast": {
-    "point": "Blacktail Mtn",
-    "away": 2.0,
-    "elev": 5000,
-    "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.3,
-    "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 18
-     },
-     {
-      "date": "2026-12-28",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 13
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0,
-      "hi": 26,
-      "lo": 18
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 19
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.1,
-      "hi": 28,
-      "lo": 23
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.2,
-      "hi": 28,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 23
-     }
-    ]
-   },
-   "snotel": {
-    "name": "Blacktail Mtn",
-    "away": 2.0,
-    "depth": 22,
-    "d24": -1,
-    "swe": 4.9,
-    "sweMed": 4.2,
-    "date": "2026-12-26"
-   },
-   "avalanche": null
-  },
-  {
    "name": "Lookout Pass",
-   "miles": 90,
+   "miles": 105,
    "report": {
     "snow_24h_summit": 4.0,
     "snow_24h_base": 4.0,
@@ -1425,97 +1185,217 @@
    }
   },
   {
-   "name": "Teton Pass",
-   "miles": 91,
+   "name": "Blacktail",
+   "miles": 121,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": null,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": null,
-    "snow_48h_base": null,
+    "snow_48h_base": 3.0,
     "snow_overnight": null,
-    "base_depth": 36.0,
-    "summit_depth": 40.0,
-    "temp_base": null,
+    "base_depth": null,
+    "summit_depth": 27.0,
+    "temp_base": 21.0,
     "temp_summit": null,
-    "wind_speed": null,
-    "lifts_open": "2 of 2",
-    "runs_open": "42",
-    "conditions_surface": "Powder & groomed",
-    "last_updated": "2026-12-27 06:27 AM",
-    "comments": "I am out grooming this morning, and the first passes I made are already covered in new snow. The covered corduroy effect. It makes us all look like heros! Get up here and enjoy another beautiful day in the mountains!",
-    "new24": null,
-    "new48": null,
+    "wind_speed": 9.0,
+    "lifts_open": "4 of 4",
+    "runs_open": "100",
+    "conditions_surface": "Packed Powder, Machine Groomed",
+    "last_updated": "2026-12-27 05:07 AM",
+    "comments": "Sunday Funday - Today's Morning Update Good morning from Blacktail Mountain! We're up and running this morning under clearing skies and warming temperatures, and that's a nice way to spend a Sunday on the mountain. At 11 am, it's 33 degrees at the summit with light and variable winds out of the west from 2-5 mph. With 100% of lifts open and 18 trails groomed today on the Crystal, Olympic, and Thunderhead lifts, finding your place on the mountain on the slopes, not standing in line waiting is the Blacktail Way. We're glad you're here! Expect the weather to be variable with clearing skies, and…",
+    "new24": 0.0,
+    "new48": 3.0,
     "status": "Open",
     "station": {
-     "name": "Mount Lockhart",
-     "elev": 6430.0,
-     "triplet": "649:MT:SNTL",
+     "name": "Blacktail Mtn",
+     "elev": 5660.0,
+     "triplet": "1144:MT:SNTL",
      "new": 0.0,
-     "depth": 33.0,
-     "swe": 8.0,
+     "depth": 22.0,
+     "swe": 4.9,
      "sweNew": null,
-     "temp": 23.0,
-     "observed": "2026-12-27 11:00",
-     "median": "108%"
+     "temp": 24.3,
+     "observed": "2026-12-27 10:00",
+     "median": "117%"
     },
     "next48": {
-     "snow": 0.1,
-     "water": 0.02,
-     "hi": 37.0,
-     "lo": 21.0,
-     "chance": 29.0,
-     "level": 1864.0,
-     "windMin": 2.0,
-     "windMax": 23.0,
-     "gust": 47.0,
-     "words": "Patchy Blowing Snow, Mostly Cloudy, Partly Sunny",
-     "weekMin": 0.8,
-     "weekMax": 2.0
+     "snow": 0.3,
+     "water": 0.03,
+     "hi": 26.0,
+     "lo": 11.0,
+     "chance": 30.0,
+     "level": 1969.0,
+     "windMin": 1.0,
+     "windMax": 14.0,
+     "gust": 25.0,
+     "words": "Mostly Cloudy then Widespread Frost, Widespread Frost",
+     "weekMin": 0.0,
+     "weekMax": 0.0
     }
    },
    "recent": [
+    11.0,
+    1.0,
+    3.0,
     0.0,
-    0.0,
-    0.0,
-    4.0,
-    null
+    0.0
    ],
    "modeled": null,
    "forecast": {
-    "point": "Mount Lockhart",
-    "away": 0.9,
-    "elev": 7001,
+    "point": "Blacktail Mtn",
+    "away": 2.0,
+    "elev": 5000,
     "s24": 0.0,
     "s72": 0.0,
-    "s7": 0.2,
+    "s7": 0.3,
     "days": [
      {
       "date": "2026-12-27",
       "snow": 0.0,
-      "hi": 23,
-      "lo": 20
+      "hi": 27,
+      "lo": 18
      },
      {
       "date": "2026-12-28",
       "snow": 0.0,
-      "hi": 34,
-      "lo": 19
+      "hi": 27,
+      "lo": 13
      },
      {
       "date": "2026-12-29",
       "snow": 0.0,
-      "hi": 32,
-      "lo": 21
+      "hi": 26,
+      "lo": 18
      },
      {
       "date": "2026-12-30",
       "snow": 0.0,
-      "hi": 31,
+      "hi": 27,
       "lo": 19
      },
      {
       "date": "2026-12-31",
       "snow": 0.1,
+      "hi": 28,
+      "lo": 23
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.2,
+      "hi": 28,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.0,
+      "hi": 27,
+      "lo": 23
+     }
+    ]
+   },
+   "snotel": {
+    "name": "Blacktail Mtn",
+    "away": 2.0,
+    "depth": 22,
+    "d24": -1,
+    "swe": 4.9,
+    "sweMed": 4.2,
+    "date": "2026-12-26"
+   },
+   "avalanche": null
+  },
+  {
+   "name": "Great Divide",
+   "miles": 127,
+   "report": {
+    "snow_24h_summit": null,
+    "snow_24h_base": 2.0,
+    "snow_48h_summit": null,
+    "snow_48h_base": null,
+    "snow_overnight": 2.0,
+    "base_depth": 12.0,
+    "summit_depth": 20.0,
+    "temp_base": null,
+    "temp_summit": null,
+    "wind_speed": null,
+    "lifts_open": "3 of 6",
+    "runs_open": "93 of 100",
+    "conditions_surface": null,
+    "last_updated": "2026-12-27",
+    "comments": null,
+    "new24": 2.0,
+    "new48": null,
+    "status": "Open",
+    "station": {
+     "name": "Nevada Ridge",
+     "elev": 7030.0,
+     "triplet": "903:MT:SNTL",
+     "new": 1.0,
+     "depth": 28.0,
+     "swe": 6.0,
+     "sweNew": null,
+     "temp": 20.8,
+     "observed": "2026-12-27 11:00",
+     "median": "111%"
+    },
+    "next48": {
+     "snow": 0.3,
+     "water": 0.03,
+     "hi": 30.0,
+     "lo": 17.0,
+     "chance": 29.0,
+     "level": 2230.0,
+     "windMin": 2.0,
+     "windMax": 23.0,
+     "gust": 36.0,
+     "words": "Mostly Sunny then Patchy Blowing Snow, Partly Cloudy, Partly Sunny",
+     "weekMin": 1.0,
+     "weekMax": 2.2
+    }
+   },
+   "recent": [
+    2.0,
+    null,
+    null,
+    null,
+    2.0
+   ],
+   "modeled": 11,
+   "forecast": {
+    "point": "Great Divide",
+    "away": 0.8,
+    "elev": 6463,
+    "s24": 0.0,
+    "s72": 0.0,
+    "s7": 0.3,
+    "days": [
+     {
+      "date": "2026-12-27",
+      "snow": 0.0,
+      "hi": 25,
+      "lo": 17
+     },
+     {
+      "date": "2026-12-28",
+      "snow": 0.0,
+      "hi": 27,
+      "lo": 17
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0,
+      "hi": 30,
+      "lo": 19
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.0,
+      "hi": 29,
+      "lo": 17
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.2,
       "hi": 31,
       "lo": 24
      },
@@ -1523,99 +1403,30 @@
       "date": "2027-01-01",
       "snow": 0.1,
       "hi": 30,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 22
-     }
-    ]
-   },
-   "snotel": {
-    "name": "Mount Lockhart",
-    "away": 0.9,
-    "depth": 33,
-    "d24": -1,
-    "swe": 8.0,
-    "sweMed": 7.4,
-    "date": "2026-12-26"
-   },
-   "avalanche": null
-  },
-  {
-   "name": "Maverick",
-   "miles": 107,
-   "report": null,
-   "recent": null,
-   "modeled": null,
-   "forecast": {
-    "point": "Mule Creek",
-    "away": 9.1,
-    "elev": 8406,
-    "s24": 0.0,
-    "s72": 0.0,
-    "s7": 2.3,
-    "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 20,
-      "lo": 14
-     },
-     {
-      "date": "2026-12-28",
-      "snow": 0.0,
-      "hi": 24,
-      "lo": 13
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0,
-      "hi": 24,
-      "lo": 16
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.2,
-      "hi": 24,
-      "lo": 15
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 1.4,
-      "hi": 28,
-      "lo": 22
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.7,
-      "hi": 28,
       "lo": 25
      },
      {
       "date": "2027-01-02",
-      "snow": 0.1,
-      "hi": 26,
-      "lo": 19
+      "snow": 0.0,
+      "hi": 28,
+      "lo": 22
      }
     ]
    },
    "snotel": {
-    "name": "Mule Creek",
-    "away": 9.1,
-    "depth": 33,
-    "d24": -1,
-    "swe": 7.5,
-    "sweMed": 6.5,
+    "name": "Nevada Ridge",
+    "away": 10.7,
+    "depth": 27,
+    "d24": 0,
+    "swe": 5.9,
+    "sweMed": 5.4,
     "date": "2026-12-26"
    },
    "avalanche": null
   },
   {
    "name": "Silver Mountain",
-   "miles": 109,
+   "miles": 130,
    "report": {
     "snow_24h_summit": 3.5,
     "snow_24h_base": 3.5,
@@ -1740,7 +1551,7 @@
   },
   {
    "name": "Big Mountain",
-   "miles": 114,
+   "miles": 144,
    "report": {
     "snow_24h_summit": 0.0,
     "snow_24h_base": 0.0,
@@ -1863,8 +1674,197 @@
    }
   },
   {
+   "name": "Maverick",
+   "miles": 169,
+   "report": null,
+   "recent": null,
+   "modeled": null,
+   "forecast": {
+    "point": "Mule Creek",
+    "away": 9.1,
+    "elev": 8406,
+    "s24": 0.0,
+    "s72": 0.0,
+    "s7": 2.3,
+    "days": [
+     {
+      "date": "2026-12-27",
+      "snow": 0.0,
+      "hi": 20,
+      "lo": 14
+     },
+     {
+      "date": "2026-12-28",
+      "snow": 0.0,
+      "hi": 24,
+      "lo": 13
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0,
+      "hi": 24,
+      "lo": 16
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.2,
+      "hi": 24,
+      "lo": 15
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 1.4,
+      "hi": 28,
+      "lo": 22
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.7,
+      "hi": 28,
+      "lo": 25
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.1,
+      "hi": 26,
+      "lo": 19
+     }
+    ]
+   },
+   "snotel": {
+    "name": "Mule Creek",
+    "away": 9.1,
+    "depth": 33,
+    "d24": -1,
+    "swe": 7.5,
+    "sweMed": 6.5,
+    "date": "2026-12-26"
+   },
+   "avalanche": null
+  },
+  {
+   "name": "Teton Pass",
+   "miles": 196,
+   "report": {
+    "snow_24h_summit": null,
+    "snow_24h_base": null,
+    "snow_48h_summit": null,
+    "snow_48h_base": null,
+    "snow_overnight": null,
+    "base_depth": 36.0,
+    "summit_depth": 40.0,
+    "temp_base": null,
+    "temp_summit": null,
+    "wind_speed": null,
+    "lifts_open": "2 of 2",
+    "runs_open": "42",
+    "conditions_surface": "Powder & groomed",
+    "last_updated": "2026-12-27 06:27 AM",
+    "comments": "I am out grooming this morning, and the first passes I made are already covered in new snow. The covered corduroy effect. It makes us all look like heros! Get up here and enjoy another beautiful day in the mountains!",
+    "new24": null,
+    "new48": null,
+    "status": "Open",
+    "station": {
+     "name": "Mount Lockhart",
+     "elev": 6430.0,
+     "triplet": "649:MT:SNTL",
+     "new": 0.0,
+     "depth": 33.0,
+     "swe": 8.0,
+     "sweNew": null,
+     "temp": 23.0,
+     "observed": "2026-12-27 11:00",
+     "median": "108%"
+    },
+    "next48": {
+     "snow": 0.1,
+     "water": 0.02,
+     "hi": 37.0,
+     "lo": 21.0,
+     "chance": 29.0,
+     "level": 1864.0,
+     "windMin": 2.0,
+     "windMax": 23.0,
+     "gust": 47.0,
+     "words": "Patchy Blowing Snow, Mostly Cloudy, Partly Sunny",
+     "weekMin": 0.8,
+     "weekMax": 2.0
+    }
+   },
+   "recent": [
+    0.0,
+    0.0,
+    0.0,
+    4.0,
+    null
+   ],
+   "modeled": null,
+   "forecast": {
+    "point": "Mount Lockhart",
+    "away": 0.9,
+    "elev": 7001,
+    "s24": 0.0,
+    "s72": 0.0,
+    "s7": 0.2,
+    "days": [
+     {
+      "date": "2026-12-27",
+      "snow": 0.0,
+      "hi": 23,
+      "lo": 20
+     },
+     {
+      "date": "2026-12-28",
+      "snow": 0.0,
+      "hi": 34,
+      "lo": 19
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0,
+      "hi": 32,
+      "lo": 21
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.0,
+      "hi": 31,
+      "lo": 19
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.1,
+      "hi": 31,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.1,
+      "hi": 30,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.0,
+      "hi": 27,
+      "lo": 22
+     }
+    ]
+   },
+   "snotel": {
+    "name": "Mount Lockhart",
+    "away": 0.9,
+    "depth": 33,
+    "d24": -1,
+    "swe": 8.0,
+    "sweMed": 7.4,
+    "date": "2026-12-26"
+   },
+   "avalanche": null
+  },
+  {
    "name": "Turner Mountain",
-   "miles": 143,
+   "miles": 215,
    "report": null,
    "recent": null,
    "modeled": null,
@@ -1932,252 +1932,8 @@
    "avalanche": null
   },
   {
-   "name": "Showdown",
-   "miles": 155,
-   "report": {
-    "snow_24h_summit": 1.0,
-    "snow_24h_base": 1.0,
-    "snow_48h_summit": null,
-    "snow_48h_base": null,
-    "snow_overnight": 1.0,
-    "base_depth": 18.0,
-    "summit_depth": 28.0,
-    "temp_base": 17.0,
-    "temp_summit": null,
-    "wind_speed": null,
-    "lifts_open": "4 of 4",
-    "runs_open": "36 of 39",
-    "conditions_surface": "Powder, Machine Groomed",
-    "last_updated": "2026-12-27 06:11 AM",
-    "comments": "We are open every day through January 3rd! | Don't miss out on the biggest night of the year! The torchlight parade and fireworks show is coming up this Thursday, December 31st. The show gets started around 5. | Check out our new online swag store! Visit:ShowdownSwag.com",
-    "new24": 1.0,
-    "new48": null,
-    "status": "Open",
-    "station": {
-     "name": "Deadman Creek",
-     "elev": 6440.0,
-     "triplet": "437:MT:SNTL",
-     "new": 1.0,
-     "depth": 13.0,
-     "swe": 3.0,
-     "sweNew": null,
-     "temp": 24.4,
-     "observed": "2026-12-27 11:00",
-     "median": "75%"
-    },
-    "next48": {
-     "snow": 0.0,
-     "water": 0.0,
-     "hi": 33.0,
-     "lo": 18.0,
-     "chance": 26.0,
-     "level": 2651.0,
-     "windMin": 5.0,
-     "windMax": 21.0,
-     "gust": 34.0,
-     "words": "Patchy Blowing Snow, Partly Cloudy, Partly Sunny",
-     "weekMin": 0.8,
-     "weekMax": 1.8
-    }
-   },
-   "recent": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0
-   ],
-   "modeled": 13,
-   "forecast": {
-    "point": "Showdown",
-    "away": 0.8,
-    "elev": 7395,
-    "s24": 0.0,
-    "s72": 0.0,
-    "s7": 0.0,
-    "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 20,
-      "lo": 16
-     },
-     {
-      "date": "2026-12-28",
-      "snow": 0.0,
-      "hi": 29,
-      "lo": 14
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.0,
-      "hi": 31,
-      "lo": 20
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 17
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 0.0,
-      "hi": 32,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.0,
-      "hi": 32,
-      "lo": 25
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.0,
-      "hi": 29,
-      "lo": 20
-     }
-    ]
-   },
-   "snotel": {
-    "name": "Deadman Creek",
-    "away": 3.6,
-    "depth": 12,
-    "d24": -1,
-    "swe": 2.9,
-    "sweMed": 4.0,
-    "date": "2026-12-26"
-   },
-   "avalanche": null
-  },
-  {
-   "name": "Schweitzer",
-   "miles": 161,
-   "report": {
-    "snow_24h_summit": 4.0,
-    "snow_24h_base": 8.0,
-    "snow_48h_summit": 9.0,
-    "snow_48h_base": 10.0,
-    "snow_overnight": 5.0,
-    "base_depth": 38.0,
-    "summit_depth": 56.0,
-    "temp_base": null,
-    "temp_summit": null,
-    "wind_speed": null,
-    "lifts_open": "10 of 10",
-    "runs_open": "91 of 92",
-    "conditions_surface": "New natural snow",
-    "last_updated": "2026-12-27 07:51 AM",
-    "comments": "Sunday 12/27: We have a perfect 10. With the Sunnyside Double joining the lineup today, all 10 lifts are spinning, and the whole mountain is open. Every chair, every bowl, every hidden corner. It's all yours.And the mountain kept the gifts coming. Crews cleared 3 inches off the stake at 3 p.m. yesterday, and then a whopping 5 more inches fell overnight. That's 8 inches in the last 24 hours, landing on top of a week that already delivered.Here's what yesterday looked like from where I was standing. I was still finding fresh lines right up until closing bell, and there were virtually no lift…",
-    "new24": 8.0,
-    "new48": 10.0,
-    "status": "Open",
-    "station": {
-     "name": "Schweitzer Basin",
-     "elev": 6090.0,
-     "triplet": "738:ID:SNTL",
-     "new": 0.0,
-     "depth": 64.0,
-     "swe": 16.9,
-     "sweNew": null,
-     "temp": 23.4,
-     "observed": "2026-12-27 11:00",
-     "median": "94%"
-    },
-    "next48": {
-     "snow": 6.7,
-     "water": 0.62,
-     "hi": 24.0,
-     "lo": 14.0,
-     "chance": 91.0,
-     "level": 2441.0,
-     "windMin": 4.0,
-     "windMax": 18.0,
-     "gust": 23.0,
-     "words": "Mostly Cloudy, Partly Sunny",
-     "weekMin": 5.0,
-     "weekMax": 12.2
-    }
-   },
-   "recent": [
-    2.0,
-    1.0,
-    5.0,
-    5.0,
-    8.0
-   ],
-   "modeled": 50,
-   "forecast": {
-    "point": "Schweitzer",
-    "away": 0.8,
-    "elev": 4783,
-    "s24": 0.0,
-    "s72": 2.1,
-    "s7": 5.4,
-    "days": [
-     {
-      "date": "2026-12-27",
-      "snow": 0.0,
-      "hi": 26,
-      "lo": 21
-     },
-     {
-      "date": "2026-12-28",
-      "snow": 0.0,
-      "hi": 28,
-      "lo": 17
-     },
-     {
-      "date": "2026-12-29",
-      "snow": 0.2,
-      "hi": 28,
-      "lo": 18
-     },
-     {
-      "date": "2026-12-30",
-      "snow": 2.5,
-      "hi": 27,
-      "lo": 22
-     },
-     {
-      "date": "2026-12-31",
-      "snow": 1.8,
-      "hi": 28,
-      "lo": 24
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 0.6,
-      "hi": 27,
-      "lo": 23
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.3,
-      "hi": 26,
-      "lo": 22
-     }
-    ]
-   },
-   "snotel": {
-    "name": "Schweitzer Basin",
-    "away": 0.4,
-    "depth": 64,
-    "d24": 5,
-    "swe": 16.8,
-    "sweMed": 18.0,
-    "date": "2026-12-26"
-   },
-   "avalanche": {
-    "zone": "Selkirk Mountains",
-    "danger": "considerable",
-    "level": 3
-   }
-  },
-  {
    "name": "Bridger Bowl",
-   "miles": 164,
+   "miles": 217,
    "report": {
     "snow_24h_summit": null,
     "snow_24h_base": 6.0,
@@ -2301,8 +2057,300 @@
    }
   },
   {
+   "name": "Showdown",
+   "miles": 223,
+   "report": {
+    "snow_24h_summit": 1.0,
+    "snow_24h_base": 1.0,
+    "snow_48h_summit": null,
+    "snow_48h_base": null,
+    "snow_overnight": 1.0,
+    "base_depth": 18.0,
+    "summit_depth": 28.0,
+    "temp_base": 17.0,
+    "temp_summit": null,
+    "wind_speed": null,
+    "lifts_open": "4 of 4",
+    "runs_open": "36 of 39",
+    "conditions_surface": "Powder, Machine Groomed",
+    "last_updated": "2026-12-27 06:11 AM",
+    "comments": "We are open every day through January 3rd! | Don't miss out on the biggest night of the year! The torchlight parade and fireworks show is coming up this Thursday, December 31st. The show gets started around 5. | Check out our new online swag store! Visit:ShowdownSwag.com",
+    "new24": 1.0,
+    "new48": null,
+    "status": "Open",
+    "station": {
+     "name": "Deadman Creek",
+     "elev": 6440.0,
+     "triplet": "437:MT:SNTL",
+     "new": 1.0,
+     "depth": 13.0,
+     "swe": 3.0,
+     "sweNew": null,
+     "temp": 24.4,
+     "observed": "2026-12-27 11:00",
+     "median": "75%"
+    },
+    "next48": {
+     "snow": 0.0,
+     "water": 0.0,
+     "hi": 33.0,
+     "lo": 18.0,
+     "chance": 26.0,
+     "level": 2651.0,
+     "windMin": 5.0,
+     "windMax": 21.0,
+     "gust": 34.0,
+     "words": "Patchy Blowing Snow, Partly Cloudy, Partly Sunny",
+     "weekMin": 0.8,
+     "weekMax": 1.8
+    }
+   },
+   "recent": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "modeled": 13,
+   "forecast": {
+    "point": "Showdown",
+    "away": 0.8,
+    "elev": 7395,
+    "s24": 0.0,
+    "s72": 0.0,
+    "s7": 0.0,
+    "days": [
+     {
+      "date": "2026-12-27",
+      "snow": 0.0,
+      "hi": 20,
+      "lo": 16
+     },
+     {
+      "date": "2026-12-28",
+      "snow": 0.0,
+      "hi": 29,
+      "lo": 14
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.0,
+      "hi": 31,
+      "lo": 20
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 0.0,
+      "hi": 28,
+      "lo": 17
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 0.0,
+      "hi": 32,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.0,
+      "hi": 32,
+      "lo": 25
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.0,
+      "hi": 29,
+      "lo": 20
+     }
+    ]
+   },
+   "snotel": {
+    "name": "Deadman Creek",
+    "away": 3.6,
+    "depth": 12,
+    "d24": -1,
+    "swe": 2.9,
+    "sweMed": 4.0,
+    "date": "2026-12-26"
+   },
+   "avalanche": null
+  },
+  {
+   "name": "Schweitzer",
+   "miles": 223,
+   "report": {
+    "snow_24h_summit": 4.0,
+    "snow_24h_base": 8.0,
+    "snow_48h_summit": 9.0,
+    "snow_48h_base": 10.0,
+    "snow_overnight": 5.0,
+    "base_depth": 38.0,
+    "summit_depth": 56.0,
+    "temp_base": null,
+    "temp_summit": null,
+    "wind_speed": null,
+    "lifts_open": "10 of 10",
+    "runs_open": "91 of 92",
+    "conditions_surface": "New natural snow",
+    "last_updated": "2026-12-27 07:51 AM",
+    "comments": "Sunday 12/27: We have a perfect 10. With the Sunnyside Double joining the lineup today, all 10 lifts are spinning, and the whole mountain is open. Every chair, every bowl, every hidden corner. It's all yours.And the mountain kept the gifts coming. Crews cleared 3 inches off the stake at 3 p.m. yesterday, and then a whopping 5 more inches fell overnight. That's 8 inches in the last 24 hours, landing on top of a week that already delivered.Here's what yesterday looked like from where I was standing. I was still finding fresh lines right up until closing bell, and there were virtually no lift…",
+    "new24": 8.0,
+    "new48": 10.0,
+    "status": "Open",
+    "station": {
+     "name": "Schweitzer Basin",
+     "elev": 6090.0,
+     "triplet": "738:ID:SNTL",
+     "new": 0.0,
+     "depth": 64.0,
+     "swe": 16.9,
+     "sweNew": null,
+     "temp": 23.4,
+     "observed": "2026-12-27 11:00",
+     "median": "94%"
+    },
+    "next48": {
+     "snow": 6.7,
+     "water": 0.62,
+     "hi": 24.0,
+     "lo": 14.0,
+     "chance": 91.0,
+     "level": 2441.0,
+     "windMin": 4.0,
+     "windMax": 18.0,
+     "gust": 23.0,
+     "words": "Mostly Cloudy, Partly Sunny",
+     "weekMin": 5.0,
+     "weekMax": 12.2
+    }
+   },
+   "recent": [
+    2.0,
+    1.0,
+    5.0,
+    5.0,
+    8.0
+   ],
+   "modeled": 50,
+   "forecast": {
+    "point": "Schweitzer",
+    "away": 0.8,
+    "elev": 4783,
+    "s24": 0.0,
+    "s72": 2.1,
+    "s7": 5.4,
+    "days": [
+     {
+      "date": "2026-12-27",
+      "snow": 0.0,
+      "hi": 26,
+      "lo": 21
+     },
+     {
+      "date": "2026-12-28",
+      "snow": 0.0,
+      "hi": 28,
+      "lo": 17
+     },
+     {
+      "date": "2026-12-29",
+      "snow": 0.2,
+      "hi": 28,
+      "lo": 18
+     },
+     {
+      "date": "2026-12-30",
+      "snow": 2.5,
+      "hi": 27,
+      "lo": 22
+     },
+     {
+      "date": "2026-12-31",
+      "snow": 1.8,
+      "hi": 28,
+      "lo": 24
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 0.6,
+      "hi": 27,
+      "lo": 23
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.3,
+      "hi": 26,
+      "lo": 22
+     }
+    ]
+   },
+   "snotel": {
+    "name": "Schweitzer Basin",
+    "away": 0.4,
+    "depth": 64,
+    "d24": 5,
+    "swe": 16.8,
+    "sweMed": 18.0,
+    "date": "2026-12-26"
+   },
+   "avalanche": {
+    "zone": "Selkirk Mountains",
+    "danger": "considerable",
+    "level": 3
+   }
+  },
+  {
+   "name": "Fernie",
+   "miles": 234,
+   "report": {
+    "snow_24h_summit": 3.5,
+    "snow_24h_base": 3.5,
+    "snow_48h_summit": 6.7,
+    "snow_48h_base": 6.7,
+    "snow_overnight": 3.5,
+    "base_depth": 59.8,
+    "summit_depth": null,
+    "temp_base": null,
+    "temp_summit": null,
+    "wind_speed": null,
+    "lifts_open": "9",
+    "runs_open": "57",
+    "conditions_surface": null,
+    "last_updated": "2026-12-27 09:57 AM",
+    "comments": "Sunday December 27th, 2026 The Bear Rail Park is now open with 5 features! HAPPY HOLIDAYS, EVERYONE! 9:10 am UPDATE: Good news! Clear skies this morning mean we can get the helicopter up to complete heli-bombing on the Headwall, with the hopes of opening up more terrain! While the helicopter is flying, there will be a delay on the Timber, White Pass, Bear and Boomerang chairs. We're aiming for a 10:30 am opening for these lifts and will keep you updated if anything changes. 8:30 am UPDATE: The s",
+    "new24": 3.5,
+    "new48": 6.7,
+    "status": "Open",
+    "station": {
+     "name": "Morrissey Ridge",
+     "elev": 6102.0,
+     "triplet": "2C09Q:BC:MSNT",
+     "new": null,
+     "depth": null,
+     "swe": null,
+     "sweNew": null,
+     "temp": null,
+     "observed": null,
+     "median": null
+    },
+    "next48": null
+   },
+   "recent": [
+    0.4,
+    5.5,
+    9.4,
+    3.1,
+    3.5
+   ],
+   "modeled": null,
+   "forecast": null,
+   "snotel": null,
+   "avalanche": null
+  },
+  {
    "name": "Big Sky",
-   "miles": 164,
+   "miles": 242,
    "report": {
     "snow_24h_summit": null,
     "snow_24h_base": 5.0,
@@ -2425,56 +2473,8 @@
    }
   },
   {
-   "name": "Fernie",
-   "miles": 186,
-   "report": {
-    "snow_24h_summit": 3.5,
-    "snow_24h_base": 3.5,
-    "snow_48h_summit": 6.7,
-    "snow_48h_base": 6.7,
-    "snow_overnight": 3.5,
-    "base_depth": 59.8,
-    "summit_depth": null,
-    "temp_base": null,
-    "temp_summit": null,
-    "wind_speed": null,
-    "lifts_open": "9",
-    "runs_open": "57",
-    "conditions_surface": null,
-    "last_updated": "2026-12-27 09:57 AM",
-    "comments": "Sunday December 27th, 2026 The Bear Rail Park is now open with 5 features! HAPPY HOLIDAYS, EVERYONE! 9:10 am UPDATE: Good news! Clear skies this morning mean we can get the helicopter up to complete heli-bombing on the Headwall, with the hopes of opening up more terrain! While the helicopter is flying, there will be a delay on the Timber, White Pass, Bear and Boomerang chairs. We're aiming for a 10:30 am opening for these lifts and will keep you updated if anything changes. 8:30 am UPDATE: The s",
-    "new24": 3.5,
-    "new48": 6.7,
-    "status": "Open",
-    "station": {
-     "name": "Morrissey Ridge",
-     "elev": 6102.0,
-     "triplet": "2C09Q:BC:MSNT",
-     "new": null,
-     "depth": null,
-     "swe": null,
-     "sweNew": null,
-     "temp": null,
-     "observed": null,
-     "median": null
-    },
-    "next48": null
-   },
-   "recent": [
-    0.4,
-    5.5,
-    9.4,
-    3.1,
-    3.5
-   ],
-   "modeled": null,
-   "forecast": null,
-   "snotel": null,
-   "avalanche": null
-  },
-  {
    "name": "Bear Paw",
-   "miles": 220,
+   "miles": 286,
    "report": null,
    "recent": null,
    "modeled": null,
@@ -2484,7 +2484,7 @@
   },
   {
    "name": "Red Lodge Mountain",
-   "miles": 251,
+   "miles": 358,
    "report": {
     "snow_24h_summit": 0.0,
     "snow_24h_base": 0.0,
