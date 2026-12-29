@@ -16,6 +16,32 @@ env:
   TZ: America/Denver
 
 jobs:
+  # Runs beside the update, never ahead of it: a slow forecast must not hold up the rest. The next update picks up its result.
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/cache/restore@v4
+        with:
+          path: .snowline
+          key: snowline-${{ github.run_id }}
+          restore-keys: snowline-
+      - id: forecast
+        run: |
+          python scripts/forecast.py | tee forecast.txt
+          grep -q "built here" forecast.txt && echo "built=yes" >> "$GITHUB_OUTPUT" || true
+      - uses: actions/cache/save@v4
+        if: steps.forecast.outputs.built == 'yes'
+        with:
+          path: .snowline
+          key: snowline-${{ github.run_id }}
+
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -35,18 +61,6 @@ jobs:
           path: .snowline
           key: snowline-${{ github.run_id }}
           restore-keys: snowline-
-      - name: Get the newest mountain forecast
-        id: forecast
-        continue-on-error: true
-        run: |
-          python scripts/forecast.py | tee forecast.txt
-          grep -q "built here" forecast.txt && echo "built=yes" >> "$GITHUB_OUTPUT" || true
-      - uses: actions/cache/save@v4
-        if: steps.forecast.outputs.built == 'yes'
-        continue-on-error: true
-        with:
-          path: .snowline
-          key: snowline-${{ github.run_id }}
       - name: Refresh live data
         env:
           ICAL_URL: ${{ secrets.ICAL_URL }}

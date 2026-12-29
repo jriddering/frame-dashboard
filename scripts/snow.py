@@ -103,7 +103,7 @@ def outlook(cur, areas, stations):
 
 
 def build():
-    got = forecast.stored() or forecast.published()
+    got = forecast.at_hand()
     if not got:
         raise RuntimeError("no mountain forecast")
     cur, places, st = got["current.json"], got["places.json"]["places"], got["stations.json"]

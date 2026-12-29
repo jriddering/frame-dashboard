@@ -47,9 +47,13 @@ def built():
         return {f: json.loads((home / "data" / f).read_text(encoding="utf-8")) for f in FILES}
 
 
+def at_hand():
+    """The newer of the copy built here and the published one."""
+    return min([c for c in (stored(), published()) if c], key=lambda c: age(c["current.json"]), default=None)
+
+
 def newest():
-    copies = [c for c in (stored(), published()) if c]
-    best = min(copies, key=lambda c: age(c["current.json"]), default=None)
+    best = at_hand()
     if best and age(best["current.json"]) <= MAX_AGE_MINUTES:
         return best, "still fresh"
     try:
