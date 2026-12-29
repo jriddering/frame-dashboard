@@ -150,6 +150,9 @@ main { flex: 1; position: relative; }
 #markets { display: grid; grid-template-columns: 380px 1fr; gap: 16px; }
 .mklist.list button { min-height: 60px; padding: 4px 16px; font-size: 21px; line-height: 1.2; }
 .mklist.list button[aria-current] { box-shadow: inset 5px 0 var(--larch); }
+.mklist p { padding: 14px 16px; font-size: 18px; }
+.mklist.sorting button { transition: transform .15s; }
+.mklist.sorting button.lifted { transition: none; position: relative; z-index: 1; background: #2f4238; border-radius: 12px; box-shadow: 0 8px 22px rgba(0, 0, 0, .7), 0 0 0 2px var(--larch); }
 .mkdetail { display: flex; flex-direction: column; justify-content: space-between; padding: 18px 26px; }
 .mktop { display: flex; justify-content: space-between; }
 .mktop h1 { font-size: 36px; line-height: 1.15; }

@@ -36,7 +36,7 @@ async function loadData() {
   nws.apply();
   applyPrices();
   await unlockCalendar();
-  if (changed || !loadData.done) RENDER[tab]();
+  if (changed || !loadData.done) RENDER[tab](true);
   loadData.done = true;
   loadLive();
 }

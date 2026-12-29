@@ -2,8 +2,24 @@
 const PER_BATCH = 5;      // how many fit across the Home strip; more than this take turns
 let batchShown = 0;
 
+// The order set by dragging on the frame. Anything added to the watchlist since goes last.
+function readMarketOrder() {
+  try { const o = JSON.parse(localStorage.getItem("marketOrder")); return Array.isArray(o) ? o : []; } catch (e) { return []; }
+}
+function marketList() {
+  const q = DB.stocks ? DB.stocks.quotes : [], order = readMarketOrder(), place = x => { const i = order.indexOf(x.symbol); return i < 0 ? order.length : i; };
+  return q.slice().sort((a, b) => place(a) - place(b));
+}
+function saveMarketOrder(shown) {
+  const next = shown.slice(), same = DB.stocks.quotes.every((q, i) => q.symbol === shown[i]);
+  // A symbol whose price is missing today keeps its place.
+  const all = readMarketOrder().map(s => shown.includes(s) ? next.shift() : s).concat(next);
+  if (same && all.length === shown.length) localStorage.removeItem("marketOrder"); else localStorage.setItem("marketOrder", JSON.stringify(all));
+  batchShown = 0;
+}
+
 function marketPicks() {
-  const q = DB.stocks ? DB.stocks.quotes : [];
+  const q = marketList();
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem("markets")); } catch (e) { /* unreadable: use the defaults */ }
   return Array.isArray(saved) ? q.filter(x => saved.includes(x.symbol)) : q.filter(x => x.show);
@@ -52,7 +68,7 @@ async function loadPrices() {
   applyPrices();
   const strip = document.querySelector("#home .ticker");
   if (tab === "home" && strip) strip.outerHTML = tickerStrip();
-  else if (tab === "markets" && Date.now() - lastTouch > 15000) renderMarkets();      // not while someone is reading the chart
+  else if (tab === "markets" && Date.now() - lastTouch > 15000) renderMarkets(true);      // not while someone is reading the chart
 }
 
 function applyPrices() {
@@ -158,22 +174,24 @@ function homeCount(on) {
   return n + (pin ? " chosen besides the VIX" : " chosen") + (n > size ? ", shown " + size + " at a time" : "");
 }
 
-function renderMarkets() {
+// stay: leave the list where it is scrolled, even if the chosen stock is out of view.
+function renderMarkets(stay) {
+  if (reorder.busy()) return;
   const el = $("markets");
   if (!DB.stocks) { el.innerHTML = '<div class="panel">Prices have not loaded yet</div>'; return; }
-  const quotes = DB.stocks.quotes, on = marketPicks().map(q => q.symbol);
+  const quotes = marketList(), on = marketPicks().map(q => q.symbol);
   const x = quotes.find(q => q.symbol === marketPick) || quotes[0], rows = marketSeries(x.symbol), is = on.includes(x.symbol);
   marketPick = x.symbol;
   const move = rows.length > 1 ? unitOf(x) === "%" ? x.price - rows[0].v : (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
   const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
   const old = el.querySelector(".mklist"), top = old ? old.scrollTop : 0;
   el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
-      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + (x.mood ? moodOf(x) + " " : "") + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '<p class="soft">Hold a name, then drag to move it</p></div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + (x.mood ? moodOf(x) + " " : "") + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
       (move == null ? "" : plainMove(x, moved(move, unitOf(x) === "%" ? " pts" : "%")) + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
     (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : (unitOf(x) === "%" ? (x.high - x.price).toFixed(2) + " pts" : ((1 - x.price / x.high) * 100).toFixed(1) + "%") + " below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
     '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + "><i></i><span>Show on Home<small>" + (x.mood ? is ? "Always showing" : "Stays on the strip when on" : homeCount(on)) + "</small></span></button></div>";
   el.querySelector(".mklist").scrollTop = top;
   const on1 = el.querySelector(".mklist [aria-current]");
-  if (on1) on1.scrollIntoView({ block: "nearest" });
+  if (on1 && !stay) on1.scrollIntoView({ block: "nearest" });
 }
