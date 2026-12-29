@@ -66,7 +66,7 @@ document.addEventListener("click", e => {
   const d = b.dataset;
   if (d.tab === "home" && tab === "home") loadData();     // tapping Home while on Home refreshes it
   else if (d.tab) show(d.tab);
-  else if (d.go) show(d.go);
+  else if (d.go) { if (d.quote) marketPick = d.quote; show(d.go); }
   else if (d.pane) { if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
   else if (d.place) { wxPane = ""; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }

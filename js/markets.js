@@ -13,7 +13,8 @@ const plainPrice = (x, v) => v == null ? "–" : (unitOf(x) === "$" ? "$" : "") 
 const money = x => plainPrice(x, x.price);
 const moved = (n, unit) => n == null ? "" : Math.abs(n) < .005 ? '<span class="soft">0.00' + unit + "</span>" : '<span class="' + (n < 0 ? "down" : "up") + '">' + (n < 0 ? "−" : "+") + Math.abs(n).toFixed(2) + unit + "</span>";
 // A yield is already a percentage, so its change is given in points, not percent of a percent.
-const change = x => unitOf(x) === "%" ? moved(x.change, " pts") : moved(x.pct, "%");
+// Up is worry for a mood gauge, so its change is not colored as good or bad.
+const change = x => unitOf(x) === "%" ? moved(x.change, " pts") : x.mood ? moved(x.pct, "%").replace(/class="(up|down)"/, 'class="plain"') : moved(x.pct, "%");
 const priceDay = x => x.time ? shortDate(isoDay(new Date(x.time))) : "";
 // The date most prices share. Bitcoin and oil also trade when the stock market is closed, so they can be newer.
 function quoteDate() {
@@ -65,14 +66,25 @@ function applyPrices() {
   });
 }
 
+// "mood" in the watchlist holds the levels where calm turns nervous and nervous turns stressed (the VIX).
+function moodOf(x) {
+  if (!x.mood || x.price == null) return "";
+  const word = x.price < x.mood[0] ? "calm" : x.price < x.mood[1] ? "nervous" : "stressed";
+  return '<span class="mood ' + word + '">' + word + "</span>";
+}
+
+// The mood gauge stays put at the left and opens its own chart. The other choices take turns beside it.
 function tickerStrip() {
-  const p = marketPicks(), batches = [];
-  for (let i = 0; i < p.length; i += PER_BATCH) batches.push(p.slice(i, i + PER_BATCH));
+  const all = marketPicks(), pin = all.find(x => x.mood), p = all.filter(x => x !== pin), size = pin ? PER_BATCH - 1 : PER_BATCH, batches = [];
+  for (let i = 0; i < p.length; i += size) batches.push(p.slice(i, i + size));
   if (batchShown >= batches.length) batchShown = 0;
-  const quote = x => '<span><span class="soft">' + esc(x.label) + (priceDay(x) && priceDay(x) !== quoteDate() ? ", " + esc(priceDay(x)) : "") + "</span><br>" + money(x) + " " + change(x) + "</span>";
-  return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : !p.length ? "<span>Choose what to show here</span>" :
-    '<span class="batches">' + batches.map((b, i) => '<span class="batch' + (i === batchShown ? " on" : "") + '">' + b.map(quote).join("") + "</span>").join("") + "</span>") +
-    '<span class="soft more">' + esc(DB.stocks ? asOf(DB.stocks.quotes.find(q => priceDay(q) === quoteDate())) : "") + "<br>Charts ›</span></button>";
+  const day = x => priceDay(x) && priceDay(x) !== quoteDate() ? ", " + esc(priceDay(x)) : "";
+  const quote = x => '<span><span class="soft">' + esc(x.label) + day(x) + "</span><br>" + money(x) + " " + change(x) + "</span>";
+  return '<div class="panel ticker num">' +
+    (pin ? '<button class="pin" data-go="markets" data-quote="' + esc(pin.symbol) + '"><span><span class="soft">' + esc(pin.label) + day(pin) + "</span> " + change(pin) + "<br>" + money(pin) + " " + moodOf(pin) + "</span></button>" : "") +
+    '<button class="turns" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : !all.length ? "<span>Choose what to show here</span>" :
+    '<span class="batches">' + batches.map((b, i) => '<span class="batch' + (i === batchShown ? " on" : "") + '" style="grid-template-columns:repeat(' + size + ',1fr)">' + b.map(quote).join("") + "</span>").join("") + "</span>") +
+    '<span class="soft more">' + esc(DB.stocks ? asOf(DB.stocks.quotes.find(q => priceDay(q) === quoteDate())) : "") + "<br>Charts ›</span></button></div>";
 }
 
 function fadeMarkets() {
@@ -140,6 +152,11 @@ function readChart(e) {
 document.addEventListener("pointerdown", readChart);
 document.addEventListener("pointermove", readChart);
 
+function homeCount(on) {
+  const pin = DB.stocks.quotes.some(q => q.mood && on.includes(q.symbol)), n = on.length - (pin ? 1 : 0), size = pin ? PER_BATCH - 1 : PER_BATCH;
+  return n + (pin ? " chosen besides the VIX" : " chosen") + (n > size ? ", shown " + size + " at a time" : "");
+}
+
 function renderMarkets() {
   const el = $("markets");
   if (!DB.stocks) { el.innerHTML = '<div class="panel">Prices have not loaded yet</div>'; return; }
@@ -150,11 +167,11 @@ function renderMarkets() {
   const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
   const old = el.querySelector(".mklist"), top = old ? old.scrollTop : 0;
   el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
-      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + (x.mood ? moodOf(x) + " " : "") + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
       (move == null ? "" : moved(move, unitOf(x) === "%" ? " pts" : "%") + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
     (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : (unitOf(x) === "%" ? (x.high - x.price).toFixed(2) + " pts" : ((1 - x.price / x.high) * 100).toFixed(1) + "%") + " below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
-    '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + "><i></i><span>Show on Home<small>" + on.length + " chosen" + (on.length > PER_BATCH ? ", shown " + PER_BATCH + " at a time" : "") + "</small></span></button></div>";
+    '<button class="mkhome" role="switch" aria-checked="' + is + '" data-market="' + esc(x.symbol) + '"' + "><i></i><span>Show on Home<small>" + (x.mood ? is ? "Always showing" : "Stays on the strip when on" : homeCount(on)) + "</small></span></button></div>";
   el.querySelector(".mklist").scrollTop = top;
   const on1 = el.querySelector(".mklist [aria-current]");
   if (on1) on1.scrollIntoView({ block: "nearest" });

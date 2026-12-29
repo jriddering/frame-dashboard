@@ -11,7 +11,7 @@
  {"symbol": "VXUS", "label": "VXUS", "name": "Vanguard Total International ETF", "show": false, "cnbc": "VXUS"},
  {"symbol": "BND", "label": "BND", "name": "Vanguard Total Bond Market ETF", "show": false, "cnbc": "BND"},
  {"symbol": "^TNX", "label": "10-Yr Treasury", "name": "10-year US Treasury yield", "show": false, "unit": "%", "note": "The single most important interest rate benchmark. It drives mortgage rates and stock valuations.", "cnbc": "US10Y"},
- {"symbol": "^VIX", "label": "VIX", "name": "CBOE Volatility Index", "show": false, "unit": "", "note": "Wall Street’s “fear gauge.” Generally calm in the teens, and spikes when markets get stressed.", "cnbc": ".VIX"},
+ {"symbol": "^VIX", "label": "VIX", "name": "CBOE Volatility Index", "show": false, "unit": "", "note": "Wall Street’s “fear gauge.” Generally calm in the teens, and spikes when markets get stressed.", "cnbc": ".VIX", "mood": [20, 30]},
  {"symbol": "GLD", "label": "Gold (GLD)", "name": "SPDR Gold Shares ETF", "show": false, "note": "A classic hedge against inflation and geopolitical uncertainty.", "cnbc": "GLD"},
  {"symbol": "CL=F", "label": "Crude Oil", "name": "WTI crude oil, price per barrel", "show": false, "note": "A leading indicator for energy prices, inflation and gas prices.", "cnbc": "@CL.1"},
  {"symbol": "BTC-USD", "label": "Bitcoin", "name": "Price of one bitcoin in US dollars", "show": false, "note": "A barometer of investors’ appetite for risk. It trades 24/7, including weekends.", "cnbc": "BTC.CM="},
