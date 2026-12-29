@@ -66,9 +66,9 @@ const discussionText = d => d.sections.map(s => "<h2>" + esc(s.title) + "</h2>" 
   s.rows.map(([kind, text]) => kind === "li" ? '<p class="point">' + esc(text) + "</p>" : kind === "h" ? "<h3>" + esc(text) + "</h3>" : "<p>" + esc(text) + "</p>").join("")).join("");
 const issuedAt = iso => weekday(isoDay(new Date(iso)), "long").replace("Today", "today") + " at " + timeOf(iso);
 
-// town: the added town being looked at, if any. wfo: the office that forecasts for it, once known.
-function discussionPanel(town, wfo) {
-  const d = wfo && talk.newest(wfo), back = town ? '<button class="backto" data-town="' + esc(town.id) + '">‹ ' + esc(town.name) + " forecast</button>" : "";
+// town: the added town being looked at, if any. wfo: the office that forecasts for the place, once known.
+function discussionPanel(town, wfo, back) {
+  const d = wfo && talk.newest(wfo);
   if (wfo) talk.load(wfo);
   if (!d) return '<div class="panel talk"><div>' + back + "<p>" + ((wfo ? talk.failed[wfo] : towns.tried[town.id] === "failed") ? "Could not load the discussion. Trying again every minute." : "Loading the discussion") + "</p></div></div>";
   const old = hoursOld(d.issued) > 24;

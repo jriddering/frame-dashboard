@@ -73,10 +73,11 @@ const nws = (() => {
   }
 
   const KEEP = ["event", "sent", "onset", "ends", "expires", "senderName", "description", "instruction"];
+  const alertRow = (place, a) => ({ place, ...Object.fromEntries(KEEP.map(k => [k, a[k]])) });
   async function loadAlerts() {
     try {
       const got = await Promise.all(PLACES.map(async p => (await get("/alerts/active?point=" + p.at)).features.filter(f => f.properties.status === "Actual")
-        .map(f => ({ place: p.name, ...Object.fromEntries(KEEP.map(k => [k, f.properties[k]])) }))));
+        .map(f => alertRow(p.name, f.properties))));
       const next = got.flat(), changed = JSON.stringify(next) !== JSON.stringify(alerts);
       alerts = next;
       return changed;
@@ -91,7 +92,7 @@ const nws = (() => {
   // A town added on the frame, with any alerts there.
   async function town(t) {
     const [w, a] = await Promise.all([place({ id: t.id, name: t.name, at: t.at, station: null }), get("/alerts/active?point=" + t.at).catch(() => ({ features: [] }))]);
-    return { ...w, alerts: a.features.map(f => f.properties).filter(p => p.status === "Actual").map(p => ({ event: p.event })) };
+    return { ...w, alerts: a.features.map(f => f.properties).filter(p => p.status === "Actual").map(p => alertRow(t.name, p)) };
   }
   // Put whichever copy of each place is newer on screen.
   function apply() {
@@ -99,8 +100,9 @@ const nws = (() => {
     if (w) w.places = w.places.map(p => live[p.id] && live[p.id].updated > (p.updated || new Date(w.generated).toISOString()) ? live[p.id] : p);
   }
   // Alerts still in effect or on the way, worst first. The same alert for both places is one row.
-  function current() {
-    const all = alerts || (DB.weather ? DB.weather.places.flatMap(p => (p.alerts || []).map(a => ({ place: p.name, ...a }))) : []), rows = [];
+  // Turah and Missoula's, unless given an added town's.
+  function current(own) {
+    const all = own || alerts || (DB.weather ? DB.weather.places.flatMap(p => (p.alerts || []).map(a => ({ place: p.name, ...a }))) : []), rows = [];
     all.forEach(a => {
       const end = a.ends || a.expires;
       if (end && Date.parse(end) <= Date.now()) return;
@@ -140,9 +142,8 @@ function alertText(text) {
     return "<p>" + esc(t.replace(/^\.\.\.|\.\.\.$/g, "").replace(/^\.(?=\w)/, "")) + "</p>";
   }).join("");
 }
-function alertsPanel() {
-  const list = nws.current();
-  return '<div class="panel talk"><div>' + (list.length ? list.map(a => '<article class="' + a.level + '"><h1>' + ALERT_ICON + esc(a.event) + "</h1><p><b>" + esc(alertWhen(a)) + '</b></p><p class="soft">' +
+function alertsPanel(list, back) {
+  return '<div class="panel talk"><div>' + back + (list.length ? list.map(a => '<article class="' + a.level + '"><h1>' + ALERT_ICON + esc(a.event) + "</h1><p><b>" + esc(alertWhen(a)) + '</b></p><p class="soft">' +
     esc(alertPlaces(a) + (a.sent ? ". " + (a.senderName || "National Weather Service") + ", issued " + issuedAt(a.sent) : "")) + "</p>" + alertText(a.description) +
     (a.instruction ? "<h2>What to do</h2>" + alertText(a.instruction) : "") + "</article>").join("") : "<p>No weather alerts for Turah or Missoula right now</p>") + "</div></div>";
 }

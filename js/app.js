@@ -83,7 +83,7 @@ document.addEventListener("click", e => {
   else if (d.droptown) removeTown(d.droptown);
   else if (d.addtown) addTown(d.addtown);
   else if (d.key) typeTown(d.key);
-  else if (d.pane) { if (d.pane === "alerts") towns.pick = null; if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
+  else if (d.pane) { if (tab === "home") towns.pick = null; if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
   else if (d.place) { wxPane = ""; towns.pick = null; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }
   else if (d.area !== undefined) { areaPick = d.area || null; officePick = null; renderSnow(); }

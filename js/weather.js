@@ -68,24 +68,26 @@ function renderWeather() {
   const el = $("weather"), w = DB.weather;
   if (!w) { el.innerHTML = '<div class="panel">Weather has not loaded yet</div>'; return; }
   const old = el.querySelector(".mscroll"), left = old ? old.scrollLeft : 0, was = el.querySelector(".talk"), top = was ? was.scrollTop : 0;
-  // An added town stays chosen while its charts or its discussion show.
-  const here = (wxPane === "town" || wxPane === "talk") && readTowns().find(t => t.id === towns.pick), added = here && towns.live[here.id];
+  // An added town stays chosen while its charts, discussion or alerts show.
+  const here = ["town", "talk", "alerts"].includes(wxPane) && readTowns().find(t => t.id === towns.pick), added = here && towns.live[here.id];
   if (wxPane === "town" && !here) wxPane = "towns";
-  const p = added || w.places[placePick], n = p.now, warned = nws.current(), made = p.updated || w.generated;
+  const p = added || w.places[placePick], n = p.now, own = added ? nws.current(added.alerts) : [], warned = own.length ? own : nws.current(), made = p.updated || w.generated;
   // Drop hours that have passed since the data was made.
   const hours = p.hours.filter(h => new Date(h.t).getTime() + 36e5 > Date.now());
   const wind = n.wind == null ? "" : n.wind < 3 ? "Calm" : "Wind " + (n.dir ? n.dir + " " : "") + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
   const stale = hoursOld(made) > 3;
-  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && !wxPane ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
-    '<button data-pane="towns"' + (townPane() ? " aria-current" : "") + ">Towns</button>" +
-    '<button data-pane="talk"' + (wxPane === "talk" ? " aria-current" : "") + ">Discussion</button>" +
-    (warned.length || wxPane === "alerts" ? '<button data-pane="alerts" class="' + (warned.length ? warned[0].level : "") + '"' + (wxPane === "alerts" ? " aria-current" : "") + ">Alerts" + (warned.length > 1 ? " (" + warned.length + ")" : "") + "</button>" : "") +
-    (here && !added ? "" : '<div class="wxnow"><div style="text-align:right">' + (added ? '<span class="townname">' + esc(p.name) + "</span>" : esc(n.text)) +
+  const back = '<button class="backto" ' + (here ? 'data-town="' + esc(here.id) : 'data-place="' + placePick) + '">‹ ' + esc((here || p).name) + " forecast</button>";
+  const warnedAt = [...new Set(warned.flatMap(a => a.places))].join(" and ");
+  el.innerHTML = '<div class="wxhead">' + w.places.map((q, i) => '<button data-place="' + i + '"' + (i === placePick && (!wxPane || (wxPane === "talk" && !here)) ? " aria-current" : "") + ">" + esc(q.name) + "</button>").join("") +
+    '<button data-pane="towns"' + (townPane() || (here && wxPane === "talk") ? " aria-current" : "") + ">Towns</button>" +
+    (warned.length || wxPane === "alerts" ? '<button data-pane="alerts" class="alerts ' + (warned.length ? warned[0].level : "") + '"' + (wxPane === "alerts" ? " aria-current" : "") + ">" + ALERT_ICON +
+      "<span>" + (warned.length > 1 ? warned.length + " alerts" : warned.length ? "Alert" : "Alerts") + (warnedAt ? "<small>" + esc(warnedAt) + "</small>" : "") + "</span></button>" : "") +
+    (here && !added ? "" : '<div class="wxnow' + (warned.length ? " tight" : "") + '"><div style="text-align:right">' + (added ? '<span class="townname">' + esc(p.name) + "</span>" : esc(n.text)) +
     '<div class="' + (stale ? "alert" : "soft") + '">' + (stale ? "Last updated " + esc(weekday(isoDay(new Date(made))).replace("Today", "today") + " " + timeOf(made))
       : added ? esc(n.text) : n.observed ? "At the airport, " + timeOf(n.time) : "Forecast for this hour") + "</div></div>" +
     wxIcon(n.text, n.isDay) + '<b class="num">' + deg(n.temp) + "</b><div>" + esc(wind) + '<div class="soft">' + (n.rh == null ? "" : "Humidity " + n.rh + "%") + "</div></div></div>") + "</div>" +
-    (wxPane === "alerts" ? alertsPanel() : wxPane === "talk" ? discussionPanel(here, here ? added && added.wfo : talk.HOME_OFFICE) : wxPane === "towns" ? townsPanel() : wxPane === "addtown" ? addTownPanel() :
-      wxPane === "town" && !added ? '<div class="panel">' + (towns.tried[towns.pick] === "failed" ? "Could not get a forecast for " : "Loading the forecast for ") + esc(here.name) + "</div>" : '<div class="panel wxdays"><div class="days">' + dayCells(p.days, 7) + '</div></div><div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");
+    (wxPane === "alerts" ? alertsPanel(warned, back) : wxPane === "talk" ? discussionPanel(here, here ? added && added.wfo : talk.HOME_OFFICE, back) : wxPane === "towns" ? townsPanel() : wxPane === "addtown" ? addTownPanel() :
+      wxPane === "town" && !added ? '<div class="panel">' + (towns.tried[towns.pick] === "failed" ? "Could not get a forecast for " : "Loading the forecast for ") + esc(here.name) + "</div>" : '<div class="panel wxdays"><div class="days">' + dayCells(p.days, 7) + '</div><button data-pane="talk">Discussion ›</button></div><div class="panel meteo">' + (hours.length ? meteogram(hours) : "The hourly forecast is out of date") + "</div>");
   const sc = el.querySelector(".mscroll");
   if (sc) sc.scrollLeft = left;
   if (el.querySelector(".talk")) el.querySelector(".talk").scrollTop = top;

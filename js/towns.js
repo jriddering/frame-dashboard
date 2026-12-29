@@ -74,7 +74,7 @@ function townsPanel() {
   const list = readTowns();
   return '<div class="panel townlist"><header><h1>Towns</h1>' + (list.length < MOST_TOWNS ? '<button data-pane="addtown">Add a town</button>' : '<span class="soft">Remove one to add another</span>') + "</header><div>" +
     (list.map(t => {
-      const w = towns.live[t.id], d = w && w.days.find(x => x.date === w.hours[0].t.slice(0, 10)), a = w && w.alerts[0];
+      const w = towns.live[t.id], d = w && w.days.find(x => x.date === w.hours[0].t.slice(0, 10)), a = w && nws.current(w.alerts)[0];
       return '<div class="townrow"><button data-town="' + esc(t.id) + '"><span>' + esc(t.name) + '<small class="' + (a ? "alert" : "soft") + '">' + esc(a ? a.event : t.state) + "</small></span>" +
         (w ? wxIcon(w.now.text, w.now.isDay) + '<b class="num">' + deg(w.now.temp) + '</b><span class="say">' + esc(w.now.text) + '</span><span class="num soft">' + (d ? (d.hi == null ? "" : "High " + deg(d.hi) + ", ") + (d.hi == null ? "Low " : "low ") + deg(d.lo) : "") + "</span>"
           : '<span class="soft wide">' + (towns.tried[t.id] === "failed" ? "Could not get the forecast. Open this page again to retry." : "Loading") + "</span>") +
