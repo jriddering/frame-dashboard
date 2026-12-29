@@ -51,7 +51,7 @@ async function tickTask(id) {
 }
 
 const todoList = () => todo.lists && (todo.lists.find(l => l.id === todo.pick) || todo.lists[0]);
-const openTasks = l => l.tasks.filter(t => !todo.ticked[t.id] && (t.title || t.notes));
+const openTasks = l => l.tasks.map(t => t.notes ? { ...t, notes: t.notes.trim() } : t).filter(t => !todo.ticked[t.id] && (t.title || t.notes));
 // Subtasks are counted on their parent's row instead.
 function topCount(l) {
   const all = todoRows(l), ids = new Set(all.map(t => t.id));
