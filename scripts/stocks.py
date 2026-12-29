@@ -22,11 +22,13 @@ def one(item):
     top, low = max(highs), min(lows)
     price = res["meta"]["regularMarketPrice"]
     prev = closes[-2] if len(closes) > 1 else None
+    # Yahoo stamps a mutual fund with this morning's time even though the price is from the last close.
+    when = rows[-1][0] + "T14:00:00" if item.get("daily") else datetime.fromtimestamp(res["meta"]["regularMarketTime"], timezone.utc).isoformat()
     history = {"days": [d for d, _ in rows], "close": [round(c, 2) for c in closes]}
     return history, {**item, "high": round(top[0], 2), "highDay": top[1], "low": round(low[0], 2), "lowDay": low[1], "price": round(price, 2),
             "change": None if prev is None else round(price - prev, 2),
             "pct": None if prev is None else round((price / prev - 1) * 100, 2),
-            "time": datetime.fromtimestamp(res["meta"]["regularMarketTime"], timezone.utc).isoformat()}
+            "time": when}
 
 
 def build():

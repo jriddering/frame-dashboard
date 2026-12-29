@@ -117,6 +117,7 @@ function toggleMarket(symbol) {
   renderMarkets();
 }
 
+const DAILY_NOTE = "Mutual funds get one price a day, after the market closes. Until then you see the last closing price.";
 let marketPick = null, span = "30";      // symbol and time range on the chart
 
 function marketSeries(symbol) {
@@ -185,8 +186,8 @@ function renderMarkets(stay) {
   const move = rows.length > 1 ? unitOf(x) === "%" ? x.price - rows[0].v : (x.price / rows[0].v - 1) * 100 : null, where = x.high > x.low ? Math.max(0, Math.min(100, (x.price - x.low) / (x.high - x.low) * 100)) : 50;
   const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
   const old = el.querySelector(".mklist"), top = old ? old.scrollTop : 0;
-  el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
-      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '<p class="soft">Hold a name, then drag to move it</p></div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + (x.mood ? moodOf(x) + " " : "") + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
+  el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? q.daily ? "On Home, priced daily" : "On Home" : q.daily ? "Priced daily" : "&nbsp;") +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '<p class="soft">Hold a name, then drag to move it</p></div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + (x.mood ? moodOf(x) + " " : "") + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note || x.daily ? '<p class="mknote">' + esc(x.note || DAILY_NOTE) + "</p>" : "") +
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
       (move == null ? "" : plainMove(x, moved(move, unitOf(x) === "%" ? " pts" : "%")) + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
     (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : (unitOf(x) === "%" ? (x.high - x.price).toFixed(2) + " pts" : ((1 - x.price / x.high) * 100).toFixed(1) + "%") + " below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +
