@@ -16,20 +16,24 @@ def run(*args, **kw):
         sys.exit(f"Could not find {args[0]} on this computer. Nothing was changed.")
 
 
+def find_frame():
+    lines = run("adb", "devices").stdout.splitlines()[1:]
+    for name in [x.split()[0] for x in lines if x.strip().endswith("device")]:
+        if "OK" in run("adb", "-s", name, "shell", "pm path de.ozerov.fully >/dev/null && echo OK").stdout:
+            return name
+    sys.exit("The frame is not connected. Nothing was changed.")
+
+
 def main():
     if run("gh", "api", "user", "--jq", ".login").stdout.strip() != REPO.split("/")[0]:
         sys.exit("GitHub is not signed in as jriddering. Nothing was changed.")
-    lines = run("adb", "devices").stdout.splitlines()[1:]
-    frames = [x.split()[0] for x in lines if x.strip().endswith("device")]
-    frames = [f for f in frames if "OK" in run("adb", "-s", f, "shell", "pm path de.ozerov.fully >/dev/null && echo OK").stdout]
-    if not frames:
-        sys.exit("The frame is not connected. Nothing was changed.")
+    frame = find_frame()
     key = secrets.token_urlsafe(32)
     if run("gh", "secret", "set", "CALENDAR_KEY", "-R", REPO, input=key).returncode:
         sys.exit("GitHub did not accept the key. The frame was not changed.")
     print("Key saved to GitHub")
     # "?setup" makes this a new address, so the page really reloads and reads the key.
-    sent = run("adb", "-s", frames[0], "shell", "am start -n de.ozerov.fully/.MainActivity -a android.intent.action.VIEW "
+    sent = run("adb", "-s", frame, "shell", "am start -n de.ozerov.fully/.MainActivity -a android.intent.action.VIEW "
                f"-d '{PAGE}?setup={secrets.token_hex(4)}#k={key}'")
     if sent.returncode or "Error" in sent.stdout + sent.stderr:
         sys.exit("The frame did not take the key. Run this again.")

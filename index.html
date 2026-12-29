@@ -11,6 +11,7 @@
 <nav id="rail" aria-label="Views">
   <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-6h4v6"/></svg>Home</button>
   <button data-tab="weather"><svg viewBox="0 0 24 24"><circle cx="8.500" cy="8.500" r="3"/><path d="M8.500 2.500v1.200M2.500 8.500h1.200M4.300 4.300l.8.800M12.700 4.300l-.8.800M9 19.500h8.500a3.500 3.500 0 0 0 .3-7 5 5 0 0 0-9.500 1.100A3 3 0 0 0 9 19.500z"/></svg>Weather</button>
+  <button data-tab="todo"><svg viewBox="0 0 24 24"><path d="M3.500 6.500l1.800 1.800L8.500 5M3.500 16.500l1.800 1.800 3.200-3.300M12.500 7H21M12.500 17H21"/></svg>To-do</button>
   <button data-tab="snow"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 2.5-4L22 20zM6.8 11l2.2 2 2.1-2"/></svg>Snow</button>
   <button data-tab="birds"><svg viewBox="0 0 24 24"><path d="M21 7.5 17.8 6A4.2 4.2 0 0 0 10 8.200L3 17h8.500a6.500 6.500 0 0 0 6.500-6.500V9zM11 17v3.500M14 16.500v4M14.500 7.800h.01"/></svg>Birds</button>
   <button data-tab="trees"><svg viewBox="0 0 24 24"><path d="M12 2.500 7 9h2.500L5 15h3l-4 4.500h16L16 15h3l-4.500-6H17zM12 19.500V22"/></svg>Trees</button>
@@ -18,6 +19,7 @@
 <main>
   <section id="home" class="view"></section>
   <section id="weather" class="view" hidden></section>
+  <section id="todo" class="view" hidden></section>
   <section id="snow" class="view" hidden></section>
   <section id="markets" class="view" hidden></section>
   <section id="calendar" class="view" hidden></section>
@@ -34,6 +36,7 @@
 <script src="js/weather.js"></script>
 <script src="js/snow.js"></script>
 <script src="js/species.js"></script>
+<script src="js/todo.js"></script>
 <script src="js/night.js"></script>
 <script src="js/app.js"></script>
 </body>

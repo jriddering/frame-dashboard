@@ -8,7 +8,7 @@ const RELOAD_HOUR = 3;                 // once a night, load any new version of 
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
 const started = Date.now();
 
-const RENDER = { home: renderHome, weather: renderWeather, snow: renderSnow, markets: renderMarkets, calendar: renderCalendar, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
+const RENDER = { home: renderHome, weather: renderWeather, todo: renderTodo, snow: renderSnow, markets: renderMarkets, calendar: renderCalendar, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
 
 function show(name) {
   tab = name;
@@ -30,6 +30,7 @@ async function loadData() {
     } catch (e) { console.warn("Could not load " + f, e); }
   }));
   await importNotes();
+  importTodoKey().then(loadTodo);
   const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
   if (readNotes.last !== own) { readNotes.last = own; changed = true; }
   nws.apply();
@@ -51,6 +52,7 @@ async function loadLive() {
 
 function goHome() {
   pick.birds = pick.trees = resortPick = areaPick = officePick = marketPick = dayPick = null;
+  todo.pick = null;
   monthStep = 0;
   wxPane = "";
   span = "30";
@@ -65,7 +67,13 @@ document.addEventListener("click", e => {
   if (!b) return;
   const d = b.dataset;
   if (d.tab === "home" && tab === "home") loadData();     // tapping Home while on Home refreshes it
-  else if (d.tab) show(d.tab);
+  else if (d.tab) {
+    if (tab !== d.tab) todo.ticked = {};
+    show(d.tab);
+    if (d.tab === "todo") loadTodo();
+  }
+  else if (d.task) tickTask(d.task);
+  else if (d.tasklist) { todo.pick = d.tasklist; renderTodo(); }
   else if (d.go) { if (d.quote) marketPick = d.quote; show(d.go); }
   else if (d.pane) { if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
   else if (d.place) { wxPane = ""; placePick = Number(d.place); renderWeather(); }
@@ -100,6 +108,7 @@ setInterval(() => {
 
 setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
 setInterval(loadPrices, PRICES_MS);
+setInterval(() => { if (tab === "todo") loadTodo(); }, TODO_MS);
 setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");
 checkNight();

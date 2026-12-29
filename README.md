@@ -26,6 +26,18 @@ The same command sends calendar colors from `private/event_colors.json`, a list 
 `[{"match": "dentist", "color": "#f6bf26"}]` that colors any event with that text in its title. The first match wins.
 Run it again if Fully's data is cleared. A date with no note shows the most recent earlier one and its date.
 
+## To-do list
+
+The To-do tab reads and checks off Google Tasks straight from the frame (`js/todo.js`). The key opens tasks and nothing else in
+the Google account. It is kept only on the frame, and tasks are never saved or published. To set it up, or again if Fully's data is cleared:
+
+1. In a Google Cloud project, turn on the [Google Tasks API](https://console.cloud.google.com/apis/library/tasks.googleapis.com).
+2. Set the app up as [Personal](https://console.cloud.google.com/auth/overview/personal), so the sign-in does not run out every week.
+3. Under [Clients](https://console.cloud.google.com/auth/clients), create a Desktop app client and download its JSON file.
+4. Connect the frame with adb, leave the dashboard on Home, and run `python scripts/setup_todo.py`. Then delete the JSON file.
+
+Google does not share a task's time of day, only its date.
+
 ## Dark hours
 
 The screen goes dark at 6:30 PM until someone taps it. The times are at the top of `js/night.js`.

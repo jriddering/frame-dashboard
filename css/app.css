@@ -184,6 +184,31 @@ main { flex: 1; position: relative; }
 .mkhome[aria-checked="true"] i::after { left: 28px; background: #17130a; }
 .up { color: #9bdc9b; } .down { color: var(--warn); }
 
+/* to-do */
+#todo.many { display: grid; grid-template-columns: 320px 1fr; gap: 16px; }
+#todo .list { min-width: 0; } #todo .list span:first-child { overflow-wrap: anywhere; min-width: 0; }
+#todo .list button[aria-current] { box-shadow: inset 5px 0 var(--larch); }
+.todobox { height: 764px; min-width: 0; display: flex; flex-direction: column; padding: 18px 12px 0; }
+.todobox header { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 0 14px 12px; }
+.todobox h1 { font-size: 36px; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.todobox header span { flex: none; font-size: 21px; }
+.todobox .old { padding: 0 14px 12px; }
+.tasks { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: 12px; scrollbar-width: none; }
+.tasks::-webkit-scrollbar { display: none; }
+.tasks button { width: 100%; min-height: 72px; display: grid; grid-template-columns: 36px 1fr auto; gap: 18px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--line); font-size: 25px; line-height: 1.25; }
+.tasks button.sub { padding-left: 68px; }
+.tasks button > span:last-child { font-size: 20px; }
+.tasks i { width: 36px; height: 36px; border-radius: 50%; border: 2.5px solid var(--soft); }
+.tasks svg { display: block; width: 100%; height: 100%; fill: none; stroke: #17130a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: 0; }
+.tasks .what { min-width: 0; overflow-wrap: anywhere; }
+.tasks .what:last-child { font-size: 25px; }
+.tasks small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 19px; color: var(--soft); }
+.tasks .now { color: var(--larch); font-weight: 500; }
+.tasks [aria-checked="true"] i { background: var(--larch); border-color: var(--larch); }
+.tasks [aria-checked="true"] svg { opacity: 1; }
+.tasks [aria-checked="true"] .what { color: var(--soft); text-decoration: line-through; }
+.tasks .none { padding: 60px 0; text-align: center; font-size: 23px; border-top: 1px solid var(--line); }
+
 /* snow */
 #snow { display: grid; grid-template-columns: 440px 1fr; gap: 16px; }
 .list { overflow-y: auto; height: 764px; padding: 8px; scrollbar-width: none; }
