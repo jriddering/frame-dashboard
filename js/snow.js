@@ -21,9 +21,10 @@ function snowList() {
   }).join("");
 }
 
-// Same colors and order as the scraper's report page: today first in purple, then back to pale blue for the oldest day.
+// Same order as the scraper's report page: today first. The colors are the user's pick, purple to ice, spaced so that
+// neighboring days are easy to tell apart: purple, indigo, deep blue, sky blue, ice.
 // Colors and reports are stored oldest first, so the chart reads them backward.
-const DAY_INK = ["#101a16", "#101a16", "#fff", "#fff", "#fff"], CHART_PX = 384;
+const DAY_INK = ["#101a16", "#101a16", "#fff", "#fff", "#101a16"], CHART_PX = 384;
 
 function snowChart() {
   const days = DB.snow.reports.days || [];

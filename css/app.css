@@ -231,7 +231,7 @@ main { flex: 1; position: relative; }
 .snowrows .stack i { height: 25px; display: flex; align-items: center; justify-content: center; font-style: normal; font-weight: 500; flex: none; }
 .snowrows .stack i:last-child { border-radius: 0 4px 4px 0; }
 .snowrows b { font-weight: 500; text-align: right; }
-.d0 { background: #9ab8cc; } .d1 { background: #4d99c0; } .d2 { background: #1e7bbf; } .d3 { background: #1155cc; } .d4 { background: #6622ee; }
+.d0 { background: #e8f6fb; } .d1 { background: #5cc8ff; } .d2 { background: #1a86c0; } .d3 { background: #7a4ff2; } .d4 { background: #d28fff; }
 
 .arearows > * { width: 100%; display: grid; grid-template-columns: 1fr 112px 112px 26px; align-items: center; text-align: right; }
 .arearows > div { font-size: 17px; }
