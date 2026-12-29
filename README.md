@@ -31,9 +31,10 @@ Run it again if Fully's data is cleared. A date with no note shows the most rece
 The To-do tab reads and checks off Google Tasks straight from the frame (`js/todo.js`). The key opens tasks and nothing else in
 the Google account. It is kept only on the frame, and tasks are never saved or published. To set it up, or again if Fully's data is cleared:
 
-1. In a Google Cloud project, turn on the [Google Tasks API](https://console.cloud.google.com/apis/library/tasks.googleapis.com).
-2. Set the app up as [Personal](https://console.cloud.google.com/auth/overview/personal), so the sign-in does not run out every week.
-3. Under [Clients](https://console.cloud.google.com/auth/clients), create a Desktop app client and download its JSON file.
+1. Open Google's [Personal setup](https://console.cloud.google.com/auth/overview/personal). Choose "Create a new project" and the application type
+   "Desktop app", then Continue. Personal apps do not have to sign in again every week. An existing project cannot be made Personal.
+2. Click Download JSON before closing the box that appears. Google does not offer the file again.
+3. With that new project selected, turn on the [Google Tasks API](https://console.cloud.google.com/apis/library/tasks.googleapis.com).
 4. Connect the frame with adb, leave the dashboard on Home, and run `python scripts/setup_todo.py`. Then delete the JSON file.
 
 Google does not share a task's time of day, only its date.
