@@ -21,6 +21,49 @@ function quoteDate() {
   (DB.stocks ? DB.stocks.quotes : []).map(priceDay).filter(Boolean).forEach(d => { n[d] = (n[d] || 0) + 1; });
   return Object.keys(n).sort((a, b) => n[b] - n[a])[0] || "";
 }
+// Time for today's prices, date for older ones.
+const asOf = x => !x ? "" : priceDay(x) === shortDate(isoDay(new Date())) ? timeOf(x.time) : priceDay(x);
+
+// ---- live prices
+// GitHub can be hours late, so the page asks CNBC itself. Unofficial, like Yahoo, but it lets a web page read it.
+// Yahoo's saved files stay as the fallback and supply the charts.
+const PRICES_MS = 2 * 60 * 1000;
+const CNBC = "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=0&output=json&symbols=";
+const livePrices = {};
+const plainNumber = s => { const n = parseFloat(String(s == null ? "" : s).replace(/[,%$]/g, "")); return isFinite(n) ? n : null; };
+
+async function loadPrices() {
+  const list = DB.stocks ? DB.stocks.quotes.filter(q => q.cnbc) : [];
+  if (!list.length || !$("night").hidden) return;
+  try {
+    const r = await fetch(CNBC + list.map(q => encodeURIComponent(q.cnbc)).join("%7C"), { cache: "no-store", signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(r.status);
+    const got = (await r.json()).FormattedQuoteResult.FormattedQuote;
+    list.forEach(q => {
+      const c = got.find(g => g.symbol === q.cnbc && !g.code), price = c && plainNumber(c.last), prev = c && plainNumber(c.previous_day_closing);
+      if (!price || !c.last_time) return;
+      // Funds give only a date. The others end in "-0500", which needs a colon to be a standard time.
+      const time = c.last_time.length === 10 ? c.last_time + "T14:00:00" : c.last_time.replace(/([+-]\d\d)(\d\d)$/, "$1:$2");
+      livePrices[q.symbol] = { at: Date.now(), price, time, change: prev ? price - prev : null, pct: prev ? (price / prev - 1) * 100 : null };
+    });
+  } catch (e) { console.warn("Could not load live prices", e); return; }
+  applyPrices();
+  const strip = document.querySelector("#home .ticker");
+  if (tab === "home" && strip) strip.outerHTML = tickerStrip();
+  else if (tab === "markets" && Date.now() - lastTouch > 15000) renderMarkets();      // not while someone is reading the chart
+}
+
+function applyPrices() {
+  if (!DB.stocks) return;
+  DB.stocks.quotes.forEach(q => {
+    const p = livePrices[q.symbol];
+    if (!p || p.at < Date.parse(DB.stocks.generated)) return;
+    Object.assign(q, { price: p.price, change: p.change, pct: p.pct, time: p.time });
+    const day = isoDay(new Date(p.time));
+    if (q.high && p.price > q.high) { q.high = p.price; q.highDay = day; }
+    if (q.low && p.price < q.low) { q.low = p.price; q.lowDay = day; }
+  });
+}
 
 function tickerStrip() {
   const p = marketPicks(), batches = [];
@@ -29,7 +72,7 @@ function tickerStrip() {
   const quote = x => '<span><span class="soft">' + esc(x.label) + (priceDay(x) && priceDay(x) !== quoteDate() ? ", " + esc(priceDay(x)) : "") + "</span><br>" + money(x) + " " + change(x) + "</span>";
   return '<button class="panel ticker num" data-go="markets">' + (!DB.stocks ? "<span>Prices have not loaded yet</span>" : !p.length ? "<span>Choose what to show here</span>" :
     '<span class="batches">' + batches.map((b, i) => '<span class="batch' + (i === batchShown ? " on" : "") + '">' + b.map(quote).join("") + "</span>").join("") + "</span>") +
-    '<span class="soft more">' + esc(quoteDate()) + "<br>Charts ›</span></button>";
+    '<span class="soft more">' + esc(DB.stocks ? asOf(DB.stocks.quotes.find(q => priceDay(q) === quoteDate())) : "") + "<br>Charts ›</span></button>";
 }
 
 function fadeMarkets() {
@@ -52,6 +95,12 @@ function marketSeries(symbol) {
   if (!h) return [];
   const now = isoDay(new Date());      // Bitcoin's day changes at midnight in London, so its latest can be dated tomorrow
   const rows = h.days.map((d, i) => ({ d: d > now ? now : d, v: h.close[i] }));
+  // End the line at the price on screen.
+  const q = DB.stocks.quotes.find(x => x.symbol === symbol), last = rows[rows.length - 1];
+  if (q && q.price != null && q.time && last) {
+    const d = isoDay(new Date(q.time));
+    if (d > last.d) rows.push({ d, v: q.price }); else if (d === last.d) last.v = q.price;
+  }
   if (span === "365") return rows;
   const from = new Date(); from.setDate(from.getDate() - 30);
   return rows.filter(r => r.d >= isoDay(from));
@@ -101,7 +150,7 @@ function renderMarkets() {
   const end = (label, v, d) => '<div><span class="soft">' + label + "</span><b>" + plainPrice(x, v) + '</b><span class="soft">' + esc(shortDate(d)) + ", " + d.slice(0, 4) + "</span></div>";
   const old = el.querySelector(".mklist"), top = old ? old.scrollTop : 0;
   el.innerHTML = '<div class="panel list mklist num">' + quotes.map(q => '<button data-quote="' + esc(q.symbol) + '"' + (q === x ? " aria-current" : "") + "><span>" + esc(q.label) + "<small>" + (on.includes(q.symbol) ? "On Home" : "&nbsp;") +
-      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(priceDay(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
+      '</small></span><span class="val">' + money(q) + "<small>" + change(q) + "</small></span></button>").join("") + '</div><div class="panel mkdetail num"><div class="mktop"><div><h1>' + esc(x.label) + '</h1><p class="soft">' + esc(x.name) + '</p></div><div class="mkprice"><b>' + money(x) + "</b><span>" + change(x) + ' <span class="soft">' + esc(asOf(x)) + "</span></span></div></div>" + (x.note ? '<p class="mknote">' + esc(x.note) + "</p>" : "") +
     '<div class="mkbar"><button data-span="30"' + (span === "30" ? " aria-current" : "") + '>30 days</button><button data-span="365"' + (span === "365" ? " aria-current" : "") + '>1 year</button><p id="chartread">' +
       (move == null ? "" : moved(move, unitOf(x) === "%" ? " pts" : "%") + (span === "30" ? " over 30 days" : " over 1 year")) + "</p></div>" + priceChart(x, rows) +
     (x.high ? '<div class="range52">' + end("1-year low", x.low, x.lowDay) + '<div class="track"><i style="left:' + where.toFixed(1) + '%"></i><p class="soft">' + (x.price >= x.high ? "At its 1-year high" : (unitOf(x) === "%" ? (x.high - x.price).toFixed(2) + " pts" : ((1 - x.price / x.high) * 100).toFixed(1) + "%") + " below the high") + "</p></div>" + end("1-year high", x.high, x.highDay) + "</div>" : "") +

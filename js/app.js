@@ -33,6 +33,7 @@ async function loadData() {
   const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
   if (readNotes.last !== own) { readNotes.last = own; changed = true; }
   nws.apply();
+  applyPrices();
   await unlockCalendar();
   if (changed || !loadData.done) RENDER[tab]();
   loadData.done = true;
@@ -43,6 +44,7 @@ loadData.seen = {};
 // Not awaited by loadData: the saved copy shows at once and the live one replaces it a moment later.
 async function loadLive() {
   const redraw = () => { if (tab === "home" || tab === "weather") RENDER[tab](); };
+  loadPrices();
   nws.loadAlerts().then(changed => { if (changed) redraw(); });
   if (await nws.loadPlaces()) { nws.apply(); redraw(); }
 }
@@ -97,6 +99,7 @@ setInterval(() => {
 }, 5000);
 
 setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
+setInterval(loadPrices, PRICES_MS);
 setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");
 checkNight();

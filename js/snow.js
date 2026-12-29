@@ -21,8 +21,9 @@ function snowList() {
   }).join("");
 }
 
-// New snow each resort reported on the last five report days, newest day brightest.
-const DAY_INK = ["#fff", "#fff", "#101a16", "#101a16", "#101a16"], CHART_PX = 384;
+// Same colors and order as the scraper's report page: today first in purple, then back to pale blue for the oldest day.
+// Colors and reports are stored oldest first, so the chart reads them backward.
+const DAY_INK = ["#101a16", "#101a16", "#fff", "#fff", "#fff"], CHART_PX = 384;
 
 function snowChart() {
   const days = DB.snow.reports.days || [];
@@ -31,15 +32,15 @@ function snowChart() {
     const v = r.recent || [];
     return { r, v, total: v.reduce((sum, x) => sum + (x || 0), 0), last: v[v.length - 1] || 0, any: v.some(x => x != null) };
   });
-  const snowy = rows.filter(x => x.total > 0).sort((a, b) => b.total - a.total), dry = rows.filter(x => !x.total);
+  const snowy = rows.filter(x => x.total > 0).sort((a, b) => b.last - a.last || b.total - a.total), dry = rows.filter(x => !x.total);
   const max = Math.max(10, ...snowy.map(x => x.total));
   const row = (x, bar, end) => '<button data-resort="' + esc(x.r.name) + '"><span>' + esc(x.r.name) + '</span><span class="stack">' + bar + '</span><b>' + end + "</b></button>";
   const seg = (v, i) => {
     const px = (v || 0) / max * CHART_PX, label = String(+v.toFixed(1));
     return '<i class="d' + i + '" style="width:' + px.toFixed(1) + "px;color:" + DAY_INK[i] + '">' + (px >= label.length * 9 + 5 ? label : "") + "</i>";
   };
-  return '<div class="charthead"><h1>5-day new snow</h1><div class="key">' + days.map((d, i) => '<span><i class="d' + i + '"></i>' + esc(weekday(d)) + "</span>").join("") + "</div></div>" +
-    '<div class="snowrows num">' + snowy.map(x => row(x, x.v.map((v, i) => v ? seg(v, i) : "").join(""), +x.total.toFixed(1) + "″")).join("") +
+  return '<div class="charthead"><h1>5-day new snow</h1><div class="key">' + days.map((d, i) => '<span><i class="d' + i + '"></i>' + esc(weekday(d)) + "</span>").reverse().join("") + "</div></div>" +
+    '<div class="snowrows num">' + snowy.map(x => row(x, x.v.map((v, i) => v ? seg(v, i) : "").reverse().join(""), +x.total.toFixed(1) + "″")).join("") +
     dry.map(x => row(x, '<span class="soft">' + (x.any ? "No new snow" : NOT_OPENING.includes(x.r.name) ? "Not opening this season" : "No reports") + "</span>", x.any ? "0″" : "–")).join("") + "</div>";
 }
 
