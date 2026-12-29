@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:24:37+00:00",
+ "generated": "2026-12-29T19:44:39+00:00",
  "places": [
   {
    "id": "turah",
@@ -1021,11 +1021,11 @@
    "now": {
     "temp": 21,
     "text": "Clear",
-    "rh": 79,
-    "wind": 3,
+    "rh": 86,
+    "wind": 6,
     "gust": null,
-    "dir": "WNW",
-    "time": "2026-12-29T18:50:00+00:00",
+    "dir": "SW",
+    "time": "2026-12-29T19:30:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1034,7 +1034,7 @@
      "date": "2026-12-29",
      "hi": 28,
      "lo": 23,
-     "text": "Patchy Freezing Fog then Widespread Frost",
+     "text": "Widespread Frost",
      "pop": 1,
      "snow": 0.0
     },
