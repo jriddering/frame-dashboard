@@ -2,7 +2,8 @@
 const FILES = ["weather", "snow", "season", "areas", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
 const REFRESH_MS = 5 * 60 * 1000;      // re-read the data files
 const ALERTS_MS = 3 * 60 * 1000;       // ask the Weather Service about warnings
-const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
+const IDLE_MS = 2 * 60 * 1000;         // go back to Home after no touches
+const READING_MS = 5 * 60 * 1000;      // the same, for the to-do list and the long reads
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card, and each batch in the price strip
 const RELOAD_HOUR = 3;                 // once a night, load any new version of the page itself
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
@@ -49,6 +50,8 @@ async function loadLive() {
   nws.loadAlerts().then(changed => { if (changed) redraw(); });
   if (await nws.loadPlaces()) { nws.apply(); redraw(); }
 }
+
+const idleLimit = () => tab === "todo" || (tab === "weather" && (wxPane === "talk" || wxPane === "alerts")) ? READING_MS : IDLE_MS;
 
 function goHome() {
   pick.birds = pick.trees = resortPick = areaPick = officePick = marketPick = dayPick = null;
@@ -97,7 +100,8 @@ document.addEventListener("click", e => {
   else if (d.span) { span = d.span; renderMarkets(); }
   else if (d.shot) { shot[tab] = d.shot; renderSpecies(tab); }
 });
-["pointerdown", "scroll"].forEach(t => document.addEventListener(t, () => { lastTouch = Date.now(); }, { capture: true, passive: true }));
+// Not "scroll": a page that redraws itself puts its scroll position back, which would count as a touch.
+["pointerdown", "touchmove", "wheel"].forEach(t => document.addEventListener(t, () => { lastTouch = Date.now(); }, { capture: true, passive: true }));
 document.addEventListener("contextmenu", e => e.preventDefault());
 
 async function nightlyReload() {
@@ -108,10 +112,10 @@ setInterval(() => {
   const now = new Date();
   tickClock();
   checkNight();
-  if (tab !== "home" && now - lastTouch > IDLE_MS) goHome();
+  if (tab !== "home" && now - lastTouch > idleLimit()) goHome();
   if (now - lastLoad > REFRESH_MS) loadData();
   if (isoDay(now) !== today) { today = isoDay(now); goHome(); }
-  if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > IDLE_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
+  if (now.getHours() === RELOAD_HOUR && now - started > 2 * 36e5 && now - lastTouch > READING_MS && now.getMinutes() === 10 && now.getSeconds() < 5) nightlyReload();
 }, 5000);
 
 setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
