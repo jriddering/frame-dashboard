@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:10:06+00:00",
+ "generated": "2026-12-29T21:21:24+00:00",
  "places": [
   {
    "id": "turah",
@@ -2029,7 +2029,7 @@
   }
  ],
  "discussion": {
-  "issued": "2026-12-29T08:26:00+00:00",
+  "issued": "2026-12-29T21:16:00+00:00",
   "sections": [
    {
     "title": "Discussion",
@@ -2040,27 +2040,31 @@
      ],
      [
       "li",
-      "Today valley freezing fog or low clouds may reduce visibility and create patchy slick conditions."
+      "Incoming Pacific moisture brings two waves of precipitation Wednesday, light showers in the morning across north-central Idaho and northwest Montana, followed by a more enhanced round Wednesday afternoon and evening."
      ],
      [
       "li",
-      "Southwest flow to bring light mixed precipitation to valleys Wednesday through Saturday along with pass level snow."
+      "Trapped cold air in the valleys complicates precipitation types on Wednesday before an active split flow pattern delivers recurring mountain snow through the weekend."
      ],
      [
       "p",
-      "Today starts cold and the potential remains for valley freezing fog to produce icy spots, use caution if out and about early."
+      "High pressure gradually loosens its grip tonight, though valley inversions will remain in parts of western Montana and north-central Idaho. Patchy valley freezing fog may again develop overnight in the most stable valleys before thickening clouds arrive."
      ],
      [
       "p",
-      "From Wednesday into the upcoming weekend, a split-flow pattern will direct the bulk of the upper-level jet energy south into California and the Desert Southwest. Closer to home, periodic bouts of light precipitation will move across the Northern Rockies, with valley freezing rain emerging as the primary hazard. Overall moisture will be limited: mean 48 to 72 hour precipitation totals are forecast at 0.10 inches or less for most western Montana valleys, and 0.10 to 0.20 inches for valleys in far northwest Montana and north-central Idaho."
+      "On Wednesday, the upper level patten shifts to southwesterly. High resolution models show light precipitation developing Wednesday morning across north-central Idaho and northwest Montana, followed by a brief lull. A more enhanced wave of precipitation then moves into north-central Idaho Wednesday afternoon and spreads across western Montana Wednesday evening. Because cold air remains trapped at the valley floors while milder air moves in aloft, precipitation type will be tricky; mountain passes will see accumulating snow, while lower valleys face a messy mix of snow, rain, or localized freezing rain that could quickly create slick conditions."
      ],
      [
       "p",
-      "Despite these light amounts, recent cold weather and subsurface ground temperatures near 32F mean that overnight and morning pockets of light freezing rain could quickly create slick, hazardous road conditions. Valleys that remain poorly mixed may see precipitation stay all snow, with far northwest Montana valleys holding the best chance, though confidence in this scenario remains low. At pass level, snowfall looks light, with only a few inches expected over favored passes along the Idaho/Montana border, keeping mountain travel impacts minimal. Model guidance has trended toward a few inches of snow for Lemhi County and far southern Idaho County from Wednesday-Thursday. If this upward trend continues, winter weather advisories may be necessary given moderate impact potential."
+      "In Lemhi County, ID, both moisture and wind will drive impacts from Wednesday morning through Thursday morning. Snowfall will focus south of Leadore through Gilmore Summit along Highway 28, where gusty winds will combine with accumulating snow to cause reduced visibility and potentially slick conditions."
      ],
      [
       "p",
-      "The NBM suggests the possibility for precipitation on Saturday with guidance favoring snow showers in the mountains across North Central Idaho. A mix of rain, snow, and freezing rain is possible in the valleys, but uncertainty in the timing and extent of the precipitation complicates the forecast. Models suggest little accumulation, but potential remains for icy roads causing impacts to holiday travel. NBM guidance suggests a slightly warmer than normal and relatively quiet start to next week as another shortwave ridge enters the region Sunday into Monday. Looking ahead to the 10-day forecast, models suggest a continuation of this active split-flow pattern bringing waves of mountain snowfall and mixed precipitation in the valleys."
+      "An active split flow pattern will dominate the Northern Rockies beginning at the end of the week. The setup directs waves of Pacific moisture inland, delivering recurring rounds of mountain snowfall."
+     ],
+     [
+      "p",
+      "Looking past New Years Day, there are a couple chances of snow during and after the weekend. These rounds of precip will be widespread, though it remains to be seen whether or not these will cause impacts. Temperatures stay mild, staying around the freezing mark during the day, while cooling into the teens and 20s overnight."
      ]
     ]
    },
@@ -2069,7 +2073,7 @@
     "rows": [
      [
       "p",
-      "Patchy valley freezing fog and low stratus will continue to periodically impact visibility and ceilings through mid-morning today. Relatively light and variable winds will become increasingly southerly aloft through Tuesday afternoon."
+      "Light winds and partly cloudy skies are expected through the remainder of the day across the Northern Rockies. Incoming cloud cover overnight will limit the potential for fog to develop, however a shallow layer could still materialize at KMSO around sunrise for a couple of hours. Precipitation will increase from southwest to northeast through Wednesday, creating a mixed precipitation scenario for terminals KSMN and KGIC earlier in the day. Precipitation spreads eastward through the afternoon, along with the potential for mixed precip, extending to terminals KHRF, KMSO, KGPI, and KBTM through Wednesday evening before changing to all snow after roughly 30/2100Z. Mountain obscurations should be anticipated through the duration of this forecast."
      ]
     ]
    },
@@ -2078,11 +2082,11 @@
     "rows": [
      [
       "p",
-      "Montana: None."
+      "Montana: Winter Weather Advisory from 11 PM this evening to midnight MST Wednesday night for Kootenai/Cabinet Region...Lower Clark Fork Region."
      ],
      [
       "p",
-      "Idaho: None."
+      "Idaho: Winter Weather Advisory from 5 AM Wednesday to 11 AM MST Thursday for Eastern Lemhi County...Western Lemhi County."
      ]
     ]
    }
