@@ -1,7 +1,7 @@
 # Frame Dashboard
 
 A touch dashboard for a wall-mounted 10.1" Onn photo frame (1280x800, Android 13, WebView 106).
-It is a static page on GitHub Pages. A GitHub Action refreshes the data. cron-job.org starts it every 10 minutes, because GitHub's own schedule skips most runs, sometimes for hours; that schedule stays as a backup. Where it can, the frame skips GitHub altogether. It loads weather and alerts itself from the National Weather Service (`js/nws.js`), weather every 15 minutes and alerts every 3. The calendar and to-do list come straight from Google (`js/google.js`). `data/weather.json` is the fallback, and holds the forecast discussion. Prices come straight from CNBC every 2 minutes (`cnbc` in `data/watchlist.json` is each symbol's name there); Yahoo's saved files are the fallback and supply the charts. If you change a place, change it in both `js/nws.js` and `scripts/weather.py`.
+It is a static page on GitHub Pages. A GitHub Action refreshes the data. cron-job.org starts it every 10 minutes, because GitHub's own schedule skips most runs, sometimes for hours; that schedule stays as a backup. Where it can, the frame skips GitHub altogether. It loads weather and alerts itself from the National Weather Service (`js/nws.js`), weather every 15 minutes and alerts every 3. The calendar and to-do list come straight from Google (`js/google.js`). `data/weather.json` is the fallback, and holds a spare copy of Missoula's forecast discussion. Prices come straight from CNBC every 2 minutes (`cnbc` in `data/watchlist.json` is each symbol's name there); Yahoo's saved files are the fallback and supply the charts. If you change a place, change it in both `js/nws.js` and `scripts/weather.py`.
 
 ## Files you can edit
 
@@ -60,7 +60,7 @@ The screen goes dark at 6:30 PM until someone taps it. The times are at the top 
 
 | File | Source |
 |---|---|
-| `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. Also the Missoula office's forecast discussion. |
+| `weather.json` | National Weather Service, for the places listed in `scripts/weather.py`. Turah has no station, so its current conditions are forecast. Also the Missoula office's forecast discussion. The Weather page loads each town's discussion itself (`js/talk.js`). |
 | `snow.json` | [Snowline](https://github.com/MtMalApps/snowline), rebuilt here when its published copy is over an hour old (`scripts/forecast.py`), plus resort reports from Firestore |
 | `areas.json` | Each mountain area's places, warnings and avalanche danger from Snowline, plus the full forecast discussion from each NWS office that covers them |
 | `season.json` | Snow water this season, last season and the median at each resort's SNOTEL station (USDA NRCS), refreshed every 12 hours |

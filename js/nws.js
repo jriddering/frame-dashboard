@@ -68,7 +68,7 @@ const nws = (() => {
     const g = grid.properties, rows = hourly(hours.properties.periods, g), h = rows[0];
     if (!h) throw new Error("no current hours for " + p.name);
     const now = obs ? { ...obs, text: obs.text || h.text } : { temp: h.temp, text: h.text, rh: h.rh, wind: h.wind, gust: h.gust, dir: h.dir, time: h.t, observed: false };
-    return { id: p.id, name: p.name, updated: new Date().toISOString(), elev: Math.round(val(g, "elevation") * 3.28084), now: { ...now, isDay: h.day },
+    return { id: p.id, name: p.name, wfo: at.gridId, updated: new Date().toISOString(), elev: Math.round(val(g, "elevation") * 3.28084), now: { ...now, isDay: h.day },
       days: daily(days.properties.periods, g), hours: rows };
   }
 

@@ -8,23 +8,29 @@ function tickClock() {
   $("date").textContent = d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
 }
 
+// One column for each day, on Home and on the Weather page.
+function dayCells(days, count) {
+  const today = isoDay(new Date());
+  return days.filter(d => d.date >= today).slice(0, count).map(d => d.hi == null && d.date === today
+    // Once the day's high has passed, only tonight's low is left to show.
+    ? "<div><span>Tonight</span>" + wxIcon(d.text, false) + '<span class="num"><span class="soft">Low</span> <b>' + deg(d.lo) + '</b></span><span class="soft num">' + (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>"
+    : "<div><span>" + weekday(d.date) + "</span>" + wxIcon(d.text, true) +
+        '<span class="num"><b>' + deg(d.hi) + '</b> <span class="soft">' + deg(d.lo) + '</span></span><span class="soft num">' +
+        (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>").join("");
+}
+
 // The clock stays put while the weather beside it fades between places.
 function weatherCard() {
   const w = DB.weather;
   const layer = (p, i) => {
-    const n = p.now, today = isoDay(new Date());
+    const n = p.now;
     const wind = n.wind == null ? "" : n.wind < 3 ? ", calm" : ", wind " + n.wind + (n.gust > n.wind ? " to " + n.gust : "") + " mph";
     const old = hoursOld(p.updated || w.generated) > 3;
     const note = old ? "Last updated " + weekday(isoDay(new Date(p.updated || w.generated))).replace("Today", "today") + " " + timeOf(p.updated || w.generated)
       : n.observed ? "Measured at the airport, " + timeOf(n.time) : "Forecast for this hour";
     return '<div class="place' + (i === placePick ? " on" : "") + '"><div class="temp num"><span>' + esc(p.name) + "</span>" + wxIcon(n.text, n.isDay) + deg(n.temp) +
       '</div><div class="cond"><div class="say">' + esc(n.text + wind) + '</div><div class="' + (old ? "alert" : "soft") + '">' + esc(note) + '</div></div><div class="days">' +
-      p.days.filter(d => d.date >= today).slice(0, 5).map(d => d.hi == null && d.date === today
-        // Once the day's high has passed, only tonight's low is left to show.
-        ? "<div><span>Tonight</span>" + wxIcon(d.text, false) + '<span class="num"><span class="soft">Low</span> <b>' + deg(d.lo) + '</b></span><span class="soft num">' + (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>"
-        : "<div><span>" + weekday(d.date) + "</span>" + wxIcon(d.text, true) +
-        '<span class="num"><b>' + deg(d.hi) + '</b> <span class="soft">' + deg(d.lo) + '</span></span><span class="soft num">' +
-        (d.pop >= 15 ? d.pop + "%" : "&nbsp;") + "</span></div>").join("") + "</div></div>";
+      dayCells(p.days, 5) + "</div></div>";
   };
   return '<button class="panel nowcard" data-go="weather"><div class="clockbox"><div id="clock" class="num"></div><div id="date"></div></div>' +
     (w ? w.places.map(layer).join("") : '<div class="cond soft">Weather has not loaded yet</div>') + "</button>";

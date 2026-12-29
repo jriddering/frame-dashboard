@@ -17,6 +17,7 @@ function loadTowns() {
     towns.tried[t.id] = "busy";
     try { towns.live[t.id] = await nws.town(t); towns.tried[t.id] = ""; } catch (e) { towns.tried[t.id] = "failed"; }
     redrawTowns();
+    if (wxPane === "talk" && towns.pick === t.id && tab === "weather") renderWeather();
   });
 }
 
@@ -63,6 +64,7 @@ function removeTown(id) {
 }
 function openTowns(pane) {
   wxPane = pane;
+  if (pane !== "town") towns.pick = null;
   if (pane === "addtown") { towns.query = ""; towns.found = null; towns.note = "Type the first letters of a town"; }
   renderWeather();
   loadTowns();

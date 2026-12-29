@@ -83,8 +83,8 @@ document.addEventListener("click", e => {
   else if (d.droptown) removeTown(d.droptown);
   else if (d.addtown) addTown(d.addtown);
   else if (d.key) typeTown(d.key);
-  else if (d.pane) { if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
-  else if (d.place) { wxPane = ""; placePick = Number(d.place); renderWeather(); }
+  else if (d.pane) { if (d.pane === "alerts") towns.pick = null; if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
+  else if (d.place) { wxPane = ""; towns.pick = null; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }
   else if (d.area !== undefined) { areaPick = d.area || null; officePick = null; renderSnow(); }
   else if (d.office !== undefined) { officePick = d.office || null; renderSnow(); }
@@ -117,7 +117,7 @@ setInterval(() => {
 setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
 setInterval(loadPrices, PRICES_MS);
 setInterval(loadCalendar, CAL_MS);
-setInterval(() => { if (tab === "weather" && townPane()) loadTowns(); }, TODO_MS);
+setInterval(() => { if (tab !== "weather") return; if (towns.pick || townPane()) loadTowns(); if (wxPane === "talk") renderWeather(); }, TODO_MS);
 setInterval(() => { if (tab === "todo") loadTodo(); }, TODO_MS);
 setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");
