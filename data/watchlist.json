@@ -10,6 +10,7 @@
  {"symbol": "VT", "label": "VT", "name": "Vanguard Total World Stock ETF", "show": false, "cnbc": "VT"},
  {"symbol": "VXUS", "label": "VXUS", "name": "Vanguard Total International ETF", "show": false, "cnbc": "VXUS"},
  {"symbol": "BND", "label": "BND", "name": "Vanguard Total Bond Market ETF", "show": false, "cnbc": "BND"},
+ {"symbol": "FXNAX", "label": "FXNAX", "name": "Fidelity US Bond Index Fund", "show": false, "cnbc": "FXNAX"},
  {"symbol": "^TNX", "label": "10-Yr Treasury", "name": "10-year US Treasury yield", "show": false, "unit": "%", "note": "The single most important interest rate benchmark. It drives mortgage rates and stock valuations.", "cnbc": "US10Y"},
  {"symbol": "^VIX", "label": "VIX", "name": "CBOE Volatility Index", "show": false, "unit": "", "note": "Wall Street’s “fear gauge.” Generally calm in the teens, and spikes when markets get stressed.", "cnbc": ".VIX", "mood": [20, 30]},
  {"symbol": "GLD", "label": "Gold (GLD)", "name": "SPDR Gold Shares ETF", "show": false, "note": "A classic hedge against inflation and geopolitical uncertainty.", "cnbc": "GLD"},
