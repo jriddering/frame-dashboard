@@ -1,4 +1,4 @@
-"""Sign in to Google in your browser and give the frame a key to your Google Tasks, and nothing else in the account.
+"""Sign in to Google in your browser and give the frame a key. It can read and change your Google Tasks and read your calendar's events, and nothing else.
 The key is never shown or saved on this computer. Needs the client file from Google (see README) and the frame connected with adb.
 Run it again any time to replace the key."""
 import base64
@@ -17,8 +17,8 @@ from pathlib import Path
 
 from setup_calendar_key import find_frame, run
 
-SCOPE = "https://www.googleapis.com/auth/tasks"
-PORT = 8772                             # js/todo.js asks for the key here
+SCOPES = ("https://www.googleapis.com/auth/tasks", "https://www.googleapis.com/auth/calendar.events.readonly")
+PORT = 8772                             # js/google.js asks for the key here
 SIGN_IN_SECONDS = 300
 FRAME_SECONDS = 45
 HOME_BUTTON = ("48", "62")              # tapping Home while on Home makes the page look for the key
@@ -76,9 +76,9 @@ def sign_in(app):
     here = f"http://127.0.0.1:{server.server_port}"
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
     url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
-        "client_id": app["client_id"], "redirect_uri": here, "response_type": "code", "scope": SCOPE, "state": state,
+        "client_id": app["client_id"], "redirect_uri": here, "response_type": "code", "scope": " ".join(SCOPES), "state": state,
         "code_challenge": challenge, "code_challenge_method": "S256", "access_type": "offline", "prompt": "consent"})
-    print("Opening Google in your browser. Sign in with the account your phone's Tasks app uses.")
+    print("Opening Google in your browser. Sign in with the account your phone uses.\nIf Google shows a checkbox for tasks and one for your calendar, check both.")
     webbrowser.open(url)
     end = time.time() + SIGN_IN_SECONDS
     while not answer and time.time() < end:
@@ -90,10 +90,15 @@ def sign_in(app):
     got = ask("https://oauth2.googleapis.com/token", {**key, "code": answer["code"], "code_verifier": verifier, "grant_type": "authorization_code", "redirect_uri": here})
     if "refresh_token" not in got:
         sys.exit(f"Google did not give a key ({got.get('failed', 'none sent')}). Nothing was changed.")
+    if set(SCOPES) - set(got.get("scope", "").split()):
+        sys.exit("Tasks and calendar were not both allowed. Nothing was changed. Run this again and check both boxes.")
     lists = ask("https://tasks.googleapis.com/tasks/v1/users/@me/lists", token=got["access_token"])
     if "failed" in lists:
         sys.exit(f"Signed in, but Google Tasks did not answer: {lists['failed']}\nNothing was changed.")
-    print(f"Signed in. Found {len(lists.get('items', []))} list(s)")
+    events = ask("https://www.googleapis.com/calendar/v3/calendars/primary/events?maxResults=1", token=got["access_token"])
+    if "failed" in events:
+        sys.exit(f"Signed in, but Google Calendar did not answer: {events['failed']}\nNothing was changed.")
+    print(f"Signed in. Found your calendar and {len(lists.get('items', []))} to-do list(s)")
     return {**key, "refresh_token": got["refresh_token"]}
 
 
@@ -106,7 +111,7 @@ def send(key, frame):
             self.send_header("Content-Type", "application/json")
             self.send_header("Access-Control-Allow-Origin", "https://jriddering.github.io")
             self.end_headers()
-            self.wfile.write(json.dumps(key).encode() if self.path == "/todo.json" else b"{}")
+            self.wfile.write(json.dumps(key).encode() if self.path == "/key.json" else b"{}")
             if self.path == "/saved":
                 saved.set()
 
@@ -132,4 +137,4 @@ if __name__ == "__main__":
     app, frame = client(), find_frame()
     if not send(sign_in(app), frame):
         sys.exit("The frame did not take the key. Put the dashboard on Home and run this again.")
-    print("The frame is connected to your to-do list. You can delete the client file from Downloads.")
+    print("The frame is connected to your calendar and to-do list. You can delete the client file from Downloads.")

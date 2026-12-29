@@ -103,7 +103,7 @@ function agenda() {
       return;
     }
     const last = lastDay(e);
-    rows.push({ day, title: e.title, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
+    rows.push({ day, title: e.title, color: e.color, when: e.allDay || first < day0 ? (last > day ? "to " + shortDate(last) : "") : timeOf(e.start).replace(":00", "") });
   });
   rows.forEach(r => { if (r.names) r.title = r.names.length === 1 && BIRTHDAY.test(r.names[0]) ? r.names[0] : (r.names.length > 1 ? "Birthdays: " : "Birthday: ") + r.names.join(", "); });
   return rows.sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
@@ -127,18 +127,18 @@ function renderHome() {
   for (let size = 20; size >= 17 && p.offsetHeight > 170; size--) p.style.fontSize = size + "px";
 }
 
-// The calendar file is encrypted. The key is given to the frame once, in the address after "#k=",
+// The fallback for loadCalendar in calendar.js. The calendar file is encrypted. The key is given to the frame once, in the address after "#k=",
 // and kept only in this browser. The part after "#" is never sent to the web server.
 async function unlockCalendar() {
   const m = location.hash.match(/k=([\w-]+)/);
   if (m) { localStorage.setItem("calendarKey", m[1]); history.replaceState(null, "", location.pathname + location.search); }
   const c = DB.calendar, k = localStorage.getItem("calendarKey");
-  events = null;
+  if (liveEvents) { events = liveEvents; return; }
   if (!c || c.status !== "encrypted" || !k) return;
   const bytes = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), x => x.charCodeAt(0));
   try {
     const key = await crypto.subtle.importKey("raw", bytes(k), "AES-GCM", false, ["decrypt"]);
     const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes(c.iv) }, key, bytes(c.data));
-    events = JSON.parse(new TextDecoder().decode(plain));
+    events = liveEvents || JSON.parse(new TextDecoder().decode(plain));
   } catch (e) { console.warn("Calendar could not be unlocked"); }
 }

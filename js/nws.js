@@ -88,6 +88,11 @@ const nws = (() => {
     }));
     return done.some(Boolean);
   }
+  // A town added on the frame, with any alerts there.
+  async function town(t) {
+    const [w, a] = await Promise.all([place({ id: t.id, name: t.name, at: t.at, station: null }), get("/alerts/active?point=" + t.at).catch(() => ({ features: [] }))]);
+    return { ...w, alerts: a.features.map(f => f.properties).filter(p => p.status === "Actual").map(p => ({ event: p.event })) };
+  }
   // Put whichever copy of each place is newer on screen.
   function apply() {
     const w = DB.weather || (Object.keys(live).length === PLACES.length ? DB.weather = { places: PLACES.map(p => live[p.id]) } : null);
@@ -106,7 +111,7 @@ const nws = (() => {
     const rank = r => ["warning", "watch", "advisory"].indexOf(r.level);
     return rows.sort((a, b) => rank(a) - rank(b) || Date.parse(a.onset || a.sent) - Date.parse(b.onset || b.sent));
   }
-  return { loadAlerts, loadPlaces, apply, current };
+  return { loadAlerts, loadPlaces, town, apply, current };
 })();
 
 // ---- how alerts look

@@ -1,6 +1,6 @@
 "use strict";
 const FILES = ["weather", "snow", "season", "areas", "stocks", "history", "calendar", "birds", "bird_days", "trees", "photos", "maps"];
-const REFRESH_MS = 15 * 60 * 1000;     // re-read the data files
+const REFRESH_MS = 5 * 60 * 1000;      // re-read the data files
 const ALERTS_MS = 3 * 60 * 1000;       // ask the Weather Service about warnings
 const IDLE_MS = 5 * 60 * 1000;         // go back to Home after no touches
 const FADE_MS = 10 * 1000;              // time each place stays on the Home weather card, and each batch in the price strip
@@ -30,7 +30,7 @@ async function loadData() {
     } catch (e) { console.warn("Could not load " + f, e); }
   }));
   await importNotes();
-  importTodoKey().then(loadTodo);
+  importGoogleKey().then(() => { loadTodo(); loadCalendar(); });
   const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
   if (readNotes.last !== own) { readNotes.last = own; changed = true; }
   nws.apply();
@@ -53,8 +53,10 @@ async function loadLive() {
 function goHome() {
   pick.birds = pick.trees = resortPick = areaPick = officePick = marketPick = dayPick = null;
   todo.pick = null;
+  todo.open = {};
   monthStep = 0;
   wxPane = "";
+  towns.pick = null;
   span = "30";
   $("weather").innerHTML = "";
   shot.birds = shot.trees = 0;
@@ -68,13 +70,19 @@ document.addEventListener("click", e => {
   const d = b.dataset;
   if (d.tab === "home" && tab === "home") loadData();     // tapping Home while on Home refreshes it
   else if (d.tab) {
-    if (tab !== d.tab) todo.ticked = {};
+    if (tab !== d.tab) { todo.ticked = {}; todo.open = {}; }
     show(d.tab);
     if (d.tab === "todo") loadTodo();
   }
   else if (d.task) tickTask(d.task);
+  else if (d.fold) { todo.open[d.fold] = !todo.open[d.fold]; renderTodo(); }
   else if (d.tasklist) { todo.pick = d.tasklist; renderTodo(); }
   else if (d.go) { if (d.quote) marketPick = d.quote; show(d.go); }
+  else if (d.pane === "towns" || d.pane === "addtown") openTowns(d.pane);
+  else if (d.town) { towns.pick = d.town; $("weather").innerHTML = ""; openTowns("town"); }
+  else if (d.droptown) removeTown(d.droptown);
+  else if (d.addtown) addTown(d.addtown);
+  else if (d.key) typeTown(d.key);
   else if (d.pane) { if (wxPane !== d.pane) $("weather").innerHTML = ""; wxPane = d.pane; show("weather"); }
   else if (d.place) { wxPane = ""; placePick = Number(d.place); renderWeather(); }
   else if (d.resort !== undefined) { resortPick = d.resort || null; areaPick = officePick = null; resortTab = "conditions"; renderSnow(); }
@@ -108,6 +116,8 @@ setInterval(() => {
 
 setInterval(async () => { if (await nws.loadAlerts() && (tab === "home" || tab === "weather")) RENDER[tab](); }, ALERTS_MS);
 setInterval(loadPrices, PRICES_MS);
+setInterval(loadCalendar, CAL_MS);
+setInterval(() => { if (tab === "weather" && townPane()) loadTowns(); }, TODO_MS);
 setInterval(() => { if (tab === "todo") loadTodo(); }, TODO_MS);
 setInterval(() => { fadeWeather(); fadeMarkets(); }, FADE_MS);
 show("home");

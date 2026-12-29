@@ -2,12 +2,12 @@
 from datetime import date
 from statistics import median
 
-from common import get_json, load, miles, now_iso, save
+from common import load, miles, now_iso, save
 import areas as area_pages
+import forecast
 import resorts
 
 # ---- settings
-SNOWLINE = "https://mtmalapps.github.io/snowline/data"
 HOME = (46.8721, -113.9940)             # downtown Missoula
 NEAR_AREAS = ("missoula", "bitterroot", "flathead", "pintler", "stjoe", "panhandle")
 MIN_INCHES = 1.0                        # an area counts as "getting snow" from this amount
@@ -103,9 +103,10 @@ def outlook(cur, areas, stations):
 
 
 def build():
-    cur = get_json(f"{SNOWLINE}/current.json", timeout=60)
-    places = get_json(f"{SNOWLINE}/places.json")["places"]
-    st = get_json(f"{SNOWLINE}/stations.json")
+    got = forecast.stored() or forecast.published()
+    if not got:
+        raise RuntimeError("no mountain forecast")
+    cur, places, st = got["current.json"], got["places.json"]["places"], got["stations.json"]
     stations, areas = st["stations"], st["areas"]
 
     try:

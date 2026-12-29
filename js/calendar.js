@@ -1,5 +1,10 @@
 "use strict";
 const MONTHS_BACK = 1, MONTHS_AHEAD = 6;      // how far the data goes; scripts/cal.py has the same numbers
+const CAL_API = "https://www.googleapis.com/calendar/v3/calendars/primary/events";
+const CAL_MS = 2 * 60 * 1000;                 // how often to ask Google for changes
+// Google's own event colors, by its number for each
+const EVENT_COLORS = { 1: "#7986cb", 2: "#33b679", 3: "#8e24aa", 4: "#e67c73", 5: "#f6bf26", 6: "#f4511e", 7: "#039be5", 8: "#616161", 9: "#3f51b5", 10: "#0b8043", 11: "#d50000" };
+let liveEvents = null;                        // straight from Google; the encrypted file is the fallback
 let monthStep = 0, dayPick = null;            // months from this one, and the open day
 
 const clock = d => timeOf(d).replace(":00", "");
@@ -13,9 +18,10 @@ const onDay = day => (events || []).filter(e => e.start.slice(0, 10) <= day && l
   .sort((a, b) => (isBar(b) - isBar(a)) || (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
 const isBar = e => e.allDay || lastDay(e) > e.start.slice(0, 10);      // drawn as a filled bar, as Google does
 
-// Google's calendar address leaves out event colors, so they are matched by title. The list lives only on the frame (see README).
+// Events straight from Google carry their color. The fallback file has none, so those are matched by title from a list kept on the frame (see README).
 function readColors() { try { return JSON.parse(localStorage.getItem("eventColors")) || []; } catch (e) { return []; } }
 function hue(e) {
+  if (e.color) return e.color;
   const rule = readColors().find(r => e.title.toLowerCase().includes(r.match.toLowerCase()));
   return rule && /^#[0-9a-f]{6}$/i.test(rule.color) ? rule.color : "";
 }
@@ -26,7 +32,7 @@ function barStyle(e) {
   const [r, g, b] = [1, 3, 5].map(i => Math.pow(parseInt(c.slice(i, i + 2), 16) / 255, 2.2));
   return ' style="background:' + c + ";color:" + (.2126 * r + .7152 * g + .0722 * b > .18 ? "#0f1613" : "#fff") + '"';
 }
-const dot = e => readColors().length ? '<em style="background:' + (hue(e) || "var(--lilac)") + '"></em>' : "";
+const dot = e => liveEvents || readColors().length ? '<em style="background:' + (hue(e) || "var(--lilac)") + '"></em>' : "";
 
 function dayCell(day, month, room) {
   const list = onDay(day), shown = list.length > room ? list.slice(0, room - 1) : list, t = isoDay(new Date());
@@ -61,4 +67,31 @@ function renderCalendar() {
     '<button data-month="-1" aria-label="Previous month"' + (monthStep <= -MONTHS_BACK ? " disabled" : "") + '>‹</button><button data-month="1" aria-label="Next month"' + (monthStep >= MONTHS_AHEAD ? " disabled" : "") + ">›</button></header>" +
     '<div class="weekdays soft">' + ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map(d => "<span>" + d + "</span>").join("") + '</div><div class="month" style="grid-template-rows:repeat(' + weeks + ',1fr)">' + cells.join("") + "</div>" +
     (dayPick ? dayPanel(dayPick) : "");
+}
+
+// Makes the same rows as scripts/cal.py, plus the color.
+function eventRow(x) {
+  const row = { title: x.summary || "Busy", start: x.start.dateTime || x.start.date, end: x.end.dateTime || x.end.date, allDay: !x.start.dateTime };
+  if (x.location) row.place = x.location;
+  if (EVENT_COLORS[x.colorId]) row.color = EVENT_COLORS[x.colorId];
+  return row;
+}
+async function loadCalendar() {
+  if (loadCalendar.busy || !readGoogleKey()) return;
+  loadCalendar.busy = true;
+  try {
+    await googleToken();
+    if (/calendar/.test(googlePass.scope)) {
+      const now = new Date(), month = n => new Date(now.getFullYear(), now.getMonth() + n, 1).toISOString();
+      const items = await googlePages(CAL_API + "?" + new URLSearchParams({ singleEvents: true, orderBy: "startTime", maxResults: 2500, timeZone: "America/Denver", timeMin: month(-MONTHS_BACK), timeMax: month(MONTHS_AHEAD + 1),
+        fields: "nextPageToken,items(summary,location,start,end,status,colorId,eventType)" }));
+      const key = e => e.start.slice(0, 10) + (e.allDay ? 0 : 1) + e.start;
+      const rows = items.filter(x => x.status !== "cancelled" && x.eventType !== "workingLocation" && x.start && x.end).map(eventRow)
+        .sort((a, b) => key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : a.title < b.title ? -1 : a.title > b.title ? 1 : 0);
+      const changed = JSON.stringify(rows) !== JSON.stringify(liveEvents);
+      events = liveEvents = rows;
+      if (changed && (tab === "home" || tab === "calendar")) RENDER[tab]();
+    }
+  } catch (e) { console.warn("Could not load the calendar from Google", e.message); }      // keep the last copy
+  loadCalendar.busy = false;
 }
