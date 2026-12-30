@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-29T21:21:24+00:00",
+ "generated": "2026-12-30T01:50:18+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 29,
-    "text": "Partly Sunny",
-    "rh": 56,
-    "wind": 3,
+    "temp": 24,
+    "text": "Clear",
+    "rh": 68,
+    "wind": 5,
     "gust": 9,
     "dir": "SE",
-    "time": "2026-12-29T14:00:00-07:00",
+    "time": "2026-12-29T18:00:00-07:00",
     "observed": false,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
      "date": "2026-12-29",
-     "hi": 29,
+     "hi": null,
      "lo": 23,
-     "text": "Mostly Sunny",
+     "text": "Widespread Frost",
      "pop": 1,
      "snow": 0.0
     },
@@ -75,58 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-29T14:00:00-07:00",
-     "temp": 29,
-     "rh": 56,
-     "dir": "SE",
-     "wind": 3,
-     "gust": 9,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Partly Sunny",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T15:00:00-07:00",
-     "temp": 28,
-     "rh": 57,
-     "dir": "SE",
-     "wind": 3,
-     "gust": 9,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T16:00:00-07:00",
-     "temp": 27,
-     "rh": 61,
-     "dir": "SSE",
-     "wind": 3,
-     "gust": 8,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T17:00:00-07:00",
-     "temp": 26,
-     "rh": 67,
-     "dir": "SE",
-     "wind": 3,
-     "gust": 9,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-29T18:00:00-07:00",
      "temp": 24,
@@ -1010,6 +958,58 @@
      "snow": 0.0,
      "text": "Mostly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-01T14:00:00-07:00",
+     "temp": 35,
+     "rh": 67,
+     "dir": "E",
+     "wind": 3,
+     "gust": 8,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T15:00:00-07:00",
+     "temp": 35,
+     "rh": 68,
+     "dir": "E",
+     "wind": 3,
+     "gust": 8,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T16:00:00-07:00",
+     "temp": 34,
+     "rh": 70,
+     "dir": "E",
+     "wind": 3,
+     "gust": 8,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T17:00:00-07:00",
+     "temp": 30,
+     "rh": 69,
+     "dir": "E",
+     "wind": 5,
+     "gust": 9,
+     "pop": 4,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
     }
    ],
    "alerts": []
@@ -1019,22 +1019,22 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 25,
+    "temp": 18,
     "text": "Clear",
-    "rh": 80,
-    "wind": 3,
+    "rh": 79,
+    "wind": 0,
     "gust": null,
-    "dir": "W",
-    "time": "2026-12-29T20:35:00+00:00",
+    "dir": "N",
+    "time": "2026-12-30T01:25:00+00:00",
     "observed": true,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
      "date": "2026-12-29",
-     "hi": 28,
+     "hi": null,
      "lo": 23,
-     "text": "Widespread Frost",
+     "text": "Widespread Frost then Partly Cloudy",
      "pop": 1,
      "snow": 0.0
     },
@@ -1088,58 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-29T14:00:00-07:00",
-     "temp": 27,
-     "rh": 57,
-     "dir": "ESE",
-     "wind": 3,
-     "gust": 8,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Sunny",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T15:00:00-07:00",
-     "temp": 27,
-     "rh": 59,
-     "dir": "E",
-     "wind": 3,
-     "gust": 8,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Sunny",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T16:00:00-07:00",
-     "temp": 27,
-     "rh": 64,
-     "dir": "E",
-     "wind": 5,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": true
-    },
-    {
-     "t": "2026-12-29T17:00:00-07:00",
-     "temp": 25,
-     "rh": 72,
-     "dir": "E",
-     "wind": 5,
-     "gust": 8,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Widespread Frost",
-     "day": true
-    },
     {
      "t": "2026-12-29T18:00:00-07:00",
      "temp": 23,
@@ -2022,6 +1970,58 @@
      "wet": 0.0,
      "snow": 0.0,
      "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T14:00:00-07:00",
+     "temp": 34,
+     "rh": 71,
+     "dir": "ESE",
+     "wind": 1,
+     "gust": 5,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T15:00:00-07:00",
+     "temp": 33,
+     "rh": 73,
+     "dir": "ESE",
+     "wind": 1,
+     "gust": 5,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T16:00:00-07:00",
+     "temp": 32,
+     "rh": 77,
+     "dir": "ESE",
+     "wind": 1,
+     "gust": 5,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-01T17:00:00-07:00",
+     "temp": 29,
+     "rh": 81,
+     "dir": "E",
+     "wind": 2,
+     "gust": 5,
+     "pop": 4,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
      "day": true
     }
    ],
