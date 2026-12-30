@@ -52,6 +52,10 @@ Town search is by [Open-Meteo](https://open-meteo.com/) (GeoNames data).
 cron-job.org sends a POST to `https://api.github.com/repos/jriddering/frame-dashboard/actions/workflows/update.yml/dispatches` with the body
 `{"ref":"main"}` every 10 minutes, the same way it starts the snow report scraper. Its GitHub token needs Actions write access to this repo.
 
+## When something stops updating
+
+Home shows one notice when a source has been failing for a while, and tapping it says what, since when and what to check (`js/health.js`, limits at the top). A short hiccup does not show.
+
 ## Dark hours
 
 The screen goes dark at 6:30 PM until someone taps it. The times are at the top of `js/night.js`.

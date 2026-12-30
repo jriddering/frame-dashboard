@@ -80,8 +80,9 @@ const nws = (() => {
         .map(f => alertRow(p.name, f.properties))));
       const next = got.flat(), changed = JSON.stringify(next) !== JSON.stringify(alerts);
       alerts = next;
+      health.note("alerts", true);
       return changed;
-    } catch (e) { console.warn("Could not check alerts", e); return false; }      // keep the last answer
+    } catch (e) { console.warn("Could not check alerts", e); health.note("alerts", false); return false; }      // keep the last answer
   }
   async function loadPlaces() {
     const done = await Promise.all(PLACES.map(async p => {

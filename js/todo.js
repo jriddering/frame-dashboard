@@ -18,7 +18,8 @@ async function loadTodo() {
       // Unchecked again on the phone
       lists.forEach(l => l.tasks.forEach(t => { if (todo.ticked[t.id] && Date.now() - todo.ticked[t.id].at > SETTLE_MS) delete todo.ticked[t.id]; }));
     }
-  } catch (e) { todo.trouble = e.message === "signin" ? "signin" : "load"; }
+    health.note("todo", true);
+  } catch (e) { todo.trouble = e.message === "signin" ? "signin" : "load"; health.note("todo", false, e.message); }
   todo.loading = false;
   if (tab === "todo") renderTodo();
 }

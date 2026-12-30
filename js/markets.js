@@ -64,7 +64,8 @@ async function loadPrices() {
       const time = c.last_time.length === 10 ? c.last_time + "T14:00:00" : c.last_time.replace(/([+-]\d\d)(\d\d)$/, "$1:$2");
       livePrices[q.symbol] = { at: Date.now(), price, time, change: prev ? price - prev : null, pct: prev ? (price / prev - 1) * 100 : null };
     });
-  } catch (e) { console.warn("Could not load live prices", e); return; }
+  } catch (e) { console.warn("Could not load live prices", e); health.note("prices", false); return; }
+  health.note("prices", true);
   applyPrices();
   const strip = document.querySelector("#home .ticker");
   if (tab === "home" && strip) strip.outerHTML = tickerStrip();

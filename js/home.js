@@ -126,7 +126,7 @@ function eventsCard() {
     (eventRows(rows.slice(0, nws.current().length ? EVENTS_BY_ALERT : HOME_EVENTS)) || "<p>Nothing in the next two weeks</p>") + "</button>";
 }
 function renderHome() {
-  $("home").innerHTML = '<div class="col">' + weatherCard() + alertBanner() + skyCard() + eventsCard() + '</div><div class="col">' + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
+  $("home").innerHTML = '<div class="col">' + weatherCard() + alertBanner() + skyCard() + eventsCard() + '</div><div class="col">' + healthNote() + notesCard() + snowCard() + birdTeaser() + "</div>" + tickerStrip();
   tickClock();
   document.querySelectorAll("#home .cond").forEach(el => el.classList.toggle("tight", el.offsetHeight > 56));      // three lines would cross the forecast row
   const p = document.querySelector(".pheno p");          // long notes step down a little so the bird keeps its space

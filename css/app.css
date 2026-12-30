@@ -59,6 +59,9 @@ main { flex: 1; position: relative; }
 .wxalert b, .wxalert small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wxalert span { min-width: 0; }
 .wxalert svg, .talk h1 svg { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wxalert.late { background: var(--raised); box-shadow: inset 0 0 0 2px var(--warn); }   /* not a weather color: this is about the screen itself */
+.wxalert.late b { font-size: 20px; }
+.wxalert.late svg { stroke: var(--warn); }
 .wxalert.warning, .wxhead .warning { background: #b3261e; color: #fff; }
 .wxalert.watch, .wxhead .watch { background: #ff9a4d; color: #1c0f04; }
 .wxalert.advisory, .wxhead .advisory { background: #ffe27a; color: #1c1604; }
@@ -395,3 +398,4 @@ button:active { opacity: .7; }
 .wxdays .days div > .num { grid-row: 2; grid-column: 2; white-space: nowrap; }
 .wxdays .days div > .num.soft { grid-row: 1; justify-self: end; font-size: 16px; color: var(--snow); }
 .talk .backto { height: 56px; padding: 0 22px; margin-bottom: 14px; border-radius: 12px; background: var(--raised); font-size: 21px; }
+#health { display: flex; flex-direction: column; }

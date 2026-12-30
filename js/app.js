@@ -9,7 +9,7 @@ const RELOAD_HOUR = 3;                 // once a night, load any new version of 
 let tab = "home", lastTouch = Date.now(), lastLoad = 0, today = isoDay(new Date());
 const started = Date.now();
 
-const RENDER = { home: renderHome, weather: renderWeather, todo: renderTodo, snow: renderSnow, markets: renderMarkets, calendar: renderCalendar, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
+const RENDER = { home: renderHome, weather: renderWeather, todo: renderTodo, snow: renderSnow, markets: renderMarkets, health: renderHealth, calendar: renderCalendar, birds: () => renderSpecies("birds"), trees: () => renderSpecies("trees") };
 
 function show(name) {
   tab = name;
@@ -21,15 +21,17 @@ function show(name) {
 // A file that fails to load keeps its previous copy on screen.
 async function loadData() {
   lastLoad = Date.now();
-  let changed = false;
+  let changed = false, reached = false;
   await Promise.all(FILES.map(async f => {
     try {
       const r = await fetch("data/" + f + ".json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       const text = await r.text();
+      reached = true;
       if (text !== loadData.seen[f]) { DB[f] = JSON.parse(text); loadData.seen[f] = text; changed = true; }
     } catch (e) { console.warn("Could not load " + f, e); }
   }));
+  health.note("files", reached);
   await importNotes();
   importGoogleKey().then(() => { loadTodo(); loadCalendar(); });
   const own = localStorage.getItem("notes") + localStorage.getItem("eventColors");
@@ -112,6 +114,7 @@ setInterval(() => {
   const now = new Date();
   tickClock();
   checkNight();
+  if (health.changed() && (tab === "home" || tab === "health")) RENDER[tab]();
   if (tab !== "home" && now - lastTouch > idleLimit()) goHome();
   if (now - lastLoad > REFRESH_MS) loadData();
   if (isoDay(now) !== today) { today = isoDay(now); goHome(); }

@@ -90,8 +90,9 @@ async function loadCalendar() {
         .sort((a, b) => key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : a.title < b.title ? -1 : a.title > b.title ? 1 : 0);
       const changed = JSON.stringify(rows) !== JSON.stringify(liveEvents);
       events = liveEvents = rows;
+      health.note("calendar", true);
       if (changed && (tab === "home" || tab === "calendar")) RENDER[tab]();
     }
-  } catch (e) { console.warn("Could not load the calendar from Google", e.message); }      // keep the last copy
+  } catch (e) { console.warn("Could not load the calendar from Google", e.message); health.note("calendar", false, e.message); }      // keep the last copy
   loadCalendar.busy = false;
 }
