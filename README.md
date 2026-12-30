@@ -112,3 +112,6 @@ To change Fully's settings, swipe in from the left edge of the screen.
 The Snow page opens on the 5-day new snow chart. Tapping a resort opens the scraper's card (Conditions, SNOTEL, Forecast). `NOT_OPENING` in `js/snow.js` lists resorts closed for the season; check it each fall.
 
 Resorts are listed by driving miles from Missoula, a fixed table (`DRIVING_MILES`) in `scripts/snow.py`. Route data © OpenStreetMap contributors.
+
+## The light on the back
+`light-off/` is a tiny Android app that turns off the frame's power-button light each time the frame starts, or when its icon is tapped. `build.sh` makes `private/light-off.apk`. The frame only lets an app start itself if it is allowed in the frame's own Background Manage screen (`adb shell am start -n com.softwinner.awmanager/.AwManager`), as Fully is too.
