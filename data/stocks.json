@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:40:35+00:00",
+ "generated": "2026-12-31T07:50:25+00:00",
  "quotes": [
   {
    "symbol": "^GSPC",
@@ -265,10 +265,10 @@
    "highDay": "2026-01-14",
    "low": 40863.93,
    "lowDay": "2026-12-05",
-   "price": 51186.37,
-   "change": 1248.17,
-   "pct": 2.5,
-   "time": "2026-12-31T07:40:32+00:00"
+   "price": 51253.12,
+   "change": 1314.92,
+   "pct": 2.63,
+   "time": "2026-12-31T07:50:22+00:00"
   },
   {
    "symbol": "DX-Y.NYB",
@@ -278,14 +278,14 @@
    "unit": "",
    "note": "Moves in the dollar affect international stocks and commodities.",
    "cnbc": ".DXY",
-   "high": 107.09,
+   "high": 107.11,
    "highDay": "2026-12-31",
    "low": 95.55,
    "lowDay": "2026-01-27",
-   "price": 107.09,
-   "change": 0.09,
-   "pct": 0.09,
-   "time": "2026-12-31T07:30:33+00:00"
+   "price": 107.11,
+   "change": 0.11,
+   "pct": 0.1,
+   "time": "2026-12-31T07:40:24+00:00"
   }
  ]
 }
