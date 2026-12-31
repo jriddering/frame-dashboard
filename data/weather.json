@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-31T17:50:21+00:00",
+ "generated": "2026-12-31T18:00:26+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 28,
+    "temp": 30,
     "text": "Sunny",
-    "rh": 77,
+    "rh": 74,
     "wind": 3,
     "gust": 9,
-    "dir": "SSE",
-    "time": "2026-12-31T10:00:00-07:00",
+    "dir": "SE",
+    "time": "2026-12-31T11:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T10:00:00-07:00",
-     "temp": 28,
-     "rh": 77,
-     "dir": "SSE",
-     "wind": 3,
-     "gust": 9,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T11:00:00-07:00",
      "temp": 30,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Partly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-03T10:00:00-07:00",
+     "temp": 26,
+     "rh": 77,
+     "dir": "SE",
+     "wind": 2,
+     "gust": 8,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
     }
    ],
    "alerts": []
@@ -1019,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 27,
+    "temp": 23,
     "text": "Clear",
     "rh": 86,
-    "wind": 3,
+    "wind": 0,
     "gust": null,
-    "dir": "SE",
-    "time": "2026-12-31T16:55:00+00:00",
+    "dir": "N",
+    "time": "2026-12-31T17:40:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T10:00:00-07:00",
-     "temp": 26,
-     "rh": 84,
-     "dir": "E",
-     "wind": 2,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T11:00:00-07:00",
      "temp": 28,
@@ -2015,6 +2002,19 @@
      "t": "2027-01-03T09:00:00-07:00",
      "temp": 21,
      "rh": 89,
+     "dir": "ESE",
+     "wind": 1,
+     "gust": 3,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-03T10:00:00-07:00",
+     "temp": 23,
+     "rh": 86,
      "dir": "ESE",
      "wind": 1,
      "gust": 3,
