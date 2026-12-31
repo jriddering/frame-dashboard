@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:10:27+00:00",
+ "generated": "2026-12-31T08:20:24+00:00",
  "places": [
   {
    "id": "turah",
@@ -1034,9 +1034,9 @@
     "text": "Light Freezing Rain and Fog/Mist",
     "rh": 87,
     "wind": null,
-    "gust": 28,
+    "gust": null,
     "dir": null,
-    "time": "2026-12-31T07:50:00+00:00",
+    "time": "2026-12-31T07:55:00+00:00",
     "observed": true,
     "isDay": false
    },
