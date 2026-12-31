@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T14:10:28+00:00",
- "snowline": "2026-12-31T13:03:44+00:00",
+ "generated": "2026-12-31T14:20:23+00:00",
+ "snowline": "2026-12-31T14:10:53+00:00",
  "reports": {
   "status": "ok",
   "date": "2026-12-31",
@@ -20,15 +20,15 @@
   },
   "biggest": {
    "name": "Sawtooth & Wood River",
-   "s7": 21.9
+   "s7": 22.1
   },
   "areas": [
    {
     "name": "Sawtooth & Wood River",
     "near": false,
-    "s3": 15.7,
-    "s7": 21.9,
-    "max7": 32.0,
+    "s3": 15.6,
+    "s7": 22.1,
+    "max7": 32.2,
     "days": [
      {
       "date": "2026-12-31",
@@ -63,9 +63,9 @@
    {
     "name": "Boise Mountains",
     "near": false,
-    "s3": 5.4,
-    "s7": 18.8,
-    "max7": 34.1,
+    "s3": 5.5,
+    "s7": 18.9,
+    "max7": 34.3,
     "days": [
      {
       "date": "2026-12-31",
@@ -100,9 +100,9 @@
    {
     "name": "McCall & West Central Idaho",
     "near": false,
-    "s3": 4.2,
-    "s7": 18.1,
-    "max7": 24.8,
+    "s3": 4.3,
+    "s7": 18.3,
+    "max7": 25.1,
     "days": [
      {
       "date": "2026-12-31",
@@ -137,13 +137,13 @@
    {
     "name": "Southeast Idaho",
     "near": false,
-    "s3": 14.0,
-    "s7": 15.7,
-    "max7": 36.0,
+    "s3": 13.6,
+    "s7": 15.3,
+    "max7": 35.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 5.8
+      "snow": 5.4
      },
      {
       "date": "2027-01-01",
@@ -174,13 +174,13 @@
    {
     "name": "South Hills & Owyhee",
     "near": false,
-    "s3": 10.2,
-    "s7": 12.8,
-    "max7": 20.7,
+    "s3": 10.0,
+    "s7": 12.7,
+    "max7": 20.6,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.5
+      "snow": 2.4
      },
      {
       "date": "2027-01-01",
@@ -211,13 +211,13 @@
    {
     "name": "West Yellowstone & Island Park",
     "near": false,
-    "s3": 9.6,
-    "s7": 11.9,
-    "max7": 18.0,
+    "s3": 9.4,
+    "s7": 11.8,
+    "max7": 17.7,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 1.9
+      "snow": 1.6
      },
      {
       "date": "2027-01-01",
@@ -286,8 +286,8 @@
     "name": "Idaho Panhandle & Cabinets",
     "near": true,
     "s3": 0.1,
-    "s7": 6.0,
-    "max7": 14.2,
+    "s7": 6.2,
+    "max7": 14.4,
     "days": [
      {
       "date": "2026-12-31",
@@ -324,7 +324,7 @@
     "near": true,
     "s3": 0.2,
     "s7": 4.0,
-    "max7": 12.7,
+    "max7": 13.0,
     "days": [
      {
       "date": "2026-12-31",
@@ -359,13 +359,13 @@
    {
     "name": "Absaroka, Beartooth & Cooke City",
     "near": false,
-    "s3": 3.2,
-    "s7": 4.0,
-    "max7": 5.4,
+    "s3": 3.0,
+    "s7": 3.8,
+    "max7": 5.2,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.9
+      "snow": 0.8
      },
      {
       "date": "2027-01-01",
@@ -398,7 +398,7 @@
     "near": false,
     "s3": 3.5,
     "s7": 3.5,
-    "max7": 10.9,
+    "max7": 10.8,
     "days": [
      {
       "date": "2026-12-31",
@@ -472,7 +472,7 @@
     "near": false,
     "s3": 2.7,
     "s7": 3.0,
-    "max7": 4.0,
+    "max7": 4.1,
     "days": [
      {
       "date": "2026-12-31",
@@ -546,7 +546,7 @@
     "near": true,
     "s3": 1.4,
     "s7": 1.6,
-    "max7": 4.1,
+    "max7": 4.2,
     "days": [
      {
       "date": "2026-12-31",
@@ -812,8 +812,8 @@
    },
    "avalanche": {
     "zone": "Rattlesnake",
-    "danger": "no rating",
-    "level": -1
+    "danger": "moderate",
+    "level": 2
    }
   },
   {
@@ -1056,8 +1056,8 @@
    },
    "avalanche": {
     "zone": "Bitterroot",
-    "danger": "no rating",
-    "level": -1
+    "danger": "moderate",
+    "level": 2
    }
   },
   {
@@ -1668,8 +1668,8 @@
    },
    "avalanche": {
     "zone": "Southern Whitefish Range",
-    "danger": "no rating",
-    "level": -1
+    "danger": "moderate",
+    "level": 2
    }
   },
   {
@@ -1804,7 +1804,7 @@
     "elev": 7001,
     "s24": 0.0,
     "s72": 3.2,
-    "s7": 4.0,
+    "s7": 4.1,
     "days": [
      {
       "date": "2026-12-31",
@@ -1992,7 +1992,7 @@
     "point": "Bridger Bowl",
     "away": 1.2,
     "elev": 6201,
-    "s24": 0.0,
+    "s24": 0.1,
     "s72": 1.5,
     "s7": 1.5,
     "days": [
@@ -2238,7 +2238,7 @@
     "elev": 4783,
     "s24": 0.1,
     "s72": 0.5,
-    "s7": 8.7,
+    "s7": 8.8,
     "days": [
      {
       "date": "2026-12-31",
@@ -2408,7 +2408,7 @@
     "point": "Big Sky Resort",
     "away": 1.9,
     "elev": 7917,
-    "s24": 0.3,
+    "s24": 0.4,
     "s72": 4.2,
     "s7": 4.6,
     "days": [
