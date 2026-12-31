@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:10:22+00:00",
+ "generated": "2026-12-31T11:20:25+00:00",
  "places": [
   {
    "id": "turah",
@@ -1046,7 +1046,7 @@
      "hi": 37,
      "lo": 22,
      "text": "Mostly Sunny",
-     "pop": 9,
+     "pop": 17,
      "snow": 0.0
     },
     {
@@ -2051,7 +2051,7 @@
   }
  ],
  "discussion": {
-  "issued": "2026-12-30T19:33:00+00:00",
+  "issued": "2026-12-31T11:10:00+00:00",
   "sections": [
    {
     "title": "Discussion",
@@ -2062,27 +2062,31 @@
      ],
      [
       "li",
-      "Another pacific wave of moisture this evening may bring freezing rain to any valleys that are still below freezing."
+      "An upper wave will bring a chance for precipitation, mainly in the form of light snow this New Year's Eve."
      ],
      [
       "li",
-      "Cold front passing tonight will transition any remaining precipitation to all snow."
+      "More wintry weather expected Friday night into Saturday."
      ],
      [
       "li",
-      "Pattern continues into the New Year bringing more light snow."
+      "Very active pattern could bring persistent precipitation to the region Sunday into next week. Nightly freeze-ups could be the more impactful part of this pattern for travel."
      ],
      [
       "p",
-      "A brief lull in the precipitation this afternoon will end as another wave of moisture filling in over the area later this afternoon. In the Bitterroot valley, mixing has caused warming above freezing which is likely to prevent freezing rain. How other Montana valleys mix out is still very uncertain, which is why the precipitation types this evening remain uncertain. Any freezing rain that does occur in the valleys will likely produce a light glaze causing highly variable road conditions across the area. All mountain pass will stay as snow and will likely pick up a few more inches this evening and overnight. The highest snow totals tonight will be found in Lemhi County, Idaho where up to an addition 3-6 near Gilmore Summit is possible."
+      "A weather system brought a plethora of showers containing freezing rain or snow overnight. A few locations iced up quickly and Montana Department of Transportation had hoisted severe driving conditions a little after midnight along Highway 200 Ovando to Lincoln. Also Homestake Pass and other locations of southwest Montana became snow-covered. As a result, we put up a few more winter weather advisories that will end closer to sunrise. A few more isolated showers are possible which could bring more mixed precipitation through mid-morning."
      ],
      [
       "p",
-      "A cold front will move across the area tonight between 10pm and 2am MST. Any residual moisture once the front passes will be snow at all elevations, however expected accumulations are minimal. Tomorrow will be mostly calm with some light snow possible in the evening in north central Idaho and southwest Montana."
+      "After a lull this afternoon, another wave will bring a chance for showers this evening. The snow levels are lower than they were yesterday, ranging from 1500 to 3000 feet, so the precipitation type could be mostly light snow."
      ],
      [
       "p",
-      "To start off the New Year, it will be more of the same pattern we are seeing currently. The atmospheric river currently impacting California will occasionally send waves of moisture up into our area. No one event will cause significant snow accumulation. But, the persistent light snow showers will cause frequent minor travel impacts, especially over the passes."
+      "Weak energy from the California/Nevada system will bring moisture up into the region Friday night into Saturday. This will bring another round of precipitation with snow levels around 2500 feet."
+     ],
+     [
+      "p",
+      "Then it could be a non-stop barrage of precipitation with rising snow levels starting Sunday and continuing into next week. Our area will be the recipient of leftover moisture from multiple subtropical plumes aimed at the west coast. More mixed precipitation could be possible at times by Monday and Tuesday. With temperatures falling back down to the freezing mark or below at night, we could be looking at more slick travel."
      ]
     ]
    },
@@ -2091,7 +2095,7 @@
     "rows": [
      [
       "p",
-      "A broad trough over the eastern Pacific Ocean is causing southwest flow into the region. As a result, some warmer air aloft is overrunning cold air trapped in the valleys causing the potential for some light freezing rain. Terminals KMSO and KGPI are most likely to be affected by freezing rain through this evening. Showers will decrease this evening after a cold front passage, causing any remaining precipitation to turn to snow. Showers are light and MVFR condition are the worst expected over the next 24 hours."
+      "A few showers could persist across west-central Montana through 31/1600UTC (0900 MST) this morning. Also there could be patchy fog. After a lull in the precipitation this afternoon, light snow showers are possible this evening into the overnight and could bring periodic ceiling and visibility reduction."
      ]
     ]
    },
@@ -2100,15 +2104,19 @@
     "rows": [
      [
       "p",
-      "Montana: Winter Weather Advisory until midnight MST tonight for Kootenai/Cabinet Region...Lower Clark Fork Region."
+      "Montana: Winter Weather Advisory until 7 AM MST this morning for Flathead/Mission Valleys...West Glacier Region."
      ],
      [
       "p",
-      "Winter Weather Advisory until 3 AM MST Thursday for Bitterroot/Sapphire Mountains...Flathead/Mission Valleys... Missoula/Bitterroot Valleys...West Glacier Region."
+      "Winter Weather Advisory until 5 AM MST early this morning for Bitterroot/Sapphire Mountains...Missoula/Bitterroot Valleys."
      ],
      [
       "p",
-      "Idaho: Winter Weather Advisory until 11 AM MST Thursday for Eastern Lemhi County...Western Lemhi County."
+      "Winter Weather Advisory until 8 AM MST this morning for Butte/Blackfoot Region...Potomac/Seeley Lake Region."
+     ],
+     [
+      "p",
+      "Idaho: Winter Weather Advisory until 11 AM MST this morning for Eastern Lemhi County...Western Lemhi County."
      ]
     ]
    }
