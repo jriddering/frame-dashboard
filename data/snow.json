@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T08:30:29+00:00",
- "snowline": "2026-12-31T07:11:09+00:00",
+ "generated": "2026-12-31T08:40:37+00:00",
+ "snowline": "2026-12-31T08:31:12+00:00",
  "reports": {
   "status": "ok",
   "date": "2026-12-30",
@@ -20,19 +20,19 @@
   },
   "biggest": {
    "name": "Sawtooth & Wood River",
-   "s7": 20.8
+   "s7": 21.0
   },
   "areas": [
    {
     "name": "Sawtooth & Wood River",
     "near": false,
     "s3": 16.4,
-    "s7": 20.8,
-    "max7": 30.7,
+    "s7": 21.0,
+    "max7": 30.9,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 3.1
+      "snow": 3.0
      },
      {
       "date": "2027-01-01",
@@ -63,13 +63,13 @@
    {
     "name": "Southeast Idaho",
     "near": false,
-    "s3": 17.5,
-    "s7": 19.6,
-    "max7": 42.0,
+    "s3": 17.1,
+    "s7": 19.3,
+    "max7": 41.2,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 9.9
+      "snow": 9.3
      },
      {
       "date": "2027-01-01",
@@ -100,25 +100,25 @@
    {
     "name": "Boise Mountains",
     "near": false,
-    "s3": 6.0,
-    "s7": 18.6,
-    "max7": 32.5,
+    "s3": 5.7,
+    "s7": 18.4,
+    "max7": 32.9,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 1.5
+      "snow": 1.3
      },
      {
       "date": "2027-01-01",
-      "snow": 1.0
+      "snow": 1.2
      },
      {
       "date": "2027-01-02",
-      "snow": 3.5
+      "snow": 3.3
      },
      {
       "date": "2027-01-03",
-      "snow": 4.2
+      "snow": 4.4
      },
      {
       "date": "2027-01-04",
@@ -137,25 +137,25 @@
    {
     "name": "McCall & West Central Idaho",
     "near": false,
-    "s3": 4.2,
-    "s7": 17.4,
-    "max7": 23.0,
+    "s3": 4.3,
+    "s7": 17.7,
+    "max7": 23.5,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 1.3
+      "snow": 1.4
      },
      {
       "date": "2027-01-01",
-      "snow": 0.7
+      "snow": 0.8
      },
      {
       "date": "2027-01-02",
-      "snow": 2.0
+      "snow": 1.7
      },
      {
       "date": "2027-01-03",
-      "snow": 3.3
+      "snow": 3.4
      },
      {
       "date": "2027-01-04",
@@ -174,13 +174,13 @@
    {
     "name": "West Yellowstone & Island Park",
     "near": false,
-    "s3": 12.1,
-    "s7": 15.1,
-    "max7": 23.0,
+    "s3": 11.7,
+    "s7": 14.5,
+    "max7": 22.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 5.7
+      "snow": 5.0
      },
      {
       "date": "2027-01-01",
@@ -211,25 +211,25 @@
    {
     "name": "South Hills & Owyhee",
     "near": false,
-    "s3": 12.2,
-    "s7": 14.1,
-    "max7": 24.3,
+    "s3": 11.6,
+    "s7": 13.8,
+    "max7": 23.7,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 3.7
+      "snow": 3.5
      },
      {
       "date": "2027-01-01",
-      "snow": 2.7
+      "snow": 2.8
      },
      {
       "date": "2027-01-02",
-      "snow": 5.1
+      "snow": 4.3
      },
      {
       "date": "2027-01-03",
-      "snow": 1.6
+      "snow": 1.7
      },
      {
       "date": "2027-01-04",
@@ -285,9 +285,9 @@
    {
     "name": "Idaho Panhandle & Cabinets",
     "near": true,
-    "s3": 0.2,
+    "s3": 0.1,
     "s7": 5.8,
-    "max7": 13.1,
+    "max7": 13.3,
     "days": [
      {
       "date": "2026-12-31",
@@ -322,17 +322,17 @@
    {
     "name": "Absaroka, Beartooth & Cooke City",
     "near": false,
-    "s3": 4.2,
+    "s3": 4.3,
     "s7": 5.2,
-    "max7": 7.2,
+    "max7": 6.7,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.5
+      "snow": 2.1
      },
      {
       "date": "2027-01-01",
-      "snow": 1.2
+      "snow": 1.5
      },
      {
       "date": "2027-01-02",
@@ -357,48 +357,11 @@
     ]
    },
    {
-    "name": "Bridger, Gallatin & Madison",
-    "near": false,
-    "s3": 4.2,
-    "s7": 4.2,
-    "max7": 13.3,
-    "days": [
-     {
-      "date": "2026-12-31",
-      "snow": 1.1
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 1.3
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 1.5
-     },
-     {
-      "date": "2027-01-03",
-      "snow": 0.1
-     },
-     {
-      "date": "2027-01-04",
-      "snow": 0.4
-     },
-     {
-      "date": "2027-01-05",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-06",
-      "snow": 0.0
-     }
-    ]
-   },
-   {
     "name": "Silver Valley, St. Joe & Clearwater",
     "near": true,
-    "s3": 0.3,
+    "s3": 0.2,
     "s7": 4.1,
-    "max7": 12.0,
+    "max7": 12.1,
     "days": [
      {
       "date": "2026-12-31",
@@ -431,15 +394,52 @@
     ]
    },
    {
-    "name": "Beaverhead & Pioneers",
+    "name": "Bridger, Gallatin & Madison",
     "near": false,
-    "s3": 3.0,
-    "s7": 3.5,
-    "max7": 8.2,
+    "s3": 4.1,
+    "s7": 4.1,
+    "max7": 12.8,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.5
+      "snow": 0.9
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 1.3
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 1.5
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.1
+     },
+     {
+      "date": "2027-01-04",
+      "snow": 0.4
+     },
+     {
+      "date": "2027-01-05",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Beaverhead & Pioneers",
+    "near": false,
+    "s3": 2.9,
+    "s7": 3.4,
+    "max7": 8.1,
+    "days": [
+     {
+      "date": "2026-12-31",
+      "snow": 0.4
      },
      {
       "date": "2027-01-01",
@@ -471,12 +471,12 @@
     "name": "Rocky Mountain Front",
     "near": false,
     "s3": 3.0,
-    "s7": 3.4,
-    "max7": 4.4,
+    "s7": 3.3,
+    "max7": 4.3,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.5
+      "snow": 0.3
      },
      {
       "date": "2027-01-01",
@@ -508,7 +508,7 @@
     "name": "Bitterroot & Lolo",
     "near": true,
     "s3": 1.5,
-    "s7": 2.8,
+    "s7": 2.6,
     "max7": 4.0,
     "days": [
      {
@@ -537,20 +537,20 @@
      },
      {
       "date": "2027-01-06",
-      "snow": 0.3
+      "snow": 0.4
      }
     ]
    },
    {
     "name": "Flathead, Glacier & Swan",
     "near": true,
-    "s3": 1.0,
+    "s3": 0.9,
     "s7": 1.6,
-    "max7": 4.8,
+    "max7": 4.7,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2
+      "snow": 0.1
      },
      {
       "date": "2027-01-01",
@@ -581,13 +581,13 @@
    {
     "name": "Missoula, Seeley & Blackfoot",
     "near": true,
-    "s3": 1.6,
+    "s3": 1.5,
     "s7": 1.6,
     "max7": 4.1,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2
+      "snow": 0.1
      },
      {
       "date": "2027-01-01",
@@ -618,7 +618,7 @@
    {
     "name": "Pintlers, Flints & Butte",
     "near": true,
-    "s3": 1.2,
+    "s3": 1.1,
     "s7": 1.2,
     "max7": 2.7,
     "days": [
@@ -655,13 +655,13 @@
    {
     "name": "Central Montana Ranges",
     "near": false,
-    "s3": 1.1,
-    "s7": 1.1,
-    "max7": 1.8,
+    "s3": 0.9,
+    "s7": 0.9,
+    "max7": 1.6,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.8
+      "snow": 0.6
      },
      {
       "date": "2027-01-01",
@@ -753,51 +753,51 @@
     "point": "Montana Snowbowl",
     "away": 1.4,
     "elev": 5482,
-    "s24": 0.2,
-    "s72": 3.0,
-    "s7": 3.0,
+    "s24": 0.1,
+    "s72": 1.7,
+    "s7": 1.8,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2,
+      "snow": 0.1,
       "hi": 31,
       "lo": 22
      },
      {
       "date": "2027-01-01",
-      "snow": 0.3,
-      "hi": 29,
-      "lo": 19
+      "snow": 0.1,
+      "hi": 30,
+      "lo": 21
      },
      {
       "date": "2027-01-02",
-      "snow": 2.5,
-      "hi": 28,
+      "snow": 1.5,
+      "hi": 27,
       "lo": 21
      },
      {
       "date": "2027-01-03",
       "snow": 0.0,
       "hi": 27,
-      "lo": 20
+      "lo": 18
      },
      {
       "date": "2027-01-04",
       "snow": 0.0,
-      "hi": 29,
-      "lo": 24
+      "hi": 28,
+      "lo": 23
      },
      {
       "date": "2027-01-05",
       "snow": 0.0,
-      "hi": 30,
-      "lo": 23
+      "hi": 31,
+      "lo": 24
      },
      {
       "date": "2027-01-06",
       "snow": 0.0,
-      "hi": 34,
-      "lo": 28
+      "hi": 36,
+      "lo": 30
      }
     ]
    },
@@ -805,10 +805,10 @@
     "name": "Stuart Mountain",
     "away": 4.0,
     "depth": 39,
-    "d24": -1,
-    "swe": 10.6,
+    "d24": 0,
+    "swe": 10.8,
     "sweMed": 12.7,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Rattlesnake",
@@ -928,11 +928,11 @@
    "snotel": {
     "name": "Warm Springs",
     "away": 4.0,
-    "depth": 35,
-    "d24": -1,
-    "swe": 7.9,
-    "sweMed": 8.9,
-    "date": "2026-12-29"
+    "depth": 36,
+    "d24": 1,
+    "swe": 8.1,
+    "sweMed": 9.0,
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -999,7 +999,7 @@
     "elev": 6598,
     "s24": 0.0,
     "s72": 1.5,
-    "s7": 2.2,
+    "s7": 2.3,
     "days": [
      {
       "date": "2026-12-31",
@@ -1048,11 +1048,11 @@
    "snotel": {
     "name": "Saddle Mtn",
     "away": 0.2,
-    "depth": 38,
-    "d24": -1,
-    "swe": 8.8,
+    "depth": 41,
+    "d24": 3,
+    "swe": 9.4,
     "sweMed": 10.7,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Bitterroot",
@@ -1126,12 +1126,6 @@
     "s7": 3.0,
     "days": [
      {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 32,
-      "lo": 31
-     },
-     {
       "date": "2026-12-31",
       "snow": 0.1,
       "hi": 32,
@@ -1166,17 +1160,23 @@
       "snow": 1.2,
       "hi": 33,
       "lo": 25
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 0.3,
+      "hi": 36,
+      "lo": 33
      }
     ]
    },
    "snotel": {
     "name": "Lookout",
     "away": 0.3,
-    "depth": 40,
-    "d24": -1,
-    "swe": 9.7,
-    "sweMed": 9.6,
-    "date": "2026-12-29"
+    "depth": 42,
+    "d24": 2,
+    "swe": 10.0,
+    "sweMed": 10.0,
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
@@ -1245,13 +1245,13 @@
     "point": "Blacktail Mtn",
     "away": 2.0,
     "elev": 5000,
-    "s24": 0.2,
-    "s72": 0.4,
-    "s7": 0.4,
+    "s24": 0.1,
+    "s72": 0.3,
+    "s7": 0.3,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2,
+      "snow": 0.1,
       "hi": 27,
       "lo": 21
      },
@@ -1416,11 +1416,11 @@
    "snotel": {
     "name": "Nevada Ridge",
     "away": 10.7,
-    "depth": 26,
-    "d24": 0,
-    "swe": 6.0,
+    "depth": 27,
+    "d24": 1,
+    "swe": 6.3,
     "sweMed": 5.8,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -1490,12 +1490,6 @@
     "s7": 3.1,
     "days": [
      {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 35,
-      "lo": 32
-     },
-     {
       "date": "2026-12-31",
       "snow": 0.0,
       "hi": 35,
@@ -1530,6 +1524,12 @@
       "snow": 1.2,
       "hi": 34,
       "lo": 27
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 0.2,
+      "hi": 39,
+      "lo": 34
      }
     ]
    },
@@ -1538,9 +1538,9 @@
     "away": 14.3,
     "depth": 44,
     "d24": -2,
-    "swe": 9.9,
+    "swe": 10.4,
     "sweMed": 7.0,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
@@ -1662,9 +1662,9 @@
     "away": 19.1,
     "depth": 22,
     "d24": 0,
-    "swe": 4.8,
+    "swe": 4.9,
     "sweMed": 5.8,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Southern Whitefish Range",
@@ -1684,7 +1684,7 @@
     "elev": 8406,
     "s24": 0.6,
     "s72": 3.4,
-    "s7": 3.5,
+    "s7": 3.4,
     "days": [
      {
       "date": "2026-12-31",
@@ -1733,11 +1733,11 @@
    "snotel": {
     "name": "Mule Creek",
     "away": 9.1,
-    "depth": 32,
-    "d24": -1,
-    "swe": 7.6,
+    "depth": 36,
+    "d24": 4,
+    "swe": 8.0,
     "sweMed": 7.0,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -1802,13 +1802,13 @@
     "point": "Mount Lockhart",
     "away": 0.9,
     "elev": 7001,
-    "s24": 0.5,
-    "s72": 3.7,
-    "s7": 4.4,
+    "s24": 0.4,
+    "s72": 3.6,
+    "s7": 4.3,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.5,
+      "snow": 0.4,
       "hi": 28,
       "lo": 19
      },
@@ -1853,11 +1853,11 @@
    "snotel": {
     "name": "Mount Lockhart",
     "away": 0.9,
-    "depth": 31,
+    "depth": 30,
     "d24": -1,
-    "swe": 8.1,
-    "sweMed": 7.8,
-    "date": "2026-12-29"
+    "swe": 8.2,
+    "sweMed": 8.0,
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -1871,13 +1871,13 @@
     "point": "Banfield Mountain",
     "away": 9.7,
     "elev": 5554,
-    "s24": 0.2,
-    "s72": 0.7,
+    "s24": 0.1,
+    "s72": 0.6,
     "s7": 4.7,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2,
+      "snow": 0.1,
       "hi": 26,
       "lo": 19
      },
@@ -1922,11 +1922,11 @@
    "snotel": {
     "name": "Banfield Mountain",
     "away": 9.7,
-    "depth": 32,
-    "d24": -2,
-    "swe": 7.6,
+    "depth": 34,
+    "d24": 2,
+    "swe": 8.0,
     "sweMed": 7.2,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -1992,13 +1992,13 @@
     "point": "Bridger Bowl",
     "away": 1.2,
     "elev": 6201,
-    "s24": 0.5,
-    "s72": 2.0,
-    "s7": 2.0,
+    "s24": 0.4,
+    "s72": 1.9,
+    "s7": 1.9,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.5,
+      "snow": 0.4,
       "hi": 36,
       "lo": 30
      },
@@ -2043,11 +2043,11 @@
    "snotel": {
     "name": "Sacajawea",
     "away": 4.2,
-    "depth": 23,
+    "depth": 22,
     "d24": -1,
-    "swe": 6.0,
-    "sweMed": 5.0,
-    "date": "2026-12-29"
+    "swe": 5.9,
+    "sweMed": 5.3,
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Bridger Range",
@@ -2116,13 +2116,13 @@
     "point": "Showdown",
     "away": 0.8,
     "elev": 7395,
-    "s24": 0.8,
-    "s72": 1.0,
-    "s7": 1.0,
+    "s24": 0.7,
+    "s72": 0.9,
+    "s7": 0.9,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.8,
+      "snow": 0.7,
       "hi": 28,
       "lo": 20
      },
@@ -2171,7 +2171,7 @@
     "d24": 0,
     "swe": 3.0,
     "sweMed": 4.2,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": null
   },
@@ -2237,15 +2237,9 @@
     "away": 0.8,
     "elev": 4783,
     "s24": 0.0,
-    "s72": 0.0,
-    "s7": 9.2,
+    "s72": 0.4,
+    "s7": 8.2,
     "days": [
-     {
-      "date": "2026-12-30",
-      "snow": 0.0,
-      "hi": 27,
-      "lo": 26
-     },
      {
       "date": "2026-12-31",
       "snow": 0.0,
@@ -2260,7 +2254,7 @@
      },
      {
       "date": "2027-01-02",
-      "snow": 0.0,
+      "snow": 0.4,
       "hi": 24,
       "lo": 18
      },
@@ -2272,26 +2266,32 @@
      },
      {
       "date": "2027-01-04",
-      "snow": 1.5,
+      "snow": 1.2,
       "hi": 24,
       "lo": 21
      },
      {
       "date": "2027-01-05",
-      "snow": 3.1,
+      "snow": 3.0,
       "hi": 28,
-      "lo": 22
+      "lo": 23
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 2.6,
+      "hi": 30,
+      "lo": 28
      }
     ]
    },
    "snotel": {
     "name": "Schweitzer Basin",
     "away": 0.4,
-    "depth": 58,
-    "d24": -2,
-    "swe": 17.1,
+    "depth": 68,
+    "d24": 10,
+    "swe": 18.9,
     "sweMed": 18.0,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Selkirk Mountains",
@@ -2408,13 +2408,13 @@
     "point": "Big Sky Resort",
     "away": 1.9,
     "elev": 7917,
-    "s24": 2.0,
-    "s72": 5.9,
-    "s7": 6.4,
+    "s24": 1.6,
+    "s72": 5.5,
+    "s7": 6.1,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.0,
+      "snow": 1.6,
       "hi": 30,
       "lo": 23
      },
@@ -2459,11 +2459,11 @@
    "snotel": {
     "name": "Lone Mountain",
     "away": 0.8,
-    "depth": 29,
-    "d24": 0,
-    "swe": 7.1,
+    "depth": 28,
+    "d24": -1,
+    "swe": 7.2,
     "sweMed": 7.7,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "avalanche": {
     "zone": "Northern Madison Range",
