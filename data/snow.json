@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:00:25+00:00",
- "snowline": "2026-12-31T11:50:40+00:00",
+ "generated": "2026-12-31T13:10:24+00:00",
+ "snowline": "2026-12-31T13:03:44+00:00",
  "reports": {
   "status": "ok",
   "date": "2026-12-31",
@@ -20,19 +20,19 @@
   },
   "biggest": {
    "name": "Sawtooth & Wood River",
-   "s7": 21.6
+   "s7": 21.9
   },
   "areas": [
    {
     "name": "Sawtooth & Wood River",
     "near": false,
-    "s3": 16.1,
-    "s7": 21.6,
-    "max7": 31.6,
+    "s3": 15.7,
+    "s7": 21.9,
+    "max7": 32.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.8
+      "snow": 2.6
      },
      {
       "date": "2027-01-01",
@@ -63,13 +63,13 @@
    {
     "name": "Boise Mountains",
     "near": false,
-    "s3": 5.5,
-    "s7": 18.6,
-    "max7": 33.6,
+    "s3": 5.4,
+    "s7": 18.8,
+    "max7": 34.1,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 1.2
+      "snow": 1.1
      },
      {
       "date": "2027-01-01",
@@ -98,48 +98,11 @@
     ]
    },
    {
-    "name": "Southeast Idaho",
-    "near": false,
-    "s3": 15.7,
-    "s7": 18.0,
-    "max7": 38.7,
-    "days": [
-     {
-      "date": "2026-12-31",
-      "snow": 7.6
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 2.8
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 3.8
-     },
-     {
-      "date": "2027-01-03",
-      "snow": 1.6
-     },
-     {
-      "date": "2027-01-04",
-      "snow": 1.0
-     },
-     {
-      "date": "2027-01-05",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-06",
-      "snow": 0.0
-     }
-    ]
-   },
-   {
     "name": "McCall & West Central Idaho",
     "near": false,
     "s3": 4.2,
-    "s7": 17.9,
-    "max7": 24.3,
+    "s7": 18.1,
+    "max7": 24.8,
     "days": [
      {
       "date": "2026-12-31",
@@ -172,15 +135,52 @@
     ]
    },
    {
-    "name": "South Hills & Owyhee",
+    "name": "Southeast Idaho",
     "near": false,
-    "s3": 10.6,
-    "s7": 13.1,
-    "max7": 21.9,
+    "s3": 14.0,
+    "s7": 15.7,
+    "max7": 36.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.8
+      "snow": 5.8
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 2.6
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 3.8
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 1.6
+     },
+     {
+      "date": "2027-01-04",
+      "snow": 1.0
+     },
+     {
+      "date": "2027-01-05",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "South Hills & Owyhee",
+    "near": false,
+    "s3": 10.2,
+    "s7": 12.8,
+    "max7": 20.7,
+    "days": [
+     {
+      "date": "2026-12-31",
+      "snow": 2.5
      },
      {
       "date": "2027-01-01",
@@ -211,13 +211,13 @@
    {
     "name": "West Yellowstone & Island Park",
     "near": false,
-    "s3": 10.2,
-    "s7": 12.8,
-    "max7": 19.2,
+    "s3": 9.6,
+    "s7": 11.9,
+    "max7": 18.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 2.8
+      "snow": 1.9
      },
      {
       "date": "2027-01-01",
@@ -248,9 +248,9 @@
    {
     "name": "Salmon & Lemhi",
     "near": false,
-    "s3": 5.6,
+    "s3": 5.5,
     "s7": 7.3,
-    "max7": 15.4,
+    "max7": 15.3,
     "days": [
      {
       "date": "2026-12-31",
@@ -286,8 +286,8 @@
     "name": "Idaho Panhandle & Cabinets",
     "near": true,
     "s3": 0.1,
-    "s7": 5.9,
-    "max7": 13.8,
+    "s7": 6.0,
+    "max7": 14.2,
     "days": [
      {
       "date": "2026-12-31",
@@ -320,48 +320,11 @@
     ]
    },
    {
-    "name": "Absaroka, Beartooth & Cooke City",
-    "near": false,
-    "s3": 3.8,
-    "s7": 4.5,
-    "max7": 6.2,
-    "days": [
-     {
-      "date": "2026-12-31",
-      "snow": 1.4
-     },
-     {
-      "date": "2027-01-01",
-      "snow": 1.5
-     },
-     {
-      "date": "2027-01-02",
-      "snow": 0.5
-     },
-     {
-      "date": "2027-01-03",
-      "snow": 0.2
-     },
-     {
-      "date": "2027-01-04",
-      "snow": 0.5
-     },
-     {
-      "date": "2027-01-05",
-      "snow": 0.0
-     },
-     {
-      "date": "2027-01-06",
-      "snow": 0.0
-     }
-    ]
-   },
-   {
     "name": "Silver Valley, St. Joe & Clearwater",
     "near": true,
     "s3": 0.2,
     "s7": 4.0,
-    "max7": 12.4,
+    "max7": 12.7,
     "days": [
      {
       "date": "2026-12-31",
@@ -394,15 +357,52 @@
     ]
    },
    {
-    "name": "Bridger, Gallatin & Madison",
+    "name": "Absaroka, Beartooth & Cooke City",
     "near": false,
-    "s3": 3.7,
-    "s7": 3.7,
-    "max7": 11.4,
+    "s3": 3.2,
+    "s7": 4.0,
+    "max7": 5.4,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.4
+      "snow": 0.9
+     },
+     {
+      "date": "2027-01-01",
+      "snow": 1.5
+     },
+     {
+      "date": "2027-01-02",
+      "snow": 0.5
+     },
+     {
+      "date": "2027-01-03",
+      "snow": 0.2
+     },
+     {
+      "date": "2027-01-04",
+      "snow": 0.5
+     },
+     {
+      "date": "2027-01-05",
+      "snow": 0.0
+     },
+     {
+      "date": "2027-01-06",
+      "snow": 0.0
+     }
+    ]
+   },
+   {
+    "name": "Bridger, Gallatin & Madison",
+    "near": false,
+    "s3": 3.5,
+    "s7": 3.5,
+    "max7": 10.9,
+    "days": [
+     {
+      "date": "2026-12-31",
+      "snow": 0.0
      },
      {
       "date": "2027-01-01",
@@ -434,12 +434,12 @@
     "name": "Beaverhead & Pioneers",
     "near": false,
     "s3": 2.8,
-    "s7": 3.3,
-    "max7": 7.6,
+    "s7": 3.2,
+    "max7": 7.4,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.1
+      "snow": 0.0
      },
      {
       "date": "2027-01-01",
@@ -470,13 +470,13 @@
    {
     "name": "Rocky Mountain Front",
     "near": false,
-    "s3": 2.8,
+    "s3": 2.7,
     "s7": 3.0,
-    "max7": 4.1,
+    "max7": 4.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.1
+      "snow": 0.0
      },
      {
       "date": "2027-01-01",
@@ -509,7 +509,7 @@
     "near": true,
     "s3": 1.5,
     "s7": 2.7,
-    "max7": 4.2,
+    "max7": 4.3,
     "days": [
      {
       "date": "2026-12-31",
@@ -583,7 +583,7 @@
     "near": true,
     "s3": 0.9,
     "s7": 1.5,
-    "max7": 4.4,
+    "max7": 4.5,
     "days": [
      {
       "date": "2026-12-31",
@@ -655,13 +655,13 @@
    {
     "name": "Central Montana Ranges",
     "near": false,
-    "s3": 0.6,
-    "s7": 0.6,
-    "max7": 1.2,
+    "s3": 0.3,
+    "s7": 0.3,
+    "max7": 1.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2
+      "snow": 0.0
      },
      {
       "date": "2027-01-01",
@@ -696,22 +696,22 @@
    "name": "Snowbowl",
    "miles": 13,
    "report": {
-    "snow_24h_summit": 0.0,
-    "snow_24h_base": 0.0,
+    "snow_24h_summit": 2.0,
+    "snow_24h_base": 2.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 0.0,
+    "snow_overnight": 2.0,
     "base_depth": 22.0,
     "summit_depth": 44.0,
-    "temp_base": 31.0,
-    "temp_summit": 24.0,
+    "temp_base": 27.0,
+    "temp_summit": 19.0,
     "wind_speed": 0.0,
     "lifts_open": null,
     "runs_open": "100%",
     "conditions_surface": "Powder, Packed Powder, Machine Groomed",
-    "last_updated": "2026-12-30 04:41 AM",
+    "last_updated": "2026-12-31 04:44 AM",
     "comments": "Open daily. 100 PERCENT OPEN!",
-    "new24": 0.0,
+    "new24": 2.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -736,9 +736,9 @@
      "windMin": 1.0,
      "windMax": 8.0,
      "gust": 13.0,
-     "words": "Mostly Cloudy, Mostly Sunny, Slight Chance Light Snow then Mostly Cloudy",
-     "weekMin": 2.2,
-     "weekMax": 5.2
+     "words": "Mostly Sunny, Slight Chance Light Snow then Mostly Cloudy, Partly Sunny then Slight Chance Light Snow",
+     "weekMin": 1.8,
+     "weekMax": 3.0
     }
    },
    "recent": [
@@ -746,7 +746,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    2.0
    ],
    "modeled": 17,
    "forecast": {
@@ -860,9 +860,9 @@
      "windMin": 2.0,
      "windMax": 18.0,
      "gust": 27.0,
-     "words": "Mostly Clear, Sunny, Mostly Cloudy",
-     "weekMin": 4.5,
-     "weekMax": 10.0
+     "words": "Sunny, Mostly Cloudy, Partly Sunny then Chance Light Snow",
+     "weekMin": 2.8,
+     "weekMax": 6.2
     }
    },
    "recent": [
@@ -872,7 +872,7 @@
     0.0,
     1.0
    ],
-   "modeled": 17,
+   "modeled": 18,
    "forecast": {
     "point": "Discovery",
     "away": 0.9,
@@ -941,22 +941,22 @@
    "miles": 97,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 0.0,
+    "snow_24h_base": 4.0,
     "snow_48h_summit": null,
-    "snow_48h_base": 0.0,
-    "snow_overnight": 0.0,
-    "base_depth": 29.0,
-    "summit_depth": 38.0,
-    "temp_base": 22.0,
+    "snow_48h_base": 4.0,
+    "snow_overnight": 2.0,
+    "base_depth": 30.0,
+    "summit_depth": 41.0,
+    "temp_base": 15.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "5 of 5",
     "runs_open": "69 of 69",
     "conditions_surface": "Groomed, Packed Powder",
-    "last_updated": "2026-12-30 06:00 AM",
-    "comments": "Here we go! ❄️🎉 Today we are getting a refresh of snow, but how much is really going to be the question. 🤔 Mother Nature is playing a little hard to get and isn't giving us strong signals on what to expect. The forecast is flashing 1-3\", but I have also seen upwards of 4-6\". Satellite imagery is looking good, and it just started lightly snowing! 🛰️ Cross your fingers and do your snow dances, because you never know until she delivers. 📦☃️ We are one day away from ringing in the New Year and would love to celebrate with snow. 🎆🥂 | Season Total: 98\"",
-    "new24": 0.0,
-    "new48": 0.0,
+    "last_updated": "2026-12-31 06:00 AM",
+    "comments": "Happy New Year's Eve! 🎆🥂 We did it...over 100\" over seasonal snowfall before 2027! 🥳 Last night dropped another 2\" of new snow on top of the 2\" that fell throughout the day yesterday, and let me tell you, it's been skiing GOOD. We can't fill you in on all our secrets, but some classic fan favorites made their season debut. Today we are looking at a beautiful day ahead of us. Skies are currently clear and the new snow is glistening and waiting to be skied. ✨ Come celebrate the last day of 2026 with us! 🎉 | Season Total: 102\"",
+    "new24": 4.0,
+    "new48": 4.0,
     "status": "Open",
     "station": {
      "name": "Saddle Mtn.",
@@ -980,9 +980,9 @@
      "windMin": 2.0,
      "windMax": 12.0,
      "gust": 27.0,
-     "words": "Mostly Clear, Partly Sunny, Slight Chance Light Snow then Mostly Cloudy",
-     "weekMin": 3.8,
-     "weekMax": 8.5
+     "words": "Partly Sunny, Slight Chance Light Snow then Mostly Cloudy, Mostly Cloudy then Chance Light Snow",
+     "weekMin": 2.2,
+     "weekMax": 5.0
     }
    },
    "recent": [
@@ -990,9 +990,9 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    4.0
    ],
-   "modeled": 24,
+   "modeled": 28,
    "forecast": {
     "point": "Lost Trail Pass",
     "away": 1.3,
@@ -1064,23 +1064,23 @@
    "name": "Lookout Pass",
    "miles": 105,
    "report": {
-    "snow_24h_summit": 1.5,
-    "snow_24h_base": 1.0,
-    "snow_48h_summit": 1.5,
-    "snow_48h_base": 1.0,
+    "snow_24h_summit": 6.5,
+    "snow_24h_base": 6.0,
+    "snow_48h_summit": 6.5,
+    "snow_48h_base": 6.0,
     "snow_overnight": null,
-    "base_depth": 24.0,
-    "summit_depth": 36.0,
-    "temp_base": 28.0,
+    "base_depth": 25.0,
+    "summit_depth": 37.0,
+    "temp_base": 26.0,
     "temp_summit": 22.0,
     "wind_speed": null,
     "lifts_open": "4 of 5",
     "runs_open": null,
     "conditions_surface": "Machine Groomed, Packed Powder",
-    "last_updated": "2026-12-30 05:53 PM",
-    "comments": "LOOKOUT PASS IS OPEN 7 DAYS A WEEK! Thursday 12/31: Lo 22, Hi 30 - Snow 2-3″ Overnight, S Wind 2-3 mph. TRAILS 54 Open, 28 Groomed, SNOW 183″ YTD, COMPRESSED BASE 36″ Summit, 24″ Base. PARKS Progression Park Open 2 Boxes, 1 Tire, 1 Propane Tank. Rolling Thunder 1/2 Pipe & Jump Line Open. Going into the New Year Week enjoy 4 Chairlifts running: Chairs 1 & 4 spin 8:30am - 4pm. Chairs 2 & 5 spin 9am-3:15pm HOLIDAY TICKET RATES through 1/3/2027. $82 Adult, $76 College & Military, $70 Sr. (ages 65-79) and $64 Youth (ages 7-17). Children 6 and under are FREE with paying adult, and Seniors 80+ are…",
-    "new24": 1.5,
-    "new48": 1.5,
+    "last_updated": "2026-12-31 05:05 AM",
+    "comments": "LOOKOUT PASS IS OPEN 7 DAYS A WEEK! Thursday 12/31: Lo 22, Hi 30 - Snow 5″ Overnight, S Wind 2-3 mph. Clearing to Mostly Sunny TRAILS 54 Open, 32 Groomed, SNOW 188″ YTD, COMPRESSED BASE 37″ Summit, 25″ Base. PARKS 3 OPEN - Huckleberry Jam Park Open, Progression Park Open 2 Boxes, 1 Tire, 1 Propane Tank. Rolling Thunder 1/2 Pipe & Jump Line Open. Going into the New Year Week enjoy 4 Chairlifts running: Chairs 1 & 4 spin 8:30am - 4pm. Chairs 2 & 5 spin 9am-3:15pm HOLIDAY TICKET RATES through 1/3/2027. $82 Adult, $76 College & Military, $70 Sr. (ages 65-79) and $64 Youth (ages 7-17). Children 6…",
+    "new24": 6.5,
+    "new48": 6.5,
     "status": "Open",
     "station": {
      "name": "Lookout",
@@ -1105,8 +1105,8 @@
      "windMax": 8.0,
      "gust": 16.0,
      "words": "Partly Cloudy, Mostly Sunny then Chance Snow Showers, Chance Snow Showers",
-     "weekMin": 4.5,
-     "weekMax": 11.5
+     "weekMin": 2.2,
+     "weekMax": 5.0
     }
    },
    "recent": [
@@ -1114,9 +1114,9 @@
     3.0,
     0.0,
     0.5,
-    1.5
+    6.5
    ],
-   "modeled": 35,
+   "modeled": 36,
    "forecast": {
     "point": "Lookout Pass",
     "away": 0.5,
@@ -1180,8 +1180,8 @@
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 20.0,
     "temp_summit": null,
-    "wind_speed": 9.0,
+    "wind_speed": 10.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1228,9 +1228,9 @@
      "windMin": 2.0,
      "windMax": 13.0,
      "gust": 25.0,
-     "words": "Partly Cloudy, Mostly Sunny, Slight Chance Light Snow",
-     "weekMin": 2.2,
-     "weekMax": 4.5
+     "words": "Mostly Sunny, Slight Chance Light Snow, Partly Sunny",
+     "weekMin": 0.0,
+     "weekMax": 0.0
     }
    },
    "recent": [
@@ -1348,9 +1348,9 @@
      "windMin": 3.0,
      "windMax": 18.0,
      "gust": 29.0,
-     "words": "Partly Cloudy, Mostly Sunny, Mostly Cloudy",
+     "words": "Mostly Sunny, Mostly Cloudy, Mostly Cloudy then Slight Chance Light Snow",
      "weekMin": 1.5,
-     "weekMax": 3.0
+     "weekMax": 2.5
     }
    },
    "recent": [
@@ -1428,8 +1428,8 @@
    "name": "Silver Mountain",
    "miles": 130,
    "report": {
-    "snow_24h_summit": 4.5,
-    "snow_24h_base": 4.5,
+    "snow_24h_summit": 4.0,
+    "snow_24h_base": 4.0,
     "snow_48h_summit": 4.5,
     "snow_48h_base": 4.5,
     "snow_overnight": 0.0,
@@ -1438,12 +1438,12 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": null,
-    "runs_open": null,
+    "lifts_open": "7",
+    "runs_open": "81",
     "conditions_surface": "Powder",
-    "last_updated": "2026-12-31 05:03 AM",
+    "last_updated": "2026-12-31 06:08 AM",
     "comments": "12/30/26 05:05 AM Winter is in full swing at Silver Mountain! The groomers are looking good, and it's a great day to get out and enjoy some turns. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, but operations may change with conditions. Round up your crew and come spend the day on the slopes! Events There's plenty happening at Silver Mountain! Join us for New Year's Eve celebrations and the balloon drop on December 31. Live music at Noah's Canteen continues every Saturday through March 27. January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January…",
-    "new24": 4.5,
+    "new24": 4.0,
     "new48": 4.5,
     "status": "Open",
     "station": {
@@ -1468,9 +1468,9 @@
      "windMin": 2.0,
      "windMax": 16.0,
      "gust": 25.0,
-     "words": "Partly Cloudy, Mostly Sunny then Slight Chance Snow Showers, Slight Chance Snow Showers",
-     "weekMin": 5.8,
-     "weekMax": 13.2
+     "words": "Mostly Clear, Mostly Sunny then Slight Chance Snow Showers, Slight Chance Snow Showers",
+     "weekMin": 4.2,
+     "weekMax": 9.5
     }
    },
    "recent": [
@@ -1478,9 +1478,9 @@
     0.5,
     0.0,
     2.0,
-    4.5
+    4.0
    ],
-   "modeled": 26,
+   "modeled": 28,
    "forecast": {
     "point": "Silver Mountain",
     "away": 0.3,
@@ -1544,19 +1544,19 @@
    },
    "avalanche": {
     "zone": "Silver Valley & Bitterroot Mountains",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
    "name": "Big Mountain",
    "miles": 144,
    "report": {
-    "snow_24h_summit": 0.0,
-    "snow_24h_base": 0.0,
+    "snow_24h_summit": 3.0,
+    "snow_24h_base": 2.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 0.0,
+    "snow_overnight": 3.0,
     "base_depth": null,
     "summit_depth": 61.0,
     "temp_base": null,
@@ -1567,7 +1567,7 @@
     "conditions_surface": null,
     "last_updated": "2026-12-30 06:00 AM",
     "comments": "Season total: 114\"",
-    "new24": 0.0,
+    "new24": 3.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1592,9 +1592,9 @@
      "windMin": 1.0,
      "windMax": 9.0,
      "gust": 16.0,
-     "words": "Mostly Cloudy, Mostly Sunny, Slight Chance Light Snow",
-     "weekMin": 2.0,
-     "weekMax": 4.5
+     "words": "Mostly Sunny, Slight Chance Light Snow, Mostly Cloudy",
+     "weekMin": 0.5,
+     "weekMax": 1.0
     }
    },
    "recent": [
@@ -1602,9 +1602,9 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    3.0
    ],
-   "modeled": 20,
+   "modeled": 21,
    "forecast": {
     "point": "Whitefish Mountain",
     "away": 1.5,
@@ -1668,8 +1668,8 @@
    },
    "avalanche": {
     "zone": "Southern Whitefish Range",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
@@ -1682,13 +1682,13 @@
     "point": "Mule Creek",
     "away": 9.1,
     "elev": 8406,
-    "s24": 0.4,
-    "s72": 3.2,
+    "s24": 0.3,
+    "s72": 3.1,
     "s7": 3.3,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.4,
+      "snow": 0.3,
       "hi": 25,
       "lo": 16
      },
@@ -1786,8 +1786,8 @@
      "windMax": 19.0,
      "gust": 44.0,
      "words": "Slight Chance Light Snow, Sunny, Mostly Cloudy",
-     "weekMin": 3.2,
-     "weekMax": 7.5
+     "weekMin": 3.8,
+     "weekMax": 9.0
     }
    },
    "recent": [
@@ -1802,13 +1802,13 @@
     "point": "Mount Lockhart",
     "away": 0.9,
     "elev": 7001,
-    "s24": 0.1,
-    "s72": 3.3,
-    "s7": 4.1,
+    "s24": 0.0,
+    "s72": 3.2,
+    "s7": 4.0,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.1,
+      "snow": 0.0,
       "hi": 28,
       "lo": 19
      },
@@ -1935,22 +1935,21 @@
    "miles": 217,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 0.0,
+    "snow_24h_base": 3.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 0.0,
-    "base_depth": 42.0,
+    "snow_overnight": 3.0,
+    "base_depth": 46.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "10 of 10",
     "runs_open": null,
-    "conditions_surface": "Packed Powder",
-    "last_updated": "2026-12-31 05:03 AM",
-    "comments": "Primary Condition: Packed Powder | Secondary Condition: Groomed",
-    "stale": true,
-    "new24": 0.0,
+    "conditions_surface": "Powder",
+    "last_updated": "2026-12-31 06:09 AM",
+    "comments": "Primary Condition: Powder | Secondary Condition: Groomed",
+    "new24": 3.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1975,9 +1974,9 @@
      "windMin": 3.0,
      "windMax": 18.0,
      "gust": 31.0,
-     "words": "Slight Chance Light Snow, Mostly Cloudy, Slight Chance Light Snow then Mostly Cloudy",
-     "weekMin": 1.2,
-     "weekMax": 3.0
+     "words": "Mostly Cloudy, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
+     "weekMin": 1.0,
+     "weekMax": 2.8
     }
    },
    "recent": [
@@ -1985,20 +1984,20 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    3.0
    ],
-   "modeled": 15,
+   "modeled": 14,
    "forecast": {
     "point": "Bridger Bowl",
     "away": 1.2,
     "elev": 6201,
-    "s24": 0.1,
-    "s72": 1.6,
-    "s7": 1.6,
+    "s24": 0.0,
+    "s72": 1.5,
+    "s7": 1.5,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.1,
+      "snow": 0.0,
       "hi": 36,
       "lo": 30
      },
@@ -2059,22 +2058,22 @@
    "name": "Showdown",
    "miles": 223,
    "report": {
-    "snow_24h_summit": 0.0,
-    "snow_24h_base": 0.0,
+    "snow_24h_summit": 2.0,
+    "snow_24h_base": 2.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 0.0,
+    "snow_overnight": 2.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
     "temp_base": 23.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
-    "runs_open": "36 of 39",
-    "conditions_surface": "Machine Groomed, Packed Powder",
-    "last_updated": "2026-12-30 06:41 AM",
-    "comments": "We are open every day through January 3rd! | Don't miss out on the biggest night and best show of the year! The torchlight parade and fireworks show is coming up this Thursday, December 31st. The show gets started around 5, with Live Music featuring Hannah-Lee Clemson starting around 3. | Multi-week programs kick off Saturday, January 9! Join us for 8 Saturdays of skiing and snowboarding, from first-timers to seasoned rippers, ages 5-15 (snowboarders 7+, and Team Extreme is for advanced skiers 7+).Learn more, sign up,and level up!",
-    "new24": 0.0,
+    "runs_open": "33 of 39",
+    "conditions_surface": "Powder, Machine Groomed",
+    "last_updated": "2026-12-31 05:49 AM",
+    "comments": "We are open every day through January 3rd! | Don't miss out on the biggest night and best show of the year! The torchlight parade and fireworks show is coming up tonight, December 31st. The show gets started around 5, with Live Music featuring Hannah-Lee Clemson starting around 3. | Multi-week programs kick off Saturday, January 9! Join us for 8 Saturdays of skiing and snowboarding, from first-timers to seasoned rippers, ages 5-15 (snowboarders 7+, and Team Extreme is for advanced skiers 7+).Learn more, sign up,and level up!",
+    "new24": 2.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -2099,9 +2098,9 @@
      "windMin": 3.0,
      "windMax": 25.0,
      "gust": 40.0,
-     "words": "Mostly Cloudy, Mostly Sunny, Slight Chance Light Snow",
-     "weekMin": 1.8,
-     "weekMax": 3.5
+     "words": "Mostly Sunny, Mostly Cloudy, Slight Chance Light Snow",
+     "weekMin": 0.2,
+     "weekMax": 0.5
     }
    },
    "recent": [
@@ -2109,20 +2108,20 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    2.0
    ],
    "modeled": 12,
    "forecast": {
     "point": "Showdown",
     "away": 0.8,
     "elev": 7395,
-    "s24": 0.2,
-    "s72": 0.4,
-    "s7": 0.4,
+    "s24": 0.0,
+    "s72": 0.2,
+    "s7": 0.2,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.2,
+      "snow": 0.0,
       "hi": 28,
       "lo": 20
      },
@@ -2220,8 +2219,8 @@
      "windMax": 26.0,
      "gust": 42.0,
      "words": "Partly Cloudy, Mostly Sunny, Chance Snow Showers",
-     "weekMin": 11.2,
-     "weekMax": 21.5
+     "weekMin": 12.0,
+     "weekMax": 23.0
     }
    },
    "recent": [
@@ -2238,7 +2237,7 @@
     "elev": 4783,
     "s24": 0.1,
     "s72": 0.5,
-    "s7": 8.5,
+    "s7": 8.7,
     "days": [
      {
       "date": "2026-12-31",
@@ -2295,8 +2294,8 @@
    },
    "avalanche": {
     "zone": "Selkirk Mountains",
-    "danger": "moderate",
-    "level": 2
+    "danger": "no rating",
+    "level": -1
    }
   },
   {
@@ -2391,9 +2390,9 @@
      "windMin": 3.0,
      "windMax": 29.0,
      "gust": 49.0,
-     "words": "Slight Chance Light Snow, Mostly Cloudy, Chance Light Snow",
-     "weekMin": 5.0,
-     "weekMax": 10.8
+     "words": "Mostly Cloudy, Chance Light Snow, Light Snow",
+     "weekMin": 4.5,
+     "weekMax": 11.0
     }
    },
    "recent": [
@@ -2408,13 +2407,13 @@
     "point": "Big Sky Resort",
     "away": 1.9,
     "elev": 7917,
-    "s24": 0.6,
-    "s72": 4.5,
-    "s7": 5.0,
+    "s24": 0.3,
+    "s72": 4.2,
+    "s7": 4.6,
     "days": [
      {
       "date": "2026-12-31",
-      "snow": 0.5,
+      "snow": 0.1,
       "hi": 30,
       "lo": 23
      },
@@ -2520,12 +2519,12 @@
      "water": 0.06,
      "hi": 37.0,
      "lo": 22.0,
-     "chance": 57.0,
-     "level": 5564.0,
+     "chance": 58.0,
+     "level": 5616.0,
      "windMin": 2.0,
      "windMax": 28.0,
      "gust": 40.0,
-     "words": "Light Snow Likely, Light Snow Likely then Mostly Cloudy, Slight Chance Light Snow",
+     "words": "Light Snow Likely then Mostly Cloudy, Slight Chance Light Snow, Chance Light Snow",
      "weekMin": 0.2,
      "weekMax": 0.5
     }
