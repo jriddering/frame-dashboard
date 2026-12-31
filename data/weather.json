@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:50:18+00:00",
+ "generated": "2026-12-31T13:00:24+00:00",
  "places": [
   {
    "id": "turah",
@@ -7,14 +7,14 @@
    "elev": 3399,
    "now": {
     "temp": 28,
-    "text": "Partly Cloudy",
+    "text": "Sunny",
     "rh": 79,
     "wind": 3,
-    "gust": 8,
+    "gust": 9,
     "dir": "W",
-    "time": "2026-12-31T05:00:00-07:00",
+    "time": "2026-12-31T06:00:00-07:00",
     "observed": false,
-    "isDay": false
+    "isDay": true
    },
    "days": [
     {
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T05:00:00-07:00",
-     "temp": 28,
-     "rh": 79,
-     "dir": "W",
-     "wind": 3,
-     "gust": 8,
-     "pop": 1,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Partly Cloudy",
-     "day": false
-    },
     {
      "t": "2026-12-31T06:00:00-07:00",
      "temp": 28,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Cloudy",
      "day": false
+    },
+    {
+     "t": "2027-01-03T05:00:00-07:00",
+     "temp": 25,
+     "rh": 78,
+     "dir": "SSE",
+     "wind": 2,
+     "gust": 7,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
     }
    ],
    "alerts": [
@@ -1030,15 +1030,15 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 32,
-    "text": "Mostly Cloudy",
-    "rh": 85,
-    "wind": 5,
+    "temp": 30,
+    "text": "Light Freezing Rain",
+    "rh": 86,
+    "wind": 0,
     "gust": null,
-    "dir": "NNE",
-    "time": "2026-12-31T11:53:00+00:00",
+    "dir": "N",
+    "time": "2026-12-31T12:40:00+00:00",
     "observed": true,
-    "isDay": false
+    "isDay": true
    },
    "days": [
     {
@@ -1099,19 +1099,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T05:00:00-07:00",
-     "temp": 26,
-     "rh": 91,
-     "dir": "NNE",
-     "wind": 1,
-     "gust": 3,
-     "pop": 1,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": false
-    },
     {
      "t": "2026-12-31T06:00:00-07:00",
      "temp": 26,
@@ -2029,6 +2016,19 @@
      "dir": "",
      "wind": 0,
      "gust": 1,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
+    },
+    {
+     "t": "2027-01-03T05:00:00-07:00",
+     "temp": 21,
+     "rh": 94,
+     "dir": "",
+     "wind": 0,
+     "gust": 2,
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
