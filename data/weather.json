@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:30:25+00:00",
+ "generated": "2026-12-31T02:40:36+00:00",
  "places": [
   {
    "id": "turah",
@@ -1022,10 +1022,10 @@
     "temp": 28,
     "text": "Cloudy",
     "rh": 86,
-    "wind": 5,
+    "wind": 0,
     "gust": null,
-    "dir": "W",
-    "time": "2026-12-31T01:55:00+00:00",
+    "dir": "N",
+    "time": "2026-12-31T02:15:00+00:00",
     "observed": true,
     "isDay": false
    },
