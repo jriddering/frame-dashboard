@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:40:23+00:00",
+ "generated": "2026-12-31T16:50:18+00:00",
  "snowline": "2026-12-31T16:31:02+00:00",
  "reports": {
   "status": "ok",
@@ -722,8 +722,8 @@
      "depth": 40.0,
      "swe": 11.0,
      "sweNew": null,
-     "temp": 16.7,
-     "observed": "2026-12-31 08:00",
+     "temp": 18.1,
+     "observed": "2026-12-31 09:00",
      "median": "87%"
     },
     "next48": {
@@ -846,8 +846,8 @@
      "depth": 35.0,
      "swe": 8.0,
      "sweNew": null,
-     "temp": 9.7,
-     "observed": "2026-12-31 08:00",
+     "temp": 10.4,
+     "observed": "2026-12-31 09:00",
      "median": "89%"
     },
     "next48": {
@@ -966,8 +966,8 @@
      "depth": 41.0,
      "swe": 9.3,
      "sweNew": null,
-     "temp": 15.1,
-     "observed": "2026-12-31 08:00",
+     "temp": 15.3,
+     "observed": "2026-12-31 09:00",
      "median": "87%"
     },
     "next48": {
@@ -1090,8 +1090,8 @@
      "depth": 42.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 24.1,
-     "observed": "2026-12-31 08:00",
+     "temp": 24.3,
+     "observed": "2026-12-31 09:00",
      "median": "100%"
     },
     "next48": {
@@ -1195,7 +1195,7 @@
     "snow_overnight": null,
     "base_depth": null,
     "summit_depth": 25.0,
-    "temp_base": 19.0,
+    "temp_base": 20.0,
     "temp_summit": null,
     "wind_speed": 6.0,
     "lifts_open": "4 of 4",
@@ -1214,8 +1214,8 @@
      "depth": 21.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 23.0,
-     "observed": "2026-12-31 07:00",
+     "temp": 22.5,
+     "observed": "2026-12-31 08:00",
      "median": "100%"
     },
     "next48": {
@@ -1334,8 +1334,8 @@
      "depth": 27.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 18.7,
-     "observed": "2026-12-31 08:00",
+     "temp": 19.0,
+     "observed": "2026-12-31 09:00",
      "median": "109%"
     },
     "next48": {
@@ -1438,8 +1438,8 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "7",
-    "runs_open": "81",
+    "lifts_open": "3",
+    "runs_open": "23",
     "conditions_surface": "Powder",
     "last_updated": "2026-12-31 06:21 AM",
     "comments": "12/31/26 05:10 AM Send out 2026 with a powder day! Winter is delivering at Silver Mountain! Fresh powder makes for an exciting day on the slopes, so don't leave those skis or snowboard sitting at home. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, but operations may change with conditions. Come get your share of the fresh snow! Events There's plenty happening at Silver Mountain! Join us for New Year's Eve celebrations and the balloon drop on December 31. Live music at Noah's Canteen continues every Saturday through March 27. January brings Jackass Day on the 7th, Silver's…",
@@ -1455,7 +1455,7 @@
      "swe": 10.3,
      "sweNew": null,
      "temp": null,
-     "observed": "2026-12-31 08:00",
+     "observed": "2026-12-31 09:00",
      "median": "147%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 23.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 27.3,
-     "observed": "2026-12-31 08:00",
+     "temp": 26.8,
+     "observed": "2026-12-31 09:00",
      "median": "84%"
     },
     "next48": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 23.0,
-     "observed": "2026-12-31 08:00",
+     "temp": 21.6,
+     "observed": "2026-12-31 09:00",
      "median": "101%"
     },
     "next48": {
@@ -1961,8 +1961,8 @@
      "depth": 36.0,
      "swe": 9.0,
      "sweNew": null,
-     "temp": 22.6,
-     "observed": "2026-12-31 08:00",
+     "temp": 23.0,
+     "observed": "2026-12-31 09:00",
      "median": "112%"
     },
     "next48": {
@@ -1975,7 +1975,7 @@
      "windMin": 3.0,
      "windMax": 18.0,
      "gust": 31.0,
-     "words": "Mostly Cloudy, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
+     "words": "Partly Sunny, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
      "weekMin": 1.0,
      "weekMax": 2.8
     }
@@ -2066,7 +2066,7 @@
     "snow_overnight": 2.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 17.0,
+    "temp_base": 20.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 22.8,
-     "observed": "2026-12-31 08:00",
+     "temp": 20.1,
+     "observed": "2026-12-31 09:00",
      "median": "76%"
     },
     "next48": {
@@ -2192,8 +2192,8 @@
     "lifts_open": "9 of 10",
     "runs_open": "91 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2026-12-31 07:54 AM",
-    "comments": "Thursday 12/318:00 am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all over, so get out there and hunt down that POW. Expect a partly sunny day with light to moderate winds and temps holding steady in the high 20's. It's going to be a terrific last turn day of 2026. Stick around for twilight…",
+    "last_updated": "2026-12-31 08:24 AM",
+    "comments": "Thursday 12/318:20am: Wow what a picture perfect morning! The sun is shining and there's fresh snow. We may have a delay on Lakeview Triple due to a winch cat stuck on K-Macs, so keep an eye on the status of that as it gets closer to opening. -TP8:00 am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all…",
     "new24": 10.0,
     "new48": 13.0,
     "status": "Open",
@@ -2205,8 +2205,8 @@
      "depth": 68.0,
      "swe": 18.9,
      "sweNew": null,
-     "temp": 19.6,
-     "observed": "2026-12-31 08:00",
+     "temp": 20.3,
+     "observed": "2026-12-31 09:00",
      "median": "105%"
     },
     "next48": {
@@ -2316,7 +2316,7 @@
     "lifts_open": "9",
     "runs_open": "123",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 09:46 AM",
+    "last_updated": "2026-12-31 10:33 AM",
     "comments": "UPDATE: Timber and White Pass Chairs 9:19AM The Timber and White Pass Chairs will be on standby until approximately 9:45am. Please check back for any future updates. UPDATE: Timber and White Pass Chairs 9:45AM The Timber and White Pass chairs are now loading public. Enjoy! HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with car",
     "new24": 5.1,
     "new48": 5.1,
@@ -2361,10 +2361,10 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "32 of 40",
+    "lifts_open": "35 of 40",
     "runs_open": "271 of 318",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 09:08 AM",
+    "last_updated": "2026-12-31 09:39 AM",
     "comments": "Thursday, December 31st, 7:00am. Good morning Big Sky, this is Eli with your daily conditions report. Happy New Year's eve everyone! Early this morning snow came into our realm of the resort delivering 2\" inches of fresh. The weather today will bring in more clouds throughout the day. Temperatures will be great for skiing conditions also. Currently it is 22°F at Mountain Village and will reach a daytime high of 27°F and mid mountain high of 23°F. At the peak temperatures are currently 10°F, and will rise to 12°F. New Year's will have a lot of music to offer across the resort today. Check the…",
     "new24": 10.0,
     "new48": 10.0,
@@ -2377,8 +2377,8 @@
      "depth": 29.0,
      "swe": 7.3,
      "sweNew": null,
-     "temp": 18.0,
-     "observed": "2026-12-31 08:00",
+     "temp": 18.1,
+     "observed": "2026-12-31 09:00",
      "median": "95%"
     },
     "next48": {
@@ -2508,11 +2508,11 @@
      "elev": 7910.0,
      "triplet": "407:MT:SNTL",
      "new": 0.0,
-     "depth": 13.0,
+     "depth": 14.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 29.1,
-     "observed": "2026-12-31 08:00",
+     "temp": 30.9,
+     "observed": "2026-12-31 09:00",
      "median": "53%"
     },
     "next48": {
@@ -2525,7 +2525,7 @@
      "windMin": 2.0,
      "windMax": 26.0,
      "gust": 36.0,
-     "words": "Chance Light Snow then Partly Sunny, Slight Chance Light Snow, Chance Light Snow",
+     "words": "Partly Sunny, Slight Chance Light Snow, Chance Light Snow",
      "weekMin": 0.2,
      "weekMax": 0.5
     }
