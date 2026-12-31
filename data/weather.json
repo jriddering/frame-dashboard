@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-31T14:50:23+00:00",
+ "generated": "2026-12-31T15:00:27+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 27,
+    "temp": 26,
     "text": "Sunny",
-    "rh": 79,
+    "rh": 78,
     "wind": 3,
     "gust": 9,
     "dir": "WSW",
-    "time": "2026-12-31T07:00:00-07:00",
+    "time": "2026-12-31T08:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T07:00:00-07:00",
-     "temp": 27,
-     "rh": 79,
-     "dir": "WSW",
-     "wind": 3,
-     "gust": 9,
-     "pop": 1,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T08:00:00-07:00",
      "temp": 26,
@@ -1010,33 +997,35 @@
      "snow": 0.0,
      "text": "Partly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-03T07:00:00-07:00",
+     "temp": 23,
+     "rh": 79,
+     "dir": "SSE",
+     "wind": 2,
+     "gust": 7,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
     }
    ],
-   "alerts": [
-    {
-     "event": "Winter Weather Advisory",
-     "sent": "2026-12-31T05:32:00-07:00",
-     "onset": "2026-12-31T05:32:00-07:00",
-     "ends": "2026-12-31T08:00:00-07:00",
-     "expires": "2026-12-31T08:00:00-07:00",
-     "senderName": "NWS Missoula MT",
-     "description": "* WHAT...Mixed precipitation. Additional snow accumulations up to one\ninch.\n\n* WHERE...I-90 East Missoula to Bearmouth, Highway 200 Bonner to\nGreenough, and Highway 83 Seeley Lake to Condon.\n\n* WHEN...Until 8 AM MST this morning.\n\n* IMPACTS...Slick conditions could impact the morning commute.",
-     "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1."
-    }
-   ]
+   "alerts": []
   },
   {
    "id": "missoula",
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 27,
+    "temp": 25,
     "text": "Clear",
     "rh": 93,
     "wind": 3,
     "gust": null,
-    "dir": "ENE",
-    "time": "2026-12-31T14:05:00+00:00",
+    "dir": "NNW",
+    "time": "2026-12-31T14:40:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1099,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T07:00:00-07:00",
-     "temp": 24,
-     "rh": 90,
-     "dir": "SSE",
-     "wind": 2,
-     "gust": 5,
-     "pop": 2,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T08:00:00-07:00",
      "temp": 24,
@@ -2026,6 +2002,19 @@
      "t": "2027-01-03T06:00:00-07:00",
      "temp": 20,
      "rh": 94,
+     "dir": "",
+     "wind": 0,
+     "gust": 2,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-03T07:00:00-07:00",
+     "temp": 20,
+     "rh": 93,
      "dir": "",
      "wind": 0,
      "gust": 2,
