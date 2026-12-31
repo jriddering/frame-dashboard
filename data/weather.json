@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:40:23+00:00",
+ "generated": "2026-12-31T00:50:20+00:00",
  "places": [
   {
    "id": "turah",
@@ -21,7 +21,7 @@
      "date": "2026-12-30",
      "hi": 34,
      "lo": 26,
-     "text": "Partly Sunny",
+     "text": "Mostly Cloudy",
      "pop": 39,
      "snow": 0.0
     },
