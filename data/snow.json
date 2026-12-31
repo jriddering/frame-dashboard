@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:40:43+00:00",
+ "generated": "2026-12-31T12:50:19+00:00",
  "snowline": "2026-12-31T11:50:40+00:00",
  "reports": {
   "status": "ok",
@@ -843,11 +843,11 @@
      "elev": 7840.0,
      "triplet": "850:MT:SNTL",
      "new": 0.0,
-     "depth": 36.0,
+     "depth": 35.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 18.3,
-     "observed": "2026-12-31 04:00",
+     "temp": 16.0,
+     "observed": "2026-12-31 05:00",
      "median": "90%"
     },
     "next48": {
@@ -966,8 +966,8 @@
      "depth": 41.0,
      "swe": 9.3,
      "sweNew": null,
-     "temp": 15.8,
-     "observed": "2026-12-31 04:00",
+     "temp": 14.7,
+     "observed": "2026-12-31 05:00",
      "median": "87%"
     },
     "next48": {
@@ -1189,21 +1189,21 @@
    "miles": 121,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 0.0,
+    "snow_24h_base": 1.5,
     "snow_48h_summit": null,
     "snow_48h_base": 0.0,
     "snow_overnight": null,
     "base_depth": null,
-    "summit_depth": 24.0,
+    "summit_depth": 25.0,
     "temp_base": 20.0,
     "temp_summit": null,
     "wind_speed": 9.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
-    "last_updated": "2026-12-30 05:43 AM",
-    "comments": "Wednesday 11 AM Update Good morning Blacktail riders, it's Derek with your 11 am update for snow and weather conditions on the mountain. With temperatures holding in the upper 20's, and wind at 19 degrees under variable skies, it's a great day to be here and enjoying one of the last days of 2026 on the slopes. It's 28 degrees, and that's going to change as you get lower on the mountain. The snow is consistently firm and fast on the groomed runs, and wind-blown accumulations in the glades and runs that did not get a sweep today. As you approach the base of Crystal and Thunderhead, the lower…",
-    "new24": 0.0,
+    "last_updated": "2026-12-31 05:31 AM",
+    "comments": "Thursday, December 31st @ 5:33 am Good morning Snow Riders, This is Jessi with your Blacktail Mountain report for Thursday, December 31st. It is currently 20 degrees with ligtht winds of 5-10 miles per hour out of the west south west and visibility is unlimited. Groomers are reporting an inch and a half of new snow overnight and a settled base of 25 inches. We will be sliding today on packed powder and machine groomed runs with all lifts in operation. Come on up and finish off 2026 by making turns with friends and familiy! It has been a wonderful holiday season on the mountain, and this year…",
+    "new24": 1.5,
     "new48": 0.0,
     "status": "Open",
     "station": {
@@ -1238,7 +1238,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    1.5
    ],
    "modeled": null,
    "forecast": {
@@ -1331,11 +1331,11 @@
      "elev": 7030.0,
      "triplet": "903:MT:SNTL",
      "new": 1.0,
-     "depth": 28.0,
+     "depth": 27.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 21.6,
-     "observed": "2026-12-31 04:00",
+     "temp": 20.7,
+     "observed": "2026-12-31 05:00",
      "median": "109%"
     },
     "next48": {
@@ -1455,7 +1455,7 @@
      "swe": 10.3,
      "sweNew": null,
      "temp": null,
-     "observed": "2026-12-31 04:00",
+     "observed": "2026-12-31 05:00",
      "median": "147%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 23.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 29.8,
-     "observed": "2026-12-31 04:00",
+     "temp": 29.1,
+     "observed": "2026-12-31 05:00",
      "median": "84%"
     },
     "next48": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.2,
      "sweNew": null,
-     "temp": 24.3,
-     "observed": "2026-12-31 04:00",
+     "temp": 22.8,
+     "observed": "2026-12-31 05:00",
      "median": "102%"
     },
     "next48": {
@@ -1958,12 +1958,12 @@
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
      "new": 1.0,
-     "depth": 35.0,
-     "swe": 8.9,
+     "depth": 37.0,
+     "swe": 9.0,
      "sweNew": null,
-     "temp": 25.7,
-     "observed": "2026-12-31 04:00",
-     "median": "111%"
+     "temp": 24.8,
+     "observed": "2026-12-31 05:00",
+     "median": "112%"
     },
     "next48": {
      "snow": 2.3,
@@ -2066,7 +2066,7 @@
     "snow_overnight": 0.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 24.0,
+    "temp_base": 23.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 30.0,
-     "observed": "2026-12-31 04:00",
+     "temp": 28.6,
+     "observed": "2026-12-31 05:00",
      "median": "76%"
     },
     "next48": {
@@ -2180,9 +2180,9 @@
    "miles": 223,
    "report": {
     "snow_24h_summit": 6.0,
-    "snow_24h_base": 8.0,
+    "snow_24h_base": 10.0,
     "snow_48h_summit": 6.0,
-    "snow_48h_base": 8.0,
+    "snow_48h_base": 13.0,
     "snow_overnight": 5.0,
     "base_depth": 43.0,
     "summit_depth": 60.0,
@@ -2191,11 +2191,11 @@
     "wind_speed": null,
     "lifts_open": "9 of 10",
     "runs_open": "91 of 92",
-    "conditions_surface": "Powder / Packed Powder",
-    "last_updated": "2026-12-30 03:11 PM",
-    "comments": "Wednesday 12/303:00pm: WOW! Gotta love it when the forecast is totally wrong, but in all the right ways :) This morning's snow storm just kept going, delivering 8\" of total snow. There's a chance for a couple more inches tonight, so tomorrow should be another great day. In the mean time, stick around for twilight skiing/riding til 7pm, live music in Tap and some delicious food around the Village. We're winding down 2026 in style with a \"Rhinestone Rodeo\" themed NYE party in Taps tomorrow night - get ready, the fun isn't over yet!What's Going OnTwilight Skiing is open daily 12/26 - 1/2Live…",
-    "new24": 8.0,
-    "new48": 8.0,
+    "conditions_surface": "New natural snow",
+    "last_updated": "2026-12-31 04:37 AM",
+    "comments": "Thursday 12/315:00am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all over, so get out there and hunt down that POW. Expect a partly sunny day with light to moderate winds and temps holding steady in the high 20's. It's going to be a terrific last turn day of 2026. Stick around for twilight skiing/riding…",
+    "new24": 10.0,
+    "new48": 13.0,
     "status": "Open",
     "station": {
      "name": "Schweitzer Basin",
@@ -2205,8 +2205,8 @@
      "depth": 68.0,
      "swe": 18.9,
      "sweNew": null,
-     "temp": 21.7,
-     "observed": "2026-12-31 04:00",
+     "temp": 21.6,
+     "observed": "2026-12-31 05:00",
      "median": "105%"
     },
     "next48": {
@@ -2229,7 +2229,7 @@
     0.0,
     0.0,
     3.0,
-    8.0
+    10.0
    ],
    "modeled": 52,
    "forecast": {
@@ -2303,12 +2303,12 @@
    "name": "Fernie",
    "miles": 234,
    "report": {
-    "snow_24h_summit": 0.0,
-    "snow_24h_base": 0.0,
-    "snow_48h_summit": 0.0,
-    "snow_48h_base": 0.0,
-    "snow_overnight": 0.0,
-    "base_depth": 54.7,
+    "snow_24h_summit": 5.5,
+    "snow_24h_base": 5.5,
+    "snow_48h_summit": 5.5,
+    "snow_48h_base": 5.5,
+    "snow_overnight": 3.9,
+    "base_depth": 59.1,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
@@ -2316,10 +2316,10 @@
     "lifts_open": null,
     "runs_open": "123",
     "conditions_surface": null,
-    "last_updated": "2026-12-30 04:47 PM",
+    "last_updated": "2026-12-31 06:31 AM",
     "comments": "HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with care. We will keep you updated here on the Snow Report and via social media as lifts and terrain opens for the day. Guest Services is open today from 8:30 am to 5:00 pm, and our food and beverage outlets, retail store and rental shop are all open and ready to serve you! For a",
-    "new24": 0.0,
-    "new48": 0.0,
+    "new24": 5.5,
+    "new48": 5.5,
     "status": "Open",
     "station": {
      "name": "Morrissey Ridge",
@@ -2340,7 +2340,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    5.5
    ],
    "modeled": null,
    "forecast": null,
@@ -2374,11 +2374,11 @@
      "elev": 8810.0,
      "triplet": "590:MT:SNTL",
      "new": 0.0,
-     "depth": 28.0,
+     "depth": 29.0,
      "swe": 7.3,
      "sweNew": null,
-     "temp": 20.8,
-     "observed": "2026-12-31 04:00",
+     "temp": 21.7,
+     "observed": "2026-12-31 05:00",
      "median": "95%"
     },
     "next48": {
@@ -2511,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 33.3,
-     "observed": "2026-12-31 04:00",
+     "temp": 34.3,
+     "observed": "2026-12-31 05:00",
      "median": "53%"
     },
     "next48": {
