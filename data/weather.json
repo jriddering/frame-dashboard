@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:20:23+00:00",
+ "generated": "2026-12-31T12:30:29+00:00",
  "places": [
   {
    "id": "turah",
@@ -1031,12 +1031,12 @@
    "elev": 3202,
    "now": {
     "temp": 32,
-    "text": "Light Freezing Rain",
-    "rh": 86,
-    "wind": 6,
+    "text": "Mostly Cloudy",
+    "rh": 85,
+    "wind": 5,
     "gust": null,
-    "dir": "ENE",
-    "time": "2026-12-31T11:30:00+00:00",
+    "dir": "NNE",
+    "time": "2026-12-31T11:53:00+00:00",
     "observed": true,
     "isDay": false
    },
