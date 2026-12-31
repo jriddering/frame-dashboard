@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:50:23+00:00",
+ "generated": "2026-12-31T08:00:30+00:00",
  "places": [
   {
    "id": "turah",
@@ -7,24 +7,16 @@
    "elev": 3399,
    "now": {
     "temp": 31,
-    "text": "Slight Chance Rain And Snow",
+    "text": "Chance Rain And Snow",
     "rh": 80,
     "wind": 5,
-    "gust": 13,
+    "gust": 10,
     "dir": "W",
-    "time": "2026-12-31T00:00:00-07:00",
+    "time": "2026-12-31T01:00:00-07:00",
     "observed": false,
     "isDay": false
    },
    "days": [
-    {
-     "date": "2026-12-30",
-     "hi": null,
-     "lo": 26,
-     "text": "Chance Rain And Snow",
-     "pop": 32,
-     "snow": 0.0
-    },
     {
      "date": "2026-12-31",
      "hi": 38,
@@ -72,22 +64,17 @@
      "text": "Partly Sunny",
      "pop": 22,
      "snow": 0.0
+    },
+    {
+     "date": "2027-01-06",
+     "hi": 44,
+     "lo": null,
+     "text": "Chance Rain And Snow",
+     "pop": 43,
+     "snow": 0.0
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T00:00:00-07:00",
-     "temp": 31,
-     "rh": 80,
-     "dir": "W",
-     "wind": 5,
-     "gust": 13,
-     "pop": 19,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Slight Chance Rain And Snow",
-     "day": false
-    },
     {
      "t": "2026-12-31T01:00:00-07:00",
      "temp": 31,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Cloudy",
      "day": false
+    },
+    {
+     "t": "2027-01-03T00:00:00-07:00",
+     "temp": 27,
+     "rh": 79,
+     "dir": "WSW",
+     "wind": 3,
+     "gust": 8,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
     }
    ],
    "alerts": [
@@ -1041,6 +1041,14 @@
     "isDay": false
    },
    "days": [
+    {
+     "date": "2026-12-30",
+     "hi": null,
+     "lo": 23,
+     "text": "Chance Rain And Snow",
+     "pop": 34,
+     "snow": 0.0
+    },
     {
      "date": "2026-12-31",
      "hi": 37,
@@ -1088,30 +1096,9 @@
      "text": "Mostly Cloudy",
      "pop": 26,
      "snow": 0.0
-    },
-    {
-     "date": "2027-01-06",
-     "hi": 43,
-     "lo": null,
-     "text": "Chance Rain And Snow",
-     "pop": 44,
-     "snow": 0.0
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T00:00:00-07:00",
-     "temp": 30,
-     "rh": 89,
-     "dir": "ESE",
-     "wind": 3,
-     "gust": 6,
-     "pop": 25,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2026-12-31T01:00:00-07:00",
      "temp": 29,
@@ -2026,6 +2013,19 @@
      "t": "2027-01-02T23:00:00-07:00",
      "temp": 26,
      "rh": 90,
+     "dir": "",
+     "wind": 0,
+     "gust": 2,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
+    },
+    {
+     "t": "2027-01-03T00:00:00-07:00",
+     "temp": 25,
+     "rh": 91,
      "dir": "",
      "wind": 0,
      "gust": 2,
