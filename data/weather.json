@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:00:24+00:00",
+ "generated": "2026-12-31T20:10:18+00:00",
  "places": [
   {
    "id": "turah",
@@ -1044,7 +1044,7 @@
      "lo": 25,
      "text": "Patchy Fog then Partly Sunny",
      "pop": 78,
-     "snow": 0.1
+     "snow": 0.3
     },
     {
      "date": "2027-01-02",
@@ -1226,8 +1226,8 @@
      "wind": 0,
      "gust": 2,
      "pop": 45,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -1239,8 +1239,8 @@
      "wind": 0,
      "gust": 2,
      "pop": 40,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -1252,8 +1252,8 @@
      "wind": 0,
      "gust": 2,
      "pop": 15,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Slight Chance Light Snow",
      "day": false
     },
@@ -1265,8 +1265,8 @@
      "wind": 0,
      "gust": 2,
      "pop": 10,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Mostly Cloudy",
      "day": false
     },
@@ -1278,8 +1278,8 @@
      "wind": 0,
      "gust": 2,
      "pop": 13,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Mostly Cloudy",
      "day": false
     },
@@ -1291,8 +1291,8 @@
      "wind": 0,
      "gust": 1,
      "pop": 7,
-     "wet": 0.0,
-     "snow": 0.0,
+     "wet": 0.003,
+     "snow": 0.03,
      "text": "Mostly Cloudy",
      "day": false
     },
