@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:50:22+00:00",
+ "generated": "2026-12-31T16:00:35+00:00",
  "places": [
   {
    "id": "turah",
@@ -11,8 +11,8 @@
     "rh": 78,
     "wind": 3,
     "gust": 9,
-    "dir": "WSW",
-    "time": "2026-12-31T08:00:00-07:00",
+    "dir": "S",
+    "time": "2026-12-31T09:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T08:00:00-07:00",
-     "temp": 26,
-     "rh": 78,
-     "dir": "WSW",
-     "wind": 3,
-     "gust": 9,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T09:00:00-07:00",
      "temp": 26,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Partly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-03T08:00:00-07:00",
+     "temp": 23,
+     "rh": 79,
+     "dir": "SE",
+     "wind": 2,
+     "gust": 8,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
     }
    ],
    "alerts": []
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T08:00:00-07:00",
-     "temp": 24,
-     "rh": 89,
-     "dir": "ESE",
-     "wind": 2,
-     "gust": 5,
-     "pop": 1,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-31T09:00:00-07:00",
      "temp": 24,
@@ -2018,6 +2005,19 @@
      "dir": "",
      "wind": 0,
      "gust": 2,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-03T08:00:00-07:00",
+     "temp": 20,
+     "rh": 91,
+     "dir": "ESE",
+     "wind": 1,
+     "gust": 3,
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
