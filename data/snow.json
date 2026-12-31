@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:20:23+00:00",
+ "generated": "2026-12-31T14:30:25+00:00",
  "snowline": "2026-12-31T14:10:53+00:00",
  "reports": {
   "status": "ok",
@@ -718,12 +718,12 @@
      "name": "Stuart Mountain",
      "elev": 7270.0,
      "triplet": "901:MT:SNTL",
-     "new": 2.0,
-     "depth": 40.0,
+     "new": 1.0,
+     "depth": 41.0,
      "swe": 11.0,
      "sweNew": null,
-     "temp": 19.4,
-     "observed": "2026-12-31 06:00",
+     "temp": 19.0,
+     "observed": "2026-12-31 07:00",
      "median": "87%"
     },
     "next48": {
@@ -1096,15 +1096,15 @@
     },
     "next48": {
      "snow": 2.4,
-     "water": 1.46,
+     "water": 1.43,
      "hi": 36.0,
      "lo": 21.0,
-     "chance": 95.0,
-     "level": 4174.0,
+     "chance": 87.0,
+     "level": 2730.0,
      "windMin": 1.0,
-     "windMax": 8.0,
+     "windMax": 6.0,
      "gust": 16.0,
-     "words": "Partly Cloudy, Mostly Sunny then Chance Snow Showers, Chance Snow Showers",
+     "words": "Mostly Sunny then Chance Snow Showers, Chance Snow Showers, Chance Light Snow then Partly Sunny",
      "weekMin": 2.2,
      "weekMax": 5.0
     }
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 20.0,
     "temp_summit": null,
-    "wind_speed": 6.0,
+    "wind_speed": 15.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1214,8 +1214,8 @@
      "depth": 21.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 24.3,
-     "observed": "2026-12-31 05:00",
+     "temp": 23.9,
+     "observed": "2026-12-31 06:00",
      "median": "100%"
     },
     "next48": {
@@ -1228,7 +1228,7 @@
      "windMin": 2.0,
      "windMax": 13.0,
      "gust": 25.0,
-     "words": "Mostly Sunny, Slight Chance Light Snow, Partly Sunny",
+     "words": "Sunny, Slight Chance Light Snow, Partly Sunny",
      "weekMin": 0.0,
      "weekMax": 0.0
     }
@@ -1459,16 +1459,16 @@
      "median": "147%"
     },
     "next48": {
-     "snow": 3.0,
-     "water": 1.37,
+     "snow": 2.9,
+     "water": 1.32,
      "hi": 35.0,
      "lo": 20.0,
-     "chance": 95.0,
-     "level": 4068.0,
+     "chance": 88.0,
+     "level": 2756.0,
      "windMin": 2.0,
-     "windMax": 16.0,
-     "gust": 25.0,
-     "words": "Mostly Clear, Mostly Sunny then Slight Chance Snow Showers, Slight Chance Snow Showers",
+     "windMax": 12.0,
+     "gust": 24.0,
+     "words": "Mostly Sunny then Slight Chance Snow Showers, Slight Chance Snow Showers, Chance Light Snow then Partly Sunny",
      "weekMin": 4.2,
      "weekMax": 9.5
     }
@@ -1957,7 +1957,7 @@
      "name": "Brackett Creek",
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
-     "new": 3.0,
+     "new": 2.0,
      "depth": 36.0,
      "swe": 9.0,
      "sweNew": null,
@@ -2192,7 +2192,7 @@
     "lifts_open": "9 of 10",
     "runs_open": "91 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2026-12-31 06:02 AM",
+    "last_updated": "2026-12-31 06:09 AM",
     "comments": "Thursday 12/316:00 am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all over, so get out there and hunt down that POW. Expect a partly sunny day with light to moderate winds and temps holding steady in the high 20's. It's going to be a terrific last turn day of 2026. Stick around for twilight…",
     "new24": 10.0,
     "new48": 13.0,
@@ -2210,16 +2210,16 @@
      "median": "105%"
     },
     "next48": {
-     "snow": 15.3,
-     "water": 2.07,
+     "snow": 15.0,
+     "water": 2.05,
      "hi": 25.0,
      "lo": 14.0,
-     "chance": 94.0,
-     "level": 3543.0,
+     "chance": 92.0,
+     "level": 2625.0,
      "windMin": 3.0,
      "windMax": 26.0,
-     "gust": 42.0,
-     "words": "Partly Cloudy, Mostly Sunny, Chance Snow Showers",
+     "gust": 41.0,
+     "words": "Mostly Sunny, Chance Snow Showers, Slight Chance Light Snow then Mostly Cloudy",
      "weekMin": 12.0,
      "weekMax": 23.0
     }
@@ -2517,15 +2517,15 @@
     },
     "next48": {
      "snow": 0.5,
-     "water": 0.06,
+     "water": 0.05,
      "hi": 37.0,
      "lo": 22.0,
      "chance": 58.0,
-     "level": 5616.0,
+     "level": 5722.0,
      "windMin": 2.0,
-     "windMax": 28.0,
-     "gust": 40.0,
-     "words": "Light Snow Likely then Mostly Cloudy, Slight Chance Light Snow, Chance Light Snow",
+     "windMax": 26.0,
+     "gust": 36.0,
+     "words": "Chance Light Snow then Partly Sunny, Slight Chance Light Snow, Chance Light Snow",
      "weekMin": 0.2,
      "weekMax": 0.5
     }
