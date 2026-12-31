@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:30:26+00:00",
+ "generated": "2026-12-31T21:40:22+00:00",
  "places": [
   {
    "id": "turah",
@@ -2029,42 +2029,34 @@
   }
  ],
  "discussion": {
-  "issued": "2026-12-31T11:10:00+00:00",
+  "issued": "2026-12-31T21:33:00+00:00",
   "sections": [
    {
     "title": "Discussion",
     "rows": [
      [
-      "h",
-      "Key messages"
-     ],
-     [
-      "li",
-      "An upper wave will bring a chance for precipitation, mainly in the form of light snow this New Year's Eve."
-     ],
-     [
-      "li",
-      "More wintry weather expected Friday night into Saturday."
-     ],
-     [
-      "li",
-      "Very active pattern could bring persistent precipitation to the region Sunday into next week. Nightly freeze-ups could be the more impactful part of this pattern for travel."
+      "p",
+      "-Brief wave of moisture to start off the New Year with a wintry mix possible in the valleys"
      ],
      [
       "p",
-      "A weather system brought a plethora of showers containing freezing rain or snow overnight. A few locations iced up quickly and Montana Department of Transportation had hoisted severe driving conditions a little after midnight along Highway 200 Ovando to Lincoln. Also Homestake Pass and other locations of southwest Montana became snow-covered. As a result, we put up a few more winter weather advisories that will end closer to sunrise. A few more isolated showers are possible which could bring more mixed precipitation through mid-morning."
+      "-Mostly widespread light snow at all elevations from tomorrow evening through Saturday afternoon"
      ],
      [
       "p",
-      "After a lull this afternoon, another wave will bring a chance for showers this evening. The snow levels are lower than they were yesterday, ranging from 1500 to 3000 feet, so the precipitation type could be mostly light snow."
+      "-Active pattern continues, with a warm up looking likely mid next week"
      ],
      [
       "p",
-      "Weak energy from the California/Nevada system will bring moisture up into the region Friday night into Saturday. This will bring another round of precipitation with snow levels around 2500 feet."
+      "Road conditions have improved some since this mornings freezing rain in the valleys. Icy spots still remain and any melting will refreeze tonight. Another brief round of moisture is expected to arrive tonight right around when we switch over to 2027. Some light freezing rain may mix in with the snow to start in the Western Montana valleys. Any freezing rain will quickly change over to snow as the atmosphere cools, where 1/2 of snow is possible. The mountain passes will stay all snow with around 1 of accumulation."
      ],
      [
       "p",
-      "Then it could be a non-stop barrage of precipitation with rising snow levels starting Sunday and continuing into next week. Our area will be the recipient of leftover moisture from multiple subtropical plumes aimed at the west coast. More mixed precipitation could be possible at times by Monday and Tuesday. With temperatures falling back down to the freezing mark or below at night, we could be looking at more slick travel."
+      "By New Years morning, some valley fog is likely in Western Montana. Then after the morning and afternoon lull the next and more widespread precipitation is expected to arrive. It will be arriving along a warm front from the south, first impacting Lemhi county, ID in the late morning before progressing north over the evening. All elevations are likely to stay as snow, however the Montana Valleys have a low chance of freezing rain mixing in to start. A cold front will arrive in the early afternoon Saturday helping reinforce the snowfall. Recent models have trended slightly up on snow amounts for North-Central Idaho and West-Central Montana in the higher elevations. Valleys are expected to see around 1-3, whereas mountain passes will see around 2-6. Some winter highlights might be needed where higher amounts are expected."
+     ],
+     [
+      "p",
+      "Looking more long term, some valley fog is possible in the valleys Sunday morning. More waves of moisture are likely over at least the next week with the threat of even more light freezing rain in the valleys. By mid next week, temperature will warm up to above average with rising snow levels. Snow levels may even rise above the mountain passes for a day or two. There is no long term dry stretch lasting more than a day or two in the forecast."
      ]
     ]
    },
@@ -2073,7 +2065,7 @@
     "rows": [
      [
       "p",
-      "A few showers could persist across west-central Montana through 31/1600UTC (0900 MST) this morning. Also there could be patchy fog. After a lull in the precipitation this afternoon, light snow showers are possible this evening into the overnight and could bring periodic ceiling and visibility reduction."
+      "Increasing mid to high level clouds will occur this afternoon and evening ahead of an approaching weak wave of energy moving up from the southwest. Very light precipitation is anticipated through north central Idaho, and much of western Montana, especially along and west of Highway 93. Precipitation looks most likely between 01/0400z and 01/1000z. Most locations will see light snowfall, however KMSO, KHRF and lower valleys in north central Idaho may see a brief period of mixed precipitation or freezing rain. Anticipated widespread MVFR conditions, locally lowering to IFR for brief periods of time. Precipitation will come to an end by 01/1200z however valley fog will be possible tomorrow morning, most likely between 01/1400z and 01/1800z."
      ]
     ]
    },
@@ -2082,19 +2074,11 @@
     "rows": [
      [
       "p",
-      "Montana: Winter Weather Advisory until 7 AM MST this morning for Flathead/Mission Valleys...West Glacier Region."
+      "Montana: None."
      ],
      [
       "p",
-      "Winter Weather Advisory until 5 AM MST early this morning for Bitterroot/Sapphire Mountains...Missoula/Bitterroot Valleys."
-     ],
-     [
-      "p",
-      "Winter Weather Advisory until 8 AM MST this morning for Butte/Blackfoot Region...Potomac/Seeley Lake Region."
-     ],
-     [
-      "p",
-      "Idaho: Winter Weather Advisory until 11 AM MST this morning for Eastern Lemhi County...Western Lemhi County."
+      "Idaho: None."
      ]
     ]
    }
