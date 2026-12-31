@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-31T02:50:22+00:00",
+ "generated": "2026-12-31T03:00:28+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 30,
-    "text": "Mostly Cloudy",
+    "temp": 31,
+    "text": "Slight Chance Rain And Snow",
     "rh": 79,
     "wind": 5,
-    "gust": 13,
+    "gust": 12,
     "dir": "ESE",
-    "time": "2026-12-30T19:00:00-07:00",
+    "time": "2026-12-30T20:00:00-07:00",
     "observed": false,
     "isDay": false
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-30T19:00:00-07:00",
-     "temp": 30,
-     "rh": 79,
-     "dir": "ESE",
-     "wind": 5,
-     "gust": 13,
-     "pop": 10,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": false
-    },
     {
      "t": "2026-12-30T20:00:00-07:00",
      "temp": 31,
@@ -1010,6 +997,19 @@
      "snow": 0.02,
      "text": "Slight Chance Light Snow",
      "day": false
+    },
+    {
+     "t": "2027-01-02T19:00:00-07:00",
+     "temp": 32,
+     "rh": 80,
+     "dir": "WNW",
+     "wind": 3,
+     "gust": 8,
+     "pop": 16,
+     "wet": 0.002,
+     "snow": 0.02,
+     "text": "Slight Chance Light Snow",
+     "day": false
     }
    ],
    "alerts": []
@@ -1020,12 +1020,12 @@
    "elev": 3202,
    "now": {
     "temp": 28,
-    "text": "Cloudy",
+    "text": "Mostly Cloudy",
     "rh": 86,
-    "wind": 0,
+    "wind": 7,
     "gust": null,
     "dir": "N",
-    "time": "2026-12-31T02:15:00+00:00",
+    "time": "2026-12-31T02:40:00+00:00",
     "observed": true,
     "isDay": false
    },
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-30T19:00:00-07:00",
-     "temp": 30,
-     "rh": 86,
-     "dir": "E",
-     "wind": 8,
-     "gust": 14,
-     "pop": 21,
-     "wet": 0.002,
-     "snow": 0.0,
-     "text": "Slight Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2026-12-30T20:00:00-07:00",
      "temp": 31,
@@ -2015,6 +2002,19 @@
      "t": "2027-01-02T18:00:00-07:00",
      "temp": 30,
      "rh": 88,
+     "dir": "WNW",
+     "wind": 1,
+     "gust": 3,
+     "pop": 15,
+     "wet": 0.002,
+     "snow": 0.02,
+     "text": "Slight Chance Light Snow",
+     "day": false
+    },
+    {
+     "t": "2027-01-02T19:00:00-07:00",
+     "temp": 29,
+     "rh": 91,
      "dir": "WNW",
      "wind": 1,
      "gust": 3,
