@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:20:23+00:00",
+ "generated": "2026-12-31T19:30:22+00:00",
  "places": [
   {
    "id": "turah",
@@ -1019,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 30,
+    "temp": 27,
     "text": "Clear",
-    "rh": 86,
-    "wind": 0,
+    "rh": 93,
+    "wind": 6,
     "gust": null,
-    "dir": "N",
-    "time": "2026-12-31T18:35:00+00:00",
+    "dir": "W",
+    "time": "2026-12-31T19:00:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1238,10 +1238,10 @@
      "dir": "",
      "wind": 0,
      "gust": 2,
-     "pop": 15,
+     "pop": 45,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Slight Chance Light Snow",
+     "text": "Chance Light Snow",
      "day": false
     },
     {
@@ -1251,10 +1251,10 @@
      "dir": "",
      "wind": 0,
      "gust": 2,
-     "pop": 9,
+     "pop": 40,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Cloudy",
+     "text": "Chance Light Snow",
      "day": false
     },
     {
@@ -1264,10 +1264,10 @@
      "dir": "",
      "wind": 0,
      "gust": 2,
-     "pop": 8,
+     "pop": 15,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Cloudy",
+     "text": "Slight Chance Light Snow",
      "day": false
     },
     {
@@ -1319,7 +1319,7 @@
      "pop": 3,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Patchy Fog",
+     "text": "Mostly Cloudy",
      "day": false
     },
     {
@@ -1332,7 +1332,7 @@
      "pop": 3,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Sunny",
+     "text": "Patchy Fog",
      "day": true
     },
     {
@@ -1345,7 +1345,7 @@
      "pop": 2,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Sunny",
+     "text": "Patchy Fog",
      "day": true
     },
     {
@@ -1371,7 +1371,7 @@
      "pop": 2,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Sunny",
+     "text": "Patchy Fog",
      "day": true
     },
     {
