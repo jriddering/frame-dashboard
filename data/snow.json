@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:20:23+00:00",
+ "generated": "2026-12-31T16:30:24+00:00",
  "snowline": "2026-12-31T15:21:30+00:00",
  "reports": {
   "status": "ok",
@@ -718,7 +718,7 @@
      "name": "Stuart Mountain",
      "elev": 7270.0,
      "triplet": "901:MT:SNTL",
-     "new": 2.0,
+     "new": 1.0,
      "depth": 40.0,
      "swe": 11.0,
      "sweNew": null,
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 19.0,
     "temp_summit": null,
-    "wind_speed": 13.0,
+    "wind_speed": 6.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1975,7 +1975,7 @@
      "windMin": 3.0,
      "windMax": 18.0,
      "gust": 31.0,
-     "words": "Partly Sunny, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
+     "words": "Mostly Cloudy, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
      "weekMin": 1.0,
      "weekMax": 2.8
     }
@@ -2352,22 +2352,22 @@
    "miles": 242,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 3.0,
+    "snow_24h_base": 10.0,
     "snow_48h_summit": null,
-    "snow_48h_base": 3.0,
-    "snow_overnight": 3.0,
-    "base_depth": 43.0,
+    "snow_48h_base": 10.0,
+    "snow_overnight": 10.0,
+    "base_depth": 60.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "30 of 40",
+    "lifts_open": "32 of 40",
     "runs_open": "271 of 318",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 09:00 AM",
+    "last_updated": "2026-12-31 09:08 AM",
     "comments": "Thursday, December 31st, 7:00am. Good morning Big Sky, this is Eli with your daily conditions report. Happy New Year's eve everyone! Early this morning snow came into our realm of the resort delivering 2\" inches of fresh. The weather today will bring in more clouds throughout the day. Temperatures will be great for skiing conditions also. Currently it is 22°F at Mountain Village and will reach a daytime high of 27°F and mid mountain high of 23°F. At the peak temperatures are currently 10°F, and will rise to 12°F. New Year's will have a lot of music to offer across the resort today. Check the…",
-    "new24": 3.0,
-    "new48": 3.0,
+    "new24": 10.0,
+    "new48": 10.0,
     "status": "Open",
     "station": {
      "name": "Lone Mountain",
@@ -2401,7 +2401,7 @@
     0.0,
     0.0,
     0.0,
-    3.0
+    10.0
    ],
    "modeled": 19,
    "forecast": {
@@ -2525,7 +2525,7 @@
      "windMin": 2.0,
      "windMax": 26.0,
      "gust": 36.0,
-     "words": "Partly Sunny, Slight Chance Light Snow, Chance Light Snow",
+     "words": "Chance Light Snow then Partly Sunny, Slight Chance Light Snow, Chance Light Snow",
      "weekMin": 0.2,
      "weekMax": 0.5
     }
