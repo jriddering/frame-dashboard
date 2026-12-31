@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:40:22+00:00",
+ "generated": "2026-12-31T15:50:23+00:00",
  "snowline": "2026-12-31T15:21:30+00:00",
  "reports": {
   "status": "ok",
@@ -844,11 +844,11 @@
      "triplet": "850:MT:SNTL",
      "new": 0.0,
      "depth": 35.0,
-     "swe": 8.1,
+     "swe": 8.0,
      "sweNew": null,
-     "temp": 11.7,
-     "observed": "2026-12-31 07:00",
-     "median": "90%"
+     "temp": 9.7,
+     "observed": "2026-12-31 08:00",
+     "median": "89%"
     },
     "next48": {
      "snow": 0.9,
@@ -966,8 +966,8 @@
      "depth": 41.0,
      "swe": 9.3,
      "sweNew": null,
-     "temp": 14.9,
-     "observed": "2026-12-31 07:00",
+     "temp": 15.1,
+     "observed": "2026-12-31 08:00",
      "median": "87%"
     },
     "next48": {
@@ -1090,8 +1090,8 @@
      "depth": 42.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 24.4,
-     "observed": "2026-12-31 07:00",
+     "temp": 24.1,
+     "observed": "2026-12-31 08:00",
      "median": "100%"
     },
     "next48": {
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 19.0,
     "temp_summit": null,
-    "wind_speed": 17.0,
+    "wind_speed": 20.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1334,8 +1334,8 @@
      "depth": 27.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 19.9,
-     "observed": "2026-12-31 07:00",
+     "temp": 18.7,
+     "observed": "2026-12-31 08:00",
      "median": "109%"
     },
     "next48": {
@@ -1455,7 +1455,7 @@
      "swe": 10.3,
      "sweNew": null,
      "temp": null,
-     "observed": "2026-12-31 07:00",
+     "observed": "2026-12-31 08:00",
      "median": "147%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 23.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 28.6,
-     "observed": "2026-12-31 07:00",
+     "temp": 27.3,
+     "observed": "2026-12-31 08:00",
      "median": "84%"
     },
     "next48": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 22.6,
-     "observed": "2026-12-31 07:00",
+     "temp": 23.0,
+     "observed": "2026-12-31 08:00",
      "median": "101%"
     },
     "next48": {
@@ -1961,8 +1961,8 @@
      "depth": 36.0,
      "swe": 9.0,
      "sweNew": null,
-     "temp": 24.3,
-     "observed": "2026-12-31 07:00",
+     "temp": 22.6,
+     "observed": "2026-12-31 08:00",
      "median": "112%"
     },
     "next48": {
@@ -2066,7 +2066,7 @@
     "snow_overnight": 2.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 18.0,
+    "temp_base": 17.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 26.6,
-     "observed": "2026-12-31 07:00",
+     "temp": 22.8,
+     "observed": "2026-12-31 08:00",
      "median": "76%"
     },
     "next48": {
@@ -2192,8 +2192,8 @@
     "lifts_open": "9 of 10",
     "runs_open": "91 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2026-12-31 07:08 AM",
-    "comments": "Thursday 12/317:02 am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all over, so get out there and hunt down that POW. Expect a partly sunny day with light to moderate winds and temps holding steady in the high 20's. It's going to be a terrific last turn day of 2026. Stick around for twilight…",
+    "last_updated": "2026-12-31 07:39 AM",
+    "comments": "Thursday 12/317:37 am Update: There is a light cloud layer up at the Summit, so be aware of some possible visibility challenges up there. 7:02 am: Happy New Year's Eve! Mother Nature showed up early to ring in 2027, delivering just over 5\" of fresh snow overnight. Expect soft, forgiving powder turns on top of a packed powder base across the mountain-the kind of morning to get up here early and show up for first chair. It's been breezy overnight, so there are powder pockets hiding all over, so get out there and hunt down that POW. Expect a partly sunny day with light to moderate winds and…",
     "new24": 10.0,
     "new48": 13.0,
     "status": "Open",
@@ -2205,8 +2205,8 @@
      "depth": 68.0,
      "swe": 18.9,
      "sweNew": null,
-     "temp": 20.5,
-     "observed": "2026-12-31 07:00",
+     "temp": 19.6,
+     "observed": "2026-12-31 08:00",
      "median": "105%"
     },
     "next48": {
@@ -2313,11 +2313,11 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": null,
+    "lifts_open": "7",
     "runs_open": "123",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 07:52 AM",
-    "comments": "HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with care. We will keep you updated here on the Snow Report and via social media as lifts and terrain opens for the day. Guest Services is open today from 8:30 am to 5:00 pm, and our food and beverage outlets, retail store and rental shop are all open and ready to serve you! For a",
+    "last_updated": "2026-12-31 09:30 AM",
+    "comments": "UPDATE: Timber and White Pass Chairs 9:19AM The Timber and White Pass Chairs will be on standby until approximately 9:45am. Please check back for any future updates. HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with care. We will keep you updated here on the Snow Report and via social media as lifts and terrain opens for the",
     "new24": 5.1,
     "new48": 5.1,
     "status": "Open",
@@ -2377,8 +2377,8 @@
      "depth": 29.0,
      "swe": 7.3,
      "sweNew": null,
-     "temp": 20.1,
-     "observed": "2026-12-31 07:00",
+     "temp": 18.0,
+     "observed": "2026-12-31 08:00",
      "median": "95%"
     },
     "next48": {
@@ -2511,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 30.2,
-     "observed": "2026-12-31 07:00",
+     "temp": 29.1,
+     "observed": "2026-12-31 08:00",
      "median": "53%"
     },
     "next48": {
