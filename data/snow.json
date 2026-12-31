@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:00:27+00:00",
+ "generated": "2026-12-31T15:10:19+00:00",
  "snowline": "2026-12-31T14:10:53+00:00",
  "reports": {
   "status": "ok",
@@ -1096,13 +1096,13 @@
     },
     "next48": {
      "snow": 2.4,
-     "water": 1.43,
+     "water": 1.46,
      "hi": 36.0,
      "lo": 21.0,
-     "chance": 87.0,
-     "level": 2730.0,
+     "chance": 95.0,
+     "level": 4174.0,
      "windMin": 1.0,
-     "windMax": 6.0,
+     "windMax": 8.0,
      "gust": 16.0,
      "words": "Mostly Sunny then Chance Snow Showers, Chance Snow Showers, Chance Light Snow then Partly Sunny",
      "weekMin": 2.2,
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 19.0,
     "temp_summit": null,
-    "wind_speed": 12.0,
+    "wind_speed": 11.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1228,7 +1228,7 @@
      "windMin": 2.0,
      "windMax": 13.0,
      "gust": 25.0,
-     "words": "Sunny, Slight Chance Light Snow, Partly Sunny",
+     "words": "Mostly Sunny, Slight Chance Light Snow, Partly Sunny",
      "weekMin": 0.0,
      "weekMax": 0.0
     }
@@ -1319,7 +1319,7 @@
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "3 of 6",
-    "runs_open": "93 of 100",
+    "runs_open": "98 of 100",
     "conditions_surface": null,
     "last_updated": "2026-12-31",
     "comments": null,
@@ -1459,15 +1459,15 @@
      "median": "147%"
     },
     "next48": {
-     "snow": 2.9,
-     "water": 1.32,
+     "snow": 3.0,
+     "water": 1.37,
      "hi": 35.0,
      "lo": 20.0,
-     "chance": 88.0,
-     "level": 2756.0,
+     "chance": 95.0,
+     "level": 4068.0,
      "windMin": 2.0,
-     "windMax": 12.0,
-     "gust": 24.0,
+     "windMax": 16.0,
+     "gust": 25.0,
      "words": "Mostly Sunny then Slight Chance Snow Showers, Slight Chance Snow Showers, Chance Light Snow then Partly Sunny",
      "weekMin": 4.2,
      "weekMax": 9.5
@@ -1975,7 +1975,7 @@
      "windMin": 3.0,
      "windMax": 18.0,
      "gust": 31.0,
-     "words": "Partly Sunny, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
+     "words": "Mostly Cloudy, Slight Chance Light Snow then Mostly Cloudy, Light Snow Likely",
      "weekMin": 1.0,
      "weekMax": 2.8
     }
@@ -2066,7 +2066,7 @@
     "snow_overnight": 2.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 21.0,
+    "temp_base": 18.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2210,15 +2210,15 @@
      "median": "105%"
     },
     "next48": {
-     "snow": 15.0,
-     "water": 2.05,
+     "snow": 15.3,
+     "water": 2.07,
      "hi": 25.0,
      "lo": 14.0,
-     "chance": 92.0,
-     "level": 2625.0,
+     "chance": 94.0,
+     "level": 3543.0,
      "windMin": 3.0,
      "windMax": 26.0,
-     "gust": 41.0,
+     "gust": 42.0,
      "words": "Mostly Sunny, Chance Snow Showers, Slight Chance Light Snow then Mostly Cloudy",
      "weekMin": 12.0,
      "weekMax": 23.0
