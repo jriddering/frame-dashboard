@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:10:22+00:00",
+ "generated": "2026-12-31T01:20:23+00:00",
  "quotes": [
   {
    "symbol": "^GSPC",
@@ -249,10 +249,10 @@
    "highDay": "2026-03-08",
    "low": 55.76,
    "lowDay": "2026-01-07",
-   "price": 77.24,
-   "change": -1.69,
-   "pct": -2.14,
-   "time": "2026-12-31T00:04:57+00:00"
+   "price": 77.74,
+   "change": -1.19,
+   "pct": -1.51,
+   "time": "2026-12-31T01:04:56+00:00"
   },
   {
    "symbol": "BTC-USD",
@@ -265,10 +265,10 @@
    "highDay": "2026-01-14",
    "low": 40863.93,
    "lowDay": "2026-12-05",
-   "price": 51465.17,
-   "change": 3432.09,
-   "pct": 7.15,
-   "time": "2026-12-31T01:10:18+00:00"
+   "price": 51451.21,
+   "change": 3418.13,
+   "pct": 7.12,
+   "time": "2026-12-31T01:20:16+00:00"
   },
   {
    "symbol": "DX-Y.NYB",
@@ -278,14 +278,14 @@
    "unit": "",
    "note": "Moves in the dollar affect international stocks and commodities.",
    "cnbc": ".DXY",
-   "high": 106.97,
+   "high": 107.0,
    "highDay": "2026-12-30",
    "low": 95.55,
    "lowDay": "2026-01-27",
-   "price": 106.97,
-   "change": 0.16,
-   "pct": 0.15,
-   "time": "2026-12-31T01:00:19+00:00"
+   "price": 106.96,
+   "change": 0.15,
+   "pct": 0.14,
+   "time": "2026-12-31T01:10:21+00:00"
   }
  ]
 }
