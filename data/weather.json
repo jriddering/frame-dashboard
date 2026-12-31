@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:50:22+00:00",
+ "generated": "2026-12-31T00:00:26+00:00",
  "places": [
   {
    "id": "turah",
@@ -7,12 +7,12 @@
    "elev": 3399,
    "now": {
     "temp": 32,
-    "text": "Partly Sunny",
+    "text": "Mostly Cloudy",
     "rh": 75,
     "wind": 5,
-    "gust": 10,
+    "gust": 12,
     "dir": "ESE",
-    "time": "2026-12-30T16:00:00-07:00",
+    "time": "2026-12-30T17:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-30T16:00:00-07:00",
-     "temp": 32,
-     "rh": 75,
-     "dir": "ESE",
-     "wind": 5,
-     "gust": 10,
-     "pop": 1,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Partly Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-30T17:00:00-07:00",
      "temp": 32,
@@ -1010,6 +997,19 @@
      "snow": 0.1,
      "text": "Chance Light Snow",
      "day": true
+    },
+    {
+     "t": "2027-01-02T16:00:00-07:00",
+     "temp": 34,
+     "rh": 80,
+     "dir": "NNW",
+     "wind": 2,
+     "gust": 6,
+     "pop": 54,
+     "wet": 0.01,
+     "snow": 0.1,
+     "text": "Chance Light Snow",
+     "day": true
     }
    ],
    "alerts": []
@@ -1019,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 28,
+    "temp": 30,
     "text": "Clear",
     "rh": 80,
-    "wind": null,
+    "wind": 3,
     "gust": null,
-    "dir": null,
-    "time": "2026-12-30T23:10:00+00:00",
+    "dir": "WSW",
+    "time": "2026-12-30T23:45:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-30T16:00:00-07:00",
-     "temp": 33,
-     "rh": 79,
-     "dir": "E",
-     "wind": 6,
-     "gust": 10,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Sunny",
-     "day": true
-    },
     {
      "t": "2026-12-30T17:00:00-07:00",
      "temp": 32,
@@ -2015,6 +2002,19 @@
      "t": "2027-01-02T15:00:00-07:00",
      "temp": 32,
      "rh": 89,
+     "dir": "W",
+     "wind": 1,
+     "gust": 3,
+     "pop": 59,
+     "wet": 0.005,
+     "snow": 0.05,
+     "text": "Light Snow Likely",
+     "day": true
+    },
+    {
+     "t": "2027-01-02T16:00:00-07:00",
+     "temp": 33,
+     "rh": 88,
      "dir": "W",
      "wind": 1,
      "gust": 3,
