@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:50:43+00:00",
+ "generated": "2027-01-01T07:00:29+00:00",
  "places": [
   {
    "id": "turah",
@@ -9,10 +9,10 @@
     "temp": 29,
     "text": "Chance Light Snow",
     "rh": 78,
-    "wind": 2,
+    "wind": 1,
     "gust": 6,
-    "dir": "SSE",
-    "time": "2026-12-31T23:00:00-07:00",
+    "dir": "S",
+    "time": "2027-01-01T00:00:00-07:00",
     "observed": false,
     "isDay": false
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T23:00:00-07:00",
-     "temp": 29,
-     "rh": 78,
-     "dir": "SSE",
-     "wind": 2,
-     "gust": 6,
-     "pop": 44,
-     "wet": 0.003,
-     "snow": 0.03,
-     "text": "Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2027-01-01T00:00:00-07:00",
      "temp": 29,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Chance Light Snow",
      "day": false
+    },
+    {
+     "t": "2027-01-03T23:00:00-07:00",
+     "temp": 29,
+     "rh": 78,
+     "dir": "S",
+     "wind": 3,
+     "gust": 8,
+     "pop": 16,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Slight Chance Light Snow",
+     "day": false
     }
    ],
    "alerts": []
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T23:00:00-07:00",
-     "temp": 27,
-     "rh": 86,
-     "dir": "",
-     "wind": 0,
-     "gust": 2,
-     "pop": 45,
-     "wet": 0.003,
-     "snow": 0.03,
-     "text": "Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2027-01-01T00:00:00-07:00",
      "temp": 28,
@@ -2022,6 +2009,19 @@
      "wet": 0.0,
      "snow": 0.0,
      "text": "Chance Light Snow",
+     "day": false
+    },
+    {
+     "t": "2027-01-03T23:00:00-07:00",
+     "temp": 27,
+     "rh": 88,
+     "dir": "SE",
+     "wind": 1,
+     "gust": 3,
+     "pop": 18,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Slight Chance Light Snow",
      "day": false
     }
    ],
