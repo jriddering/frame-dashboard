@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:20:24+00:00",
+ "generated": "2027-01-01T13:30:24+00:00",
  "places": [
   {
    "id": "turah",
@@ -68,7 +68,7 @@
     {
      "date": "2027-01-07",
      "hi": 44,
-     "lo": 34,
+     "lo": null,
      "text": "Chance Rain And Snow",
      "pop": 54,
      "snow": 0.0
@@ -1081,7 +1081,7 @@
     {
      "date": "2027-01-07",
      "hi": 42,
-     "lo": null,
+     "lo": 32,
      "text": "Rain And Snow Likely",
      "pop": 57,
      "snow": 0.0

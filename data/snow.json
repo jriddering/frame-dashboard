@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:20:26+00:00",
+ "generated": "2027-01-01T13:30:26+00:00",
  "snowline": "2027-01-01T12:50:50+00:00",
  "reports": {
   "status": "ok",
@@ -722,8 +722,8 @@
      "depth": 41.0,
      "swe": 11.0,
      "sweNew": null,
-     "temp": 20.3,
-     "observed": "2027-01-01 05:00",
+     "temp": 19.9,
+     "observed": "2027-01-01 06:00",
      "median": "83%"
     },
     "next48": {
@@ -736,9 +736,9 @@
      "windMin": 0.0,
      "windMax": 8.0,
      "gust": 16.0,
-     "words": "Mostly Cloudy, Partly Sunny, Light Snow Likely",
-     "weekMin": 4.8,
-     "weekMax": 10.0
+     "words": "Partly Sunny, Light Snow Likely, Light Snow",
+     "weekMin": 5.0,
+     "weekMax": 11.8
     }
    },
    "recent": [
@@ -860,9 +860,9 @@
      "windMin": 2.0,
      "windMax": 20.0,
      "gust": 40.0,
-     "words": "Mostly Cloudy, Partly Sunny then Slight Chance Light Snow, Chance Light Snow",
-     "weekMin": 3.2,
-     "weekMax": 7.2
+     "words": "Partly Sunny then Slight Chance Light Snow, Chance Light Snow, Light Snow Likely",
+     "weekMin": 6.8,
+     "weekMax": 14.0
     }
    },
    "recent": [
@@ -941,21 +941,21 @@
    "miles": 97,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 4.0,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": null,
     "snow_48h_base": 4.0,
-    "snow_overnight": 2.0,
+    "snow_overnight": 0.0,
     "base_depth": 30.0,
-    "summit_depth": 41.0,
-    "temp_base": 15.0,
+    "summit_depth": 39.0,
+    "temp_base": 22.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "5 of 5",
     "runs_open": "69 of 69",
     "conditions_surface": "Groomed, Packed Powder",
-    "last_updated": "2026-12-31 06:00 AM",
-    "comments": "Happy New Year's Eve! 🎆🥂 We did it...over 100\" of seasonal snowfall before 2027! 🥳 Last night dropped another 2\" of new snow on top of the 2\" that fell throughout the day yesterday, and let me tell you, it's been skiing GOOD. We can't fill you in on all our secrets, but some classic fan favorites made their season debut. Today we are looking at a beautiful day ahead of us. Skies are currently clear and the new snow is glistening and waiting to be skied. ✨ Come celebrate the last day of 2026 with us! 🎉 | Season Total: 102\"",
-    "new24": 4.0,
+    "last_updated": "2027-01-01 06:00 AM",
+    "comments": "Happy New Year! 🎉🥂🎆 Some of you may be sleeping in today, and we get that, but those of you who are up and at 'em are going to get some sweet corduroy this morning. Yesterday's first tracks were close to some of the best skiing you can have up here, and it's just a good reminder that this place skis amazing with 2-4\" of new snow. 👏❤️ Speaking of, more is on the way! Enjoy the soft groomers and hidden powder stashes today, and get ready for a refresh tonight. 2027, here we go! 🌨️❄️☃️ | Season Total: 102\"",
+    "new24": 0.0,
     "new48": 4.0,
     "status": "Open",
     "station": {
@@ -980,9 +980,9 @@
      "windMin": 2.0,
      "windMax": 11.0,
      "gust": 27.0,
-     "words": "Mostly Cloudy, Mostly Cloudy then Slight Chance Light Snow, Chance Light Snow",
-     "weekMin": 4.8,
-     "weekMax": 11.5
+     "words": "Mostly Cloudy then Slight Chance Light Snow, Chance Light Snow, Light Snow",
+     "weekMin": 5.8,
+     "weekMax": 13.5
     }
    },
    "recent": [
@@ -990,7 +990,7 @@
     0.0,
     0.0,
     4.0,
-    4.0
+    0.0
    ],
    "modeled": 27,
    "forecast": {
@@ -1104,9 +1104,9 @@
      "windMin": 1.0,
      "windMax": 8.0,
      "gust": 24.0,
-     "words": "Chance Light Snow, Partly Sunny, Light Snow Likely",
-     "weekMin": 6.8,
-     "weekMax": 15.0
+     "words": "Mostly Cloudy, Partly Sunny, Light Snow Likely",
+     "weekMin": 8.0,
+     "weekMax": 17.0
     }
    },
    "recent": [
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 21.0,
     "temp_summit": null,
-    "wind_speed": 9.0,
+    "wind_speed": 8.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1210,12 +1210,12 @@
      "name": "Blacktail Mtn",
      "elev": 5660.0,
      "triplet": "1144:MT:SNTL",
-     "new": 0.0,
+     "new": 1.0,
      "depth": 21.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 23.4,
-     "observed": "2027-01-01 04:00",
+     "temp": 23.2,
+     "observed": "2027-01-01 05:00",
      "median": "100%"
     },
     "next48": {
@@ -1228,9 +1228,9 @@
      "windMin": 2.0,
      "windMax": 14.0,
      "gust": 31.0,
-     "words": "Mostly Cloudy, Partly Sunny, Cloudy then Chance Light Snow",
-     "weekMin": 1.8,
-     "weekMax": 4.2
+     "words": "Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
+     "weekMin": 3.2,
+     "weekMax": 8.5
     }
    },
    "recent": [
@@ -1349,8 +1349,8 @@
      "windMax": 19.0,
      "gust": 33.0,
      "words": "Mostly Cloudy, Chance Light Snow, Mostly Sunny",
-     "weekMin": 3.0,
-     "weekMax": 6.0
+     "weekMin": 1.2,
+     "weekMax": 2.8
     }
    },
    "recent": [
@@ -1428,23 +1428,23 @@
    "name": "Silver Mountain",
    "miles": 130,
    "report": {
-    "snow_24h_summit": 6.0,
-    "snow_24h_base": 6.0,
-    "snow_48h_summit": 10.5,
-    "snow_48h_base": 10.5,
+    "snow_24h_summit": 2.0,
+    "snow_24h_base": 2.0,
+    "snow_48h_summit": 10.0,
+    "snow_48h_base": 10.0,
     "snow_overnight": 2.0,
-    "base_depth": 29.0,
-    "summit_depth": 49.0,
+    "base_depth": 31.0,
+    "summit_depth": 51.0,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": null,
-    "runs_open": "17",
+    "lifts_open": "7",
+    "runs_open": "81",
     "conditions_surface": "Powder",
-    "last_updated": "2027-01-01 06:01 AM",
-    "comments": "12/31/26 05:10 AM Send out 2026 with a powder day & night skiing! Winter is delivering at Silver Mountain! Fresh powder makes for an exciting day on the slopes, so don't leave those skis or snowboard sitting at home. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, but operations may change with conditions. Come get your share of the fresh snow! Events There's plenty happening at Silver Mountain! Join us for New Year's Eve celebrations and the balloon drop on December 31. Live music at Noah's Canteen continues every Saturday through March 27. January brings Jackass Day on the…",
-    "new24": 6.0,
-    "new48": 10.5,
+    "last_updated": "2027-01-01 06:22 AM",
+    "comments": "1/1/27 Happy New Year! Winter is delivering at Silver Mountain! Fresh snowfall and cold temperatures are keeping the powder light, fluffy, and ready for fresh tracks. Chairs 1, 2, 3, 4, and 5 are running, but operations may change depending on conditions. Bundle up, bring your crew, and come enjoy a powder day. Events January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January 15, and Military/911 Discount Week January 25-29. Live music at Noah's Canteen continues every Saturday through March 27th. Come join the fun! Visit https://www.silvermt.com/events/calendar for…",
+    "new24": 2.0,
+    "new48": 10.0,
     "status": "Open",
     "station": {
      "name": "Sunset",
@@ -1469,8 +1469,8 @@
      "windMax": 16.0,
      "gust": 39.0,
      "words": "Mostly Cloudy, Partly Sunny, Light Snow Likely",
-     "weekMin": 8.0,
-     "weekMax": 18.8
+     "weekMin": 10.5,
+     "weekMax": 24.5
     }
    },
    "recent": [
@@ -1478,7 +1478,7 @@
     0.0,
     2.0,
     8.0,
-    6.0
+    2.0
    ],
    "modeled": 27,
    "forecast": {
@@ -1592,9 +1592,9 @@
      "windMin": 1.0,
      "windMax": 9.0,
      "gust": 16.0,
-     "words": "Mostly Cloudy, Slight Chance Light Snow then Partly Sunny, Cloudy then Chance Light Snow",
-     "weekMin": 4.5,
-     "weekMax": 9.0
+     "words": "Slight Chance Light Snow then Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
+     "weekMin": 6.5,
+     "weekMax": 13.5
     }
    },
    "recent": [
@@ -1786,8 +1786,8 @@
      "windMax": 25.0,
      "gust": 43.0,
      "words": "Mostly Sunny, Light Snow, Mostly Cloudy",
-     "weekMin": 4.5,
-     "weekMax": 10.0
+     "weekMin": 4.8,
+     "weekMax": 10.5
     }
    },
    "recent": [
@@ -1949,6 +1949,7 @@
     "conditions_surface": "Packed Powder",
     "last_updated": "2027-01-01 06:01 AM",
     "comments": "Primary Condition: Packed Powder | Secondary Condition: Groomed",
+    "stale": true,
     "new24": 3.0,
     "new48": null,
     "status": "Open",
@@ -1974,9 +1975,9 @@
      "windMin": 2.0,
      "windMax": 24.0,
      "gust": 39.0,
-     "words": "Slight Chance Light Snow, Partly Sunny then Slight Chance Light Snow, Chance Light Snow then Mostly Cloudy",
-     "weekMin": 2.5,
-     "weekMax": 5.0
+     "words": "Partly Sunny then Slight Chance Light Snow, Chance Light Snow then Mostly Cloudy, Partly Sunny then Light Snow Likely",
+     "weekMin": 1.2,
+     "weekMax": 3.5
     }
    },
    "recent": [
@@ -2058,11 +2059,11 @@
    "name": "Showdown",
    "miles": 223,
    "report": {
-    "snow_24h_summit": 2.0,
-    "snow_24h_base": 2.0,
+    "snow_24h_summit": 0.0,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 2.0,
+    "snow_overnight": 0.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
     "temp_base": 22.0,
@@ -2070,10 +2071,10 @@
     "wind_speed": null,
     "lifts_open": "4 of 4",
     "runs_open": "37 of 39",
-    "conditions_surface": "Powder, Machine Groomed",
-    "last_updated": "2027-12-31 10:44 AM",
-    "comments": "We are open every day through January 3rd! | Don't miss out on the biggest night and best show of the year! The torchlight parade and fireworks show is coming up tonight, December 31st. The show gets started around 5, with Live Music featuring Hannah-Lee Clemson starting around 3. | Multi-week programs kick off Saturday, January 9! Join us for 8 Saturdays of skiing and snowboarding, from first-timers to seasoned rippers, ages 5-15 (snowboarders 7+, and Team Extreme is for advanced skiers 7+).Learn more, sign up,and level up!",
-    "new24": 2.0,
+    "conditions_surface": "Machine Groomed, Packed Powder",
+    "last_updated": "2027-01-01 06:05 AM",
+    "comments": "We are open every day through January 3rd! | Multi-week programs kick off Saturday, January 9! Join us for 8 Saturdays of skiing and snowboarding, from first-timers to seasoned rippers, ages 5-15 (snowboarders 7+, and Team Extreme is for advanced skiers 7+).Learn more, sign up,and level up! | Check out our new online swag store! Visit:ShowdownSwag.com",
+    "new24": 0.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -2098,7 +2099,7 @@
      "windMin": 3.0,
      "windMax": 27.0,
      "gust": 42.0,
-     "words": "Slight Chance Light Snow, Partly Sunny, Slight Chance Light Snow then Mostly Cloudy",
+     "words": "Partly Sunny, Slight Chance Light Snow then Mostly Cloudy, Mostly Cloudy then Slight Chance Light Snow",
      "weekMin": 1.0,
      "weekMax": 2.0
     }
@@ -2108,7 +2109,7 @@
     0.0,
     0.0,
     2.0,
-    2.0
+    0.0
    ],
    "modeled": 13,
    "forecast": {
@@ -2191,7 +2192,7 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2027-01-01 05:01 AM",
+    "last_updated": "2027-01-01 05:11 AM",
     "comments": "Friday 01/015:00 am -Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there and…",
     "new24": 4.0,
     "new48": 11.0,
@@ -2219,8 +2220,8 @@
      "windMax": 28.0,
      "gust": 34.0,
      "words": "Mostly Cloudy, Partly Sunny, Mostly Cloudy then Chance Light Snow",
-     "weekMin": 16.5,
-     "weekMax": 32.2
+     "weekMin": 22.8,
+     "weekMax": 48.2
     }
    },
    "recent": [
@@ -2390,9 +2391,9 @@
      "windMin": 2.0,
      "windMax": 18.0,
      "gust": 41.0,
-     "words": "Mostly Cloudy, Mostly Cloudy then Chance Light Snow, Chance Light Snow",
-     "weekMin": 4.8,
-     "weekMax": 11.5
+     "words": "Mostly Cloudy then Chance Light Snow, Chance Light Snow, Mostly Cloudy then Light Snow",
+     "weekMin": 3.0,
+     "weekMax": 6.8
     }
    },
    "recent": [
@@ -2524,9 +2525,9 @@
      "windMin": 1.0,
      "windMax": 23.0,
      "gust": 42.0,
-     "words": "Mostly Cloudy, Partly Sunny, Partly Cloudy",
-     "weekMin": 0.5,
-     "weekMax": 1.0
+     "words": "Partly Sunny, Partly Cloudy, Partly Sunny then Chance Snow Showers",
+     "weekMin": 0.2,
+     "weekMax": 0.5
     }
    },
    "recent": [
