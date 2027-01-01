@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:50:21+00:00",
+ "generated": "2027-01-01T06:00:26+00:00",
  "places": [
   {
    "id": "turah",
@@ -7,12 +7,12 @@
    "elev": 3399,
    "now": {
     "temp": 29,
-    "text": "Slight Chance Light Snow",
-    "rh": 77,
+    "text": "Chance Light Snow",
+    "rh": 78,
     "wind": 2,
     "gust": 6,
     "dir": "SSE",
-    "time": "2026-12-31T22:00:00-07:00",
+    "time": "2026-12-31T23:00:00-07:00",
     "observed": false,
     "isDay": false
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T22:00:00-07:00",
-     "temp": 29,
-     "rh": 77,
-     "dir": "SSE",
-     "wind": 2,
-     "gust": 6,
-     "pop": 15,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Slight Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2026-12-31T23:00:00-07:00",
      "temp": 29,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Chance Light Snow",
      "day": false
+    },
+    {
+     "t": "2027-01-03T22:00:00-07:00",
+     "temp": 29,
+     "rh": 79,
+     "dir": "SW",
+     "wind": 3,
+     "gust": 7,
+     "pop": 26,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Light Snow",
+     "day": false
     }
    ],
    "alerts": []
@@ -1019,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 25,
-    "text": "Cloudy",
+    "temp": 27,
+    "text": "Mostly Cloudy",
     "rh": 86,
     "wind": 0,
     "gust": null,
     "dir": "N",
-    "time": "2027-01-01T04:55:00+00:00",
+    "time": "2027-01-01T05:30:00+00:00",
     "observed": true,
     "isDay": false
    },
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2026-12-31T22:00:00-07:00",
-     "temp": 27,
-     "rh": 87,
-     "dir": "SE",
-     "wind": 1,
-     "gust": 2,
-     "pop": 17,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Slight Chance Light Snow",
-     "day": false
-    },
     {
      "t": "2026-12-31T23:00:00-07:00",
      "temp": 27,
@@ -2014,6 +2001,19 @@
     {
      "t": "2027-01-03T21:00:00-07:00",
      "temp": 28,
+     "rh": 88,
+     "dir": "SSE",
+     "wind": 1,
+     "gust": 3,
+     "pop": 26,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Chance Light Snow",
+     "day": false
+    },
+    {
+     "t": "2027-01-03T22:00:00-07:00",
+     "temp": 27,
      "rh": 88,
      "dir": "SSE",
      "wind": 1,
