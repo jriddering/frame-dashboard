@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T16:40:19+00:00",
- "snowline": "2027-01-01T16:20:37+00:00",
+ "generated": "2027-01-01T16:50:47+00:00",
+ "snowline": "2027-01-01T16:40:29+00:00",
  "reports": {
   "status": "ok",
   "date": "2027-01-01",
@@ -137,7 +137,7 @@
    {
     "name": "Idaho Panhandle & Cabinets",
     "near": true,
-    "s3": 2.1,
+    "s3": 2.6,
     "s7": 13.4,
     "max7": 26.9,
     "days": [
@@ -147,7 +147,7 @@
      },
      {
       "date": "2027-01-02",
-      "snow": 1.1
+      "snow": 1.3
      },
      {
       "date": "2027-01-03",
@@ -846,8 +846,8 @@
      "depth": 34.0,
      "swe": 8.0,
      "sweNew": null,
-     "temp": 17.8,
-     "observed": "2027-01-01 08:00",
+     "temp": 17.2,
+     "observed": "2027-01-01 09:00",
      "median": "87%"
     },
     "next48": {
@@ -966,8 +966,8 @@
      "depth": 39.0,
      "swe": 9.4,
      "sweNew": null,
-     "temp": 17.2,
-     "observed": "2027-01-01 08:00",
+     "temp": 17.1,
+     "observed": "2027-01-01 09:00",
      "median": "87%"
     },
     "next48": {
@@ -1090,8 +1090,8 @@
      "depth": 41.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 26.6,
-     "observed": "2027-01-01 08:00",
+     "temp": 25.9,
+     "observed": "2027-01-01 09:00",
      "median": "100%"
     },
     "next48": {
@@ -1121,51 +1121,51 @@
     "point": "Lookout Pass",
     "away": 0.5,
     "elev": 4055,
-    "s24": 0.7,
-    "s72": 1.8,
-    "s7": 4.7,
+    "s24": 0.9,
+    "s72": 4.0,
+    "s7": 9.5,
     "days": [
      {
       "date": "2027-01-01",
-      "snow": 0.2,
-      "hi": 31,
+      "snow": 0.1,
+      "hi": 30,
       "lo": 23
      },
      {
       "date": "2027-01-02",
-      "snow": 0.6,
+      "snow": 1.5,
       "hi": 26,
       "lo": 21
      },
      {
       "date": "2027-01-03",
-      "snow": 0.9,
+      "snow": 2.0,
       "hi": 26,
-      "lo": 16
+      "lo": 17
      },
      {
       "date": "2027-01-04",
-      "snow": 0.8,
+      "snow": 1.8,
       "hi": 28,
-      "lo": 22
+      "lo": 23
      },
      {
       "date": "2027-01-05",
-      "snow": 1.1,
-      "hi": 34,
-      "lo": 27
+      "snow": 3.0,
+      "hi": 35,
+      "lo": 26
      },
      {
       "date": "2027-01-06",
       "snow": 0.0,
-      "hi": 37,
+      "hi": 36,
       "lo": 35
      },
      {
       "date": "2027-01-07",
-      "snow": 0.3,
+      "snow": 0.1,
       "hi": 35,
-      "lo": 32
+      "lo": 33
      }
     ]
    },
@@ -1195,9 +1195,9 @@
     "snow_overnight": null,
     "base_depth": null,
     "summit_depth": 25.0,
-    "temp_base": 21.0,
+    "temp_base": 22.0,
     "temp_summit": null,
-    "wind_speed": 7.0,
+    "wind_speed": 8.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -1334,8 +1334,8 @@
      "depth": 26.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 20.8,
-     "observed": "2027-01-01 08:00",
+     "temp": 20.5,
+     "observed": "2027-01-01 09:00",
      "median": "107%"
     },
     "next48": {
@@ -1438,8 +1438,8 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "7",
-    "runs_open": "81",
+    "lifts_open": "3",
+    "runs_open": "23",
     "conditions_surface": "Powder",
     "last_updated": "2027-01-01 06:22 AM",
     "comments": "1/1/27 Happy New Year! Winter is delivering at Silver Mountain! Fresh snowfall and cold temperatures are keeping the powder light, fluffy, and ready for fresh tracks. Chairs 1, 2, 3, 4, and 5 are running, but operations may change depending on conditions. Bundle up, bring your crew, and come enjoy a powder day. Events January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January 15, and Military/911 Discount Week January 25-29. Live music at Noah's Canteen continues every Saturday through March 27th. Come join the fun! Visit https://www.silvermt.com/events/calendar for…",
@@ -1455,7 +1455,7 @@
      "swe": 10.4,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-01 08:00",
+     "observed": "2027-01-01 09:00",
      "median": "144%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 23.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 23.2,
-     "observed": "2027-01-01 08:00",
+     "temp": 23.5,
+     "observed": "2027-01-01 09:00",
      "median": "83%"
     },
     "next48": {
@@ -1592,7 +1592,7 @@
      "windMin": 1.0,
      "windMax": 9.0,
      "gust": 16.0,
-     "words": "Slight Chance Light Snow then Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
+     "words": "Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
      "weekMin": 6.5,
      "weekMax": 13.5
     }
@@ -1769,11 +1769,11 @@
      "triplet": "649:MT:SNTL",
      "new": 0.0,
      "depth": 30.0,
-     "swe": 8.1,
+     "swe": 8.2,
      "sweNew": null,
-     "temp": 24.4,
-     "observed": "2027-01-01 08:00",
-     "median": "99%"
+     "temp": 24.3,
+     "observed": "2027-01-01 09:00",
+     "median": "100%"
     },
     "next48": {
      "snow": 3.7,
@@ -1958,11 +1958,11 @@
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
      "new": 0.0,
-     "depth": 36.0,
+     "depth": 37.0,
      "swe": 9.1,
      "sweNew": null,
-     "temp": 26.4,
-     "observed": "2027-01-01 08:00",
+     "temp": 25.7,
+     "observed": "2027-01-01 09:00",
      "median": "114%"
     },
     "next48": {
@@ -2066,7 +2066,7 @@
     "snow_overnight": 0.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 22.0,
+    "temp_base": 20.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 21.9,
-     "observed": "2027-01-01 08:00",
+     "temp": 23.5,
+     "observed": "2027-01-01 09:00",
      "median": "74%"
     },
     "next48": {
@@ -2203,22 +2203,22 @@
      "triplet": "738:ID:SNTL",
      "new": 0.0,
      "depth": 67.0,
-     "swe": 19.0,
+     "swe": 19.1,
      "sweNew": null,
-     "temp": 21.4,
-     "observed": "2027-01-01 08:00",
-     "median": "103%"
+     "temp": 21.2,
+     "observed": "2027-01-01 09:00",
+     "median": "104%"
     },
     "next48": {
-     "snow": 22.2,
-     "water": 2.34,
-     "hi": 29.0,
-     "lo": 16.0,
-     "chance": 99.0,
-     "level": 1969.0,
+     "snow": 26.0,
+     "water": 2.71,
+     "hi": 30.0,
+     "lo": 15.0,
+     "chance": 98.0,
+     "level": 2205.0,
      "windMin": 3.0,
-     "windMax": 29.0,
-     "gust": 35.0,
+     "windMax": 28.0,
+     "gust": 34.0,
      "words": "Partly Sunny, Light Snow Likely, Mostly Cloudy",
      "weekMin": 22.8,
      "weekMax": 48.2
@@ -2352,22 +2352,22 @@
    "miles": 242,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 4.0,
+    "snow_24h_base": 3.0,
     "snow_48h_summit": null,
-    "snow_48h_base": 4.0,
-    "snow_overnight": 0.0,
-    "base_depth": 39.0,
+    "snow_48h_base": 6.0,
+    "snow_overnight": 3.0,
+    "base_depth": 37.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": "30 of 40",
+    "lifts_open": "32 of 40",
     "runs_open": "272 of 318",
     "conditions_surface": null,
-    "last_updated": "2027-01-01 09:00 AM",
+    "last_updated": "2027-01-01 09:36 AM",
     "comments": "Friday, January 1st, 6:50am. Good morning Big Sky, this is Eli with your daily conditions report. Surprise, fresh snow overnight, the resort gained about 2\" inches of new accumulation. Snow showers will slow down this morning leading into mostly cloudy skies today but with the chance of some sun poking through the clouds mid morning. Temperatures are ideal for a winter day. Currently it is 22°F at Mountain Village and will reach a daytime high of 26°F and mid mountain high of 23°F. At the peak temperatures are currently 14°F, and will drop to 12°F during the day. Last chair, first tune. Catch…",
-    "new24": 4.0,
-    "new48": 4.0,
+    "new24": 3.0,
+    "new48": 6.0,
     "status": "Open",
     "station": {
      "name": "Lone Mountain",
@@ -2377,17 +2377,17 @@
      "depth": 31.0,
      "swe": 7.6,
      "sweNew": null,
-     "temp": 20.8,
-     "observed": "2027-01-01 08:00",
+     "temp": 19.8,
+     "observed": "2027-01-01 09:00",
      "median": "97%"
     },
     "next48": {
-     "snow": 4.7,
-     "water": 0.34,
+     "snow": 4.4,
+     "water": 0.32,
      "hi": 26.0,
      "lo": 12.0,
      "chance": 92.0,
-     "level": 4724.0,
+     "level": 4751.0,
      "windMin": 2.0,
      "windMax": 18.0,
      "gust": 41.0,
@@ -2401,7 +2401,7 @@
     0.0,
     0.0,
     2.0,
-    4.0
+    3.0
    ],
    "modeled": 22,
    "forecast": {
@@ -2511,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 26.4,
-     "observed": "2027-01-01 08:00",
+     "temp": 28.0,
+     "observed": "2027-01-01 09:00",
      "median": "53%"
     },
     "next48": {
