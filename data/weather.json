@@ -1,20 +1,20 @@
 {
- "generated": "2027-01-01T12:50:39+00:00",
+ "generated": "2027-01-01T13:00:29+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 27,
-    "text": "Mostly Cloudy",
-    "rh": 78,
+    "temp": 26,
+    "text": "Partly Sunny",
+    "rh": 79,
     "wind": 2,
-    "gust": 6,
-    "dir": "SSW",
-    "time": "2027-01-01T05:00:00-07:00",
+    "gust": 7,
+    "dir": "S",
+    "time": "2027-01-01T06:00:00-07:00",
     "observed": false,
-    "isDay": false
+    "isDay": true
    },
    "days": [
     {
@@ -23,7 +23,7 @@
      "lo": 29,
      "text": "Partly Sunny",
      "pop": 57,
-     "snow": 0.1
+     "snow": 0.3
     },
     {
      "date": "2027-01-02",
@@ -31,15 +31,15 @@
      "lo": 20,
      "text": "Light Snow",
      "pop": 96,
-     "snow": 1.7
+     "snow": 1.9
     },
     {
      "date": "2027-01-03",
      "hi": 33,
      "lo": 26,
-     "text": "Partly Sunny then Chance Light Snow",
+     "text": "Patchy Freezing Fog then Chance Light Snow",
      "pop": 33,
-     "snow": 0.3
+     "snow": 0.4
     },
     {
      "date": "2027-01-04",
@@ -76,19 +76,6 @@
    ],
    "hours": [
     {
-     "t": "2027-01-01T05:00:00-07:00",
-     "temp": 27,
-     "rh": 78,
-     "dir": "SSW",
-     "wind": 2,
-     "gust": 6,
-     "pop": 6,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": false
-    },
-    {
      "t": "2027-01-01T06:00:00-07:00",
      "temp": 26,
      "rh": 79,
@@ -103,7 +90,7 @@
     },
     {
      "t": "2027-01-01T07:00:00-07:00",
-     "temp": 27,
+     "temp": 26,
      "rh": 79,
      "dir": "SSW",
      "wind": 2,
@@ -116,7 +103,7 @@
     },
     {
      "t": "2027-01-01T08:00:00-07:00",
-     "temp": 26,
+     "temp": 25,
      "rh": 80,
      "dir": "SSE",
      "wind": 2,
@@ -240,7 +227,7 @@
      "gust": 7,
      "pop": 3,
      "wet": 0.002,
-     "snow": 0.02,
+     "snow": 0.03,
      "text": "Mostly Cloudy",
      "day": true
     },
@@ -253,7 +240,7 @@
      "gust": 8,
      "pop": 12,
      "wet": 0.002,
-     "snow": 0.02,
+     "snow": 0.03,
      "text": "Mostly Cloudy",
      "day": false
     },
@@ -266,20 +253,20 @@
      "gust": 9,
      "pop": 16,
      "wet": 0.002,
-     "snow": 0.02,
-     "text": "Mostly Cloudy",
+     "snow": 0.03,
+     "text": "Slight Chance Light Snow",
      "day": false
     },
     {
      "t": "2027-01-01T20:00:00-07:00",
-     "temp": 29,
+     "temp": 30,
      "rh": 79,
      "dir": "E",
      "wind": 5,
      "gust": 10,
      "pop": 17,
      "wet": 0.002,
-     "snow": 0.02,
+     "snow": 0.03,
      "text": "Slight Chance Light Snow",
      "day": false
     },
@@ -292,7 +279,7 @@
      "gust": 10,
      "pop": 29,
      "wet": 0.002,
-     "snow": 0.02,
+     "snow": 0.03,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -305,20 +292,20 @@
      "gust": 12,
      "pop": 51,
      "wet": 0.002,
-     "snow": 0.02,
+     "snow": 0.03,
      "text": "Chance Light Snow",
      "day": false
     },
     {
      "t": "2027-01-01T23:00:00-07:00",
-     "temp": 30,
+     "temp": 31,
      "rh": 79,
      "dir": "E",
      "wind": 5,
      "gust": 12,
      "pop": 54,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -331,7 +318,7 @@
      "gust": 12,
      "pop": 57,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Light Snow Likely",
      "day": false
     },
@@ -344,7 +331,7 @@
      "gust": 12,
      "pop": 51,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -357,7 +344,7 @@
      "gust": 10,
      "pop": 30,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -370,7 +357,7 @@
      "gust": 10,
      "pop": 18,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Slight Chance Light Snow",
      "day": false
     },
@@ -383,7 +370,7 @@
      "gust": 9,
      "pop": 53,
      "wet": 0.005,
-     "snow": 0.03,
+     "snow": 0.05,
      "text": "Chance Light Snow",
      "day": false
     },
@@ -428,7 +415,7 @@
     },
     {
      "t": "2027-01-02T08:00:00-07:00",
-     "temp": 31,
+     "temp": 32,
      "rh": 83,
      "dir": "E",
      "wind": 1,
@@ -474,7 +461,7 @@
      "gust": 9,
      "pop": 95,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
@@ -487,7 +474,7 @@
      "gust": 9,
      "pop": 96,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
@@ -500,7 +487,7 @@
      "gust": 9,
      "pop": 96,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
@@ -513,20 +500,20 @@
      "gust": 12,
      "pop": 96,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
     {
      "t": "2027-01-02T15:00:00-07:00",
-     "temp": 34,
+     "temp": 33,
      "rh": 83,
      "dir": "W",
      "wind": 5,
      "gust": 12,
      "pop": 88,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
@@ -539,7 +526,7 @@
      "gust": 12,
      "pop": 78,
      "wet": 0.017,
-     "snow": 0.17,
+     "snow": 0.18,
      "text": "Light Snow",
      "day": true
     },
@@ -584,7 +571,7 @@
     },
     {
      "t": "2027-01-02T20:00:00-07:00",
-     "temp": 31,
+     "temp": 30,
      "rh": 80,
      "dir": "WSW",
      "wind": 5,
@@ -610,7 +597,7 @@
     },
     {
      "t": "2027-01-02T22:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 80,
      "dir": "WSW",
      "wind": 5,
@@ -623,7 +610,7 @@
     },
     {
      "t": "2027-01-02T23:00:00-07:00",
-     "temp": 29,
+     "temp": 28,
      "rh": 80,
      "dir": "WSW",
      "wind": 3,
@@ -636,7 +623,7 @@
     },
     {
      "t": "2027-01-03T00:00:00-07:00",
-     "temp": 28,
+     "temp": 27,
      "rh": 80,
      "dir": "WSW",
      "wind": 3,
@@ -649,7 +636,7 @@
     },
     {
      "t": "2027-01-03T01:00:00-07:00",
-     "temp": 28,
+     "temp": 26,
      "rh": 79,
      "dir": "WSW",
      "wind": 3,
@@ -657,24 +644,11 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
      "t": "2027-01-03T02:00:00-07:00",
-     "temp": 27,
-     "rh": 79,
-     "dir": "SW",
-     "wind": 3,
-     "gust": 8,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": false
-    },
-    {
-     "t": "2027-01-03T03:00:00-07:00",
      "temp": 26,
      "rh": 79,
      "dir": "SW",
@@ -683,12 +657,25 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
+     "day": false
+    },
+    {
+     "t": "2027-01-03T03:00:00-07:00",
+     "temp": 24,
+     "rh": 79,
+     "dir": "SW",
+     "wind": 3,
+     "gust": 8,
+     "pop": 0,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
      "t": "2027-01-03T04:00:00-07:00",
-     "temp": 25,
+     "temp": 23,
      "rh": 78,
      "dir": "SW",
      "wind": 3,
@@ -696,12 +683,12 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
      "t": "2027-01-03T05:00:00-07:00",
-     "temp": 24,
+     "temp": 22,
      "rh": 78,
      "dir": "SSE",
      "wind": 2,
@@ -709,12 +696,12 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
      "t": "2027-01-03T06:00:00-07:00",
-     "temp": 23,
+     "temp": 21,
      "rh": 78,
      "dir": "SSE",
      "wind": 2,
@@ -722,12 +709,12 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
      "t": "2027-01-03T07:00:00-07:00",
-     "temp": 22,
+     "temp": 20,
      "rh": 79,
      "dir": "SSE",
      "wind": 2,
@@ -735,12 +722,12 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
      "t": "2027-01-03T08:00:00-07:00",
-     "temp": 22,
+     "temp": 20,
      "rh": 79,
      "dir": "SE",
      "wind": 3,
@@ -748,12 +735,12 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
      "t": "2027-01-03T09:00:00-07:00",
-     "temp": 23,
+     "temp": 21,
      "rh": 78,
      "dir": "SE",
      "wind": 3,
@@ -766,7 +753,7 @@
     },
     {
      "t": "2027-01-03T10:00:00-07:00",
-     "temp": 24,
+     "temp": 23,
      "rh": 77,
      "dir": "SE",
      "wind": 3,
@@ -779,14 +766,14 @@
     },
     {
      "t": "2027-01-03T11:00:00-07:00",
-     "temp": 26,
+     "temp": 25,
      "rh": 75,
      "dir": "ESE",
      "wind": 2,
      "gust": 8,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Partly Sunny",
      "day": true
     },
@@ -799,20 +786,20 @@
      "gust": 8,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Partly Sunny",
      "day": true
     },
     {
      "t": "2027-01-03T13:00:00-07:00",
-     "temp": 31,
+     "temp": 30,
      "rh": 70,
      "dir": "ESE",
      "wind": 2,
      "gust": 8,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Partly Sunny",
      "day": true
     },
@@ -825,7 +812,7 @@
      "gust": 6,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Mostly Cloudy",
      "day": true
     },
@@ -838,20 +825,20 @@
      "gust": 6,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Mostly Cloudy",
      "day": true
     },
     {
      "t": "2027-01-03T16:00:00-07:00",
-     "temp": 33,
+     "temp": 32,
      "rh": 71,
      "dir": "SSE",
      "wind": 2,
      "gust": 6,
      "pop": 1,
      "wet": 0.002,
-     "snow": 0.0,
+     "snow": 0.02,
      "text": "Mostly Cloudy",
      "day": true
     },
@@ -870,7 +857,7 @@
     },
     {
      "t": "2027-01-03T18:00:00-07:00",
-     "temp": 32,
+     "temp": 31,
      "rh": 75,
      "dir": "SW",
      "wind": 1,
@@ -883,7 +870,7 @@
     },
     {
      "t": "2027-01-03T19:00:00-07:00",
-     "temp": 31,
+     "temp": 30,
      "rh": 77,
      "dir": "SW",
      "wind": 1,
@@ -896,7 +883,7 @@
     },
     {
      "t": "2027-01-03T20:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 79,
      "dir": "SW",
      "wind": 2,
@@ -909,7 +896,7 @@
     },
     {
      "t": "2027-01-03T21:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 80,
      "dir": "SW",
      "wind": 2,
@@ -948,7 +935,7 @@
     },
     {
      "t": "2027-01-04T00:00:00-07:00",
-     "temp": 29,
+     "temp": 28,
      "rh": 78,
      "dir": "SW",
      "wind": 2,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Cloudy",
      "day": false
+    },
+    {
+     "t": "2027-01-04T05:00:00-07:00",
+     "temp": 27,
+     "rh": 77,
+     "dir": "S",
+     "wind": 3,
+     "gust": 9,
+     "pop": 8,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
     }
    ],
    "alerts": []
@@ -1027,7 +1027,7 @@
     "dir": "ENE",
     "time": "2027-01-01T12:20:00+00:00",
     "observed": true,
-    "isDay": false
+    "isDay": true
    },
    "days": [
     {
@@ -1088,19 +1088,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T05:00:00-07:00",
-     "temp": 24,
-     "rh": 89,
-     "dir": "",
-     "wind": 0,
-     "gust": 1,
-     "pop": 7,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": false
-    },
     {
      "t": "2027-01-01T06:00:00-07:00",
      "temp": 22,
@@ -2018,6 +2005,19 @@
      "dir": "S",
      "wind": 1,
      "gust": 2,
+     "pop": 10,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Cloudy",
+     "day": false
+    },
+    {
+     "t": "2027-01-04T05:00:00-07:00",
+     "temp": 24,
+     "rh": 90,
+     "dir": "S",
+     "wind": 1,
+     "gust": 3,
      "pop": 10,
      "wet": 0.0,
      "snow": 0.0,
