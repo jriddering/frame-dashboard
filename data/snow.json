@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:40:19+00:00",
+ "generated": "2027-01-01T15:45:23+00:00",
  "snowline": "2027-01-01T15:11:24+00:00",
  "reports": {
   "status": "ok",
@@ -722,8 +722,8 @@
      "depth": 41.0,
      "swe": 11.0,
      "sweNew": null,
-     "temp": 19.6,
-     "observed": "2027-01-01 07:00",
+     "temp": 18.9,
+     "observed": "2027-01-01 08:00",
      "median": "83%"
     },
     "next48": {
@@ -846,8 +846,8 @@
      "depth": 34.0,
      "swe": 8.0,
      "sweNew": null,
-     "temp": 19.0,
-     "observed": "2027-01-01 07:00",
+     "temp": 17.8,
+     "observed": "2027-01-01 08:00",
      "median": "87%"
     },
     "next48": {
@@ -966,8 +966,8 @@
      "depth": 39.0,
      "swe": 9.4,
      "sweNew": null,
-     "temp": 16.5,
-     "observed": "2027-01-01 07:00",
+     "temp": 17.2,
+     "observed": "2027-01-01 08:00",
      "median": "87%"
     },
     "next48": {
@@ -1091,7 +1091,7 @@
      "swe": 10.0,
      "sweNew": null,
      "temp": 26.6,
-     "observed": "2027-01-01 07:00",
+     "observed": "2027-01-01 08:00",
      "median": "100%"
     },
     "next48": {
@@ -1214,8 +1214,8 @@
      "depth": 21.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 23.5,
-     "observed": "2027-01-01 06:00",
+     "temp": 23.9,
+     "observed": "2027-01-01 07:00",
      "median": "100%"
     },
     "next48": {
@@ -1334,8 +1334,8 @@
      "depth": 26.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 21.7,
-     "observed": "2027-01-01 07:00",
+     "temp": 20.8,
+     "observed": "2027-01-01 08:00",
      "median": "107%"
     },
     "next48": {
@@ -1455,7 +1455,7 @@
      "swe": 10.4,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-01 07:00",
+     "observed": "2027-01-01 08:00",
      "median": "144%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 23.0,
      "swe": 5.0,
      "sweNew": null,
-     "temp": 22.5,
-     "observed": "2027-01-01 07:00",
+     "temp": 23.2,
+     "observed": "2027-01-01 08:00",
      "median": "83%"
     },
     "next48": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 24.6,
-     "observed": "2027-01-01 07:00",
+     "temp": 24.4,
+     "observed": "2027-01-01 08:00",
      "median": "99%"
     },
     "next48": {
@@ -1939,7 +1939,7 @@
     "snow_48h_summit": null,
     "snow_48h_base": null,
     "snow_overnight": 0.0,
-    "base_depth": 45.0,
+    "base_depth": 46.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
@@ -1947,9 +1947,8 @@
     "lifts_open": "10 of 10",
     "runs_open": null,
     "conditions_surface": "Packed Powder",
-    "last_updated": "2027-01-01 07:22 AM",
+    "last_updated": "2027-01-01 08:41 AM",
     "comments": "Primary Condition: Packed Powder | Secondary Condition: Groomed",
-    "stale": true,
     "new24": 3.0,
     "new48": null,
     "status": "Open",
@@ -1958,11 +1957,11 @@
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
      "new": 1.0,
-     "depth": 37.0,
+     "depth": 36.0,
      "swe": 9.1,
      "sweNew": null,
-     "temp": 26.8,
-     "observed": "2027-01-01 07:00",
+     "temp": 26.4,
+     "observed": "2027-01-01 08:00",
      "median": "114%"
     },
     "next48": {
@@ -2066,7 +2065,7 @@
     "snow_overnight": 0.0,
     "base_depth": 18.0,
     "summit_depth": 28.0,
-    "temp_base": 20.0,
+    "temp_base": 22.0,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "4 of 4",
@@ -2085,8 +2084,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 21.6,
-     "observed": "2027-01-01 07:00",
+     "temp": 21.9,
+     "observed": "2027-01-01 08:00",
      "median": "74%"
     },
     "next48": {
@@ -2202,11 +2201,11 @@
      "elev": 6090.0,
      "triplet": "738:ID:SNTL",
      "new": 0.0,
-     "depth": 66.0,
+     "depth": 67.0,
      "swe": 19.0,
      "sweNew": null,
-     "temp": 22.3,
-     "observed": "2027-01-01 07:00",
+     "temp": 21.4,
+     "observed": "2027-01-01 08:00",
      "median": "103%"
     },
     "next48": {
@@ -2313,7 +2312,7 @@
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
-    "lifts_open": null,
+    "lifts_open": "9",
     "runs_open": "123",
     "conditions_surface": null,
     "last_updated": "2027-01-01 07:48 AM",
@@ -2352,7 +2351,7 @@
    "miles": 242,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 3.0,
+    "snow_24h_base": 4.0,
     "snow_48h_summit": null,
     "snow_48h_base": 4.0,
     "snow_overnight": 0.0,
@@ -2364,9 +2363,9 @@
     "lifts_open": "0 of 40",
     "runs_open": "272 of 318",
     "conditions_surface": null,
-    "last_updated": "2027-01-01 08:07 AM",
+    "last_updated": "2027-01-01 08:33 AM",
     "comments": "Friday, January 1st, 6:50am. Good morning Big Sky, this is Eli with your daily conditions report. Surprise, fresh snow overnight, the resort gained about 2\" inches of new accumulation. Snow showers will slow down this morning leading into mostly cloudy skies today but with the chance of some sun poking through the clouds mid morning. Temperatures are ideal for a winter day. Currently it is 22°F at Mountain Village and will reach a daytime high of 26°F and mid mountain high of 23°F. At the peak temperatures are currently 14°F, and will drop to 12°F during the day. Last chair, first tune. Catch…",
-    "new24": 3.0,
+    "new24": 4.0,
     "new48": 4.0,
     "status": "Open",
     "station": {
@@ -2377,8 +2376,8 @@
      "depth": 31.0,
      "swe": 7.6,
      "sweNew": null,
-     "temp": 21.4,
-     "observed": "2027-01-01 07:00",
+     "temp": 20.8,
+     "observed": "2027-01-01 08:00",
      "median": "97%"
     },
     "next48": {
@@ -2401,7 +2400,7 @@
     0.0,
     0.0,
     2.0,
-    3.0
+    4.0
    ],
    "modeled": 22,
    "forecast": {
@@ -2511,8 +2510,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 28.6,
-     "observed": "2027-01-01 07:00",
+     "temp": 26.4,
+     "observed": "2027-01-01 08:00",
      "median": "53%"
     },
     "next48": {
