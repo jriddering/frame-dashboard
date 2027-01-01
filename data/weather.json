@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:20:18+00:00",
+ "generated": "2027-01-01T11:30:32+00:00",
  "places": [
   {
    "id": "turah",
@@ -2029,34 +2029,83 @@
   }
  ],
  "discussion": {
-  "issued": "2026-12-31T21:33:00+00:00",
+  "issued": "2027-01-01T11:19:00+00:00",
   "sections": [
    {
     "title": "Discussion",
     "rows": [
      [
+      "h",
+      "Key messages"
+     ],
+     [
+      "li",
+      "Lingering slick spots this New Year's morning, particularly across central Idaho and northwest Montana. Most locations will see a break in precipitation this afternoon."
+     ],
+     [
+      "li",
+      "Snow returns later this evening over Lemhi County then remainder of region tonight through Saturday. Slick travel with reduced visibility is expected."
+     ],
+     [
+      "li",
+      "Another system brings snow to the region later Sunday into Monday morning."
+     ],
+     [
+      "li",
+      "An atmospheric river Tuesday night into Wednesday could deliver substantial mountain precipitation, with the potential for multiple inches of water equivalent across favored terrain. Rains could reach 6,000 feet or higher, with passes receiving snow at times."
+     ],
+     [
+      "li",
+      "Sheltered valleys of northwest Montana, including Libby and Eureka, and high valley locations of central Idaho and southwest Montana could experience periods of freezing rain during the transition to warmer conditions, then successive nights could be slick at times."
+     ]
+    ]
+   },
+   {
+    "title": "Discussion",
+    "rows": [
+     [
       "p",
-      "-Brief wave of moisture to start off the New Year with a wintry mix possible in the valleys"
+      "The Pacific storm factory isn't taking New Year's Day off, although the Northern Rockies will enjoy a brief intermission. An impressive succession of powerful Pacific storm systems are expected to impact the west coast through next week. A persistent trough over the northeast Pacific will periodically tap into subtropical moisture, with the track of individual disturbances determining just how much moisture reaches the Northern Rockies."
      ],
      [
       "p",
-      "-Mostly widespread light snow at all elevations from tomorrow evening through Saturday afternoon"
+      "Following a mild and wet November, a colder and snowier stretch through mid-December helped build mountain snowpack and delivered a white Christmas to many valley locations. As we turn the calendar to 2027, the pattern is once again becoming more favorable for intrusions of warmer, moisture-laden Pacific air."
      ],
      [
       "p",
-      "-Active pattern continues, with a warm up looking likely mid next week"
+      "An exiting disturbance will leave behind a few slick spots this morning, particularly across central Idaho and northwest Montana. A brief ridge of high pressure builds over the region this afternoon, bringing a break in precipitation. Partial clearing this evening will allow temperatures to fall quickly, with single digits possible around Polebridge and sheltered mountain valleys across northwest Montana and central Idaho. Increasing clouds after midnight will help put the brakes on further cooling."
      ],
      [
       "p",
-      "Road conditions have improved some since this mornings freezing rain in the valleys. Icy spots still remain and any melting will refreeze tonight. Another brief round of moisture is expected to arrive tonight right around when we switch over to 2027. Some light freezing rain may mix in with the snow to start in the Western Montana valleys. Any freezing rain will quickly change over to snow as the atmosphere cools, where 1/2 of snow is possible. The mountain passes will stay all snow with around 1 of accumulation."
+      "Tonight through Saturday brings another round of snow just in time for holiday travelers heading home. Moisture associated with the storm impacting southern California today will spread northward into the Northern Rockies. Meanwhile, a mid-level area of low pressure tracking from eastern Oregon toward Lewiston will help lift warmer, moist air over the colder air already in place."
      ],
      [
       "p",
-      "By New Years morning, some valley fog is likely in Western Montana. Then after the morning and afternoon lull the next and more widespread precipitation is expected to arrive. It will be arriving along a warm front from the south, first impacting Lemhi county, ID in the late morning before progressing north over the evening. All elevations are likely to stay as snow, however the Montana Valleys have a low chance of freezing rain mixing in to start. A cold front will arrive in the early afternoon Saturday helping reinforce the snowfall. Recent models have trended slightly up on snow amounts for North-Central Idaho and West-Central Montana in the higher elevations. Valleys are expected to see around 1-3, whereas mountain passes will see around 2-6. Some winter highlights might be needed where higher amounts are expected."
+      "Snow will develop across central Idaho and portions of western Montana around daybreak Saturday. The probability of receiving more than an inch of snow Saturday is high across much of the Northern Rockies, with many valleys expected to pick up 1 to 3 inches and mountain passes seeing roughly 2 to 6 inches. Given the cold start to the day, even modest snowfall amounts will create travel difficulties."
      ],
      [
       "p",
-      "Looking more long term, some valley fog is possible in the valleys Sunday morning. More waves of moisture are likely over at least the next week with the threat of even more light freezing rain in the valleys. By mid next week, temperature will warm up to above average with rising snow levels. Snow levels may even rise above the mountain passes for a day or two. There is no long term dry stretch lasting more than a day or two in the forecast."
+      "Patchy valley fog or low stratus may develop Sunday morning behind the departing system. There could be a brief lull in the precipitation before another system brings snow by the evening hours. The focus of the precipitation is more over central Idaho and passes along the Montana/Idaho border."
+     ],
+     [
+      "p",
+      "The most significant weather system of the upcoming week takes aim at the Northern Rockies Tuesday night into Wednesday. A deep trough over the eastern Pacific will help direct an atmospheric river into the Pacific Northwest and Northern Rockies, bringing an impressive combination of moisture, warmth, and wind."
+     ],
+     [
+      "p",
+      "Favored mountain ranges, particularly in northwest Montana, carry the potential for multiple inches of water equivalent depending on the duration of the moisture plume."
+     ],
+     [
+      "p",
+      "Perhaps the most notable aspect of this system will be how far up the mountains the rain reaches. Freezing levels approach 6,000 to 6,500 feet. Heavier precipitation rates could periodically bring snow levels lower. Rain falling on an established snowpack could extend well into the mountains, including several mountain passes, while higher elevations receive heavy, dense snow."
+     ],
+     [
+      "p",
+      "One potential wrinkle involves the sheltered valleys of northwest Montana, particularly the Kootenai and Tobacco valleys (including Libby and Eureka). Should shallow cold air remain trapped beneath the incoming warmer air, a period of freezing rain could develop before temperatures climb above freezing. The duration of this threat will depend on how efficiently the incoming winds dislodge the colder valley air."
+     ],
+     [
+      "p",
+      "Other areas could be affected by mixed precipitation. Even though highs could reach the 40s during the day, at night cooling temperatures into the 30s combined with a cold ground could cause re-freeze of surfaces."
      ]
     ]
    },
@@ -2065,7 +2114,15 @@
     "rows": [
      [
       "p",
-      "Increasing mid to high level clouds will occur this afternoon and evening ahead of an approaching weak wave of energy moving up from the southwest. Very light precipitation is anticipated through north central Idaho, and much of western Montana, especially along and west of Highway 93. Precipitation looks most likely between 01/0400z and 01/1000z. Most locations will see light snowfall, however KMSO, KHRF and lower valleys in north central Idaho may see a brief period of mixed precipitation or freezing rain. Anticipated widespread MVFR conditions, locally lowering to IFR for brief periods of time. Precipitation will come to an end by 01/1200z however valley fog will be possible tomorrow morning, most likely between 01/1400z and 01/1800z."
+      "Lingering snow showers and associated MVFR/IFR conditions across north-central Idaho and northwest Montana will gradually diminish through 01/15Z as a disturbance exits the region. Mountain obscuration will improve as transient ridging builds overhead, with predominantly VFR conditions this afternoon into early evening."
+     ],
+     [
+      "p",
+      "Partial clearing this evening may allow patchy freezing fog or low stratus to develop near KGPI, KMSO, and KBTM between 02/03Z and 02/08Z, before increasing mid-level cloud cover after 02/07Z limits further radiational cooling."
+     ],
+     [
+      "p",
+      "The next disturbance will spread lowering ceilings and snow northward Saturday morning. Periods of MVFR to LIFR visibility and widespread mountain obscuration are expected, with heavier precipitation near and south of KSMN."
      ]
     ]
    },
