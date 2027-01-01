@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:10:18+00:00",
+ "generated": "2027-01-01T13:20:24+00:00",
  "places": [
   {
    "id": "turah",
@@ -1081,7 +1081,7 @@
     {
      "date": "2027-01-07",
      "hi": 42,
-     "lo": 32,
+     "lo": null,
      "text": "Rain And Snow Likely",
      "pop": 57,
      "snow": 0.0
