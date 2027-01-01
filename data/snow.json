@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:40:25+00:00",
+ "generated": "2027-01-01T13:50:23+00:00",
  "snowline": "2027-01-01T12:50:50+00:00",
  "reports": {
   "status": "ok",
@@ -843,11 +843,11 @@
      "elev": 7840.0,
      "triplet": "850:MT:SNTL",
      "new": 0.0,
-     "depth": 35.0,
+     "depth": 34.0,
      "swe": 8.0,
      "sweNew": null,
-     "temp": 21.0,
-     "observed": "2027-01-01 05:00",
+     "temp": 20.1,
+     "observed": "2027-01-01 06:00",
      "median": "87%"
     },
     "next48": {
@@ -966,8 +966,8 @@
      "depth": 39.0,
      "swe": 9.4,
      "sweNew": null,
-     "temp": 19.9,
-     "observed": "2027-01-01 05:00",
+     "temp": 17.8,
+     "observed": "2027-01-01 06:00",
      "median": "87%"
     },
     "next48": {
@@ -1090,8 +1090,8 @@
      "depth": 41.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 26.4,
-     "observed": "2027-01-01 05:00",
+     "temp": 26.6,
+     "observed": "2027-01-01 06:00",
      "median": "100%"
     },
     "next48": {
@@ -1331,11 +1331,11 @@
      "elev": 7030.0,
      "triplet": "903:MT:SNTL",
      "new": 0.0,
-     "depth": 27.0,
+     "depth": 26.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 23.4,
-     "observed": "2027-01-01 05:00",
+     "temp": 22.3,
+     "observed": "2027-01-01 06:00",
      "median": "107%"
     },
     "next48": {
@@ -1455,7 +1455,7 @@
      "swe": 10.4,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-01 05:00",
+     "observed": "2027-01-01 06:00",
      "median": "144%"
     },
     "next48": {
@@ -1552,7 +1552,7 @@
    "name": "Big Mountain",
    "miles": 144,
    "report": {
-    "snow_24h_summit": 5.0,
+    "snow_24h_summit": 2.0,
     "snow_24h_base": 1.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
@@ -1565,9 +1565,9 @@
     "lifts_open": "12 of 13",
     "runs_open": "112",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 06:00 AM",
+    "last_updated": "2027-01-01 06:00 AM",
     "comments": "Season total: 119\"",
-    "new24": 5.0,
+    "new24": 2.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1575,11 +1575,11 @@
      "elev": 4340.0,
      "triplet": "469:MT:SNTL",
      "new": 0.0,
-     "depth": 22.0,
+     "depth": 23.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 21.2,
-     "observed": "2027-01-01 05:00",
+     "temp": 21.7,
+     "observed": "2027-01-01 06:00",
      "median": "82%"
     },
     "next48": {
@@ -1602,7 +1602,7 @@
     0.0,
     0.0,
     3.0,
-    5.0
+    2.0
    ],
    "modeled": 20,
    "forecast": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 21.6,
-     "observed": "2027-01-01 05:00",
+     "temp": 25.0,
+     "observed": "2027-01-01 06:00",
      "median": "99%"
     },
     "next48": {
@@ -1958,11 +1958,11 @@
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
      "new": 1.0,
-     "depth": 37.0,
+     "depth": 36.0,
      "swe": 9.1,
      "sweNew": null,
-     "temp": 27.5,
-     "observed": "2027-01-01 05:00",
+     "temp": 27.3,
+     "observed": "2027-01-01 06:00",
      "median": "114%"
     },
     "next48": {
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 21.6,
-     "observed": "2027-01-01 05:00",
+     "temp": 21.2,
+     "observed": "2027-01-01 06:00",
      "median": "74%"
     },
     "next48": {
@@ -2192,8 +2192,8 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2027-01-01 05:11 AM",
-    "comments": "Friday 01/015:00 am -Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there and…",
+    "last_updated": "2027-01-01 05:38 AM",
+    "comments": "Friday 01/01/20275:00 am Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there…",
     "new24": 4.0,
     "new48": 11.0,
     "status": "Open",
@@ -2205,8 +2205,8 @@
      "depth": 66.0,
      "swe": 19.0,
      "sweNew": null,
-     "temp": 22.6,
-     "observed": "2027-01-01 05:00",
+     "temp": 22.1,
+     "observed": "2027-01-01 06:00",
      "median": "103%"
     },
     "next48": {
@@ -2303,12 +2303,12 @@
    "name": "Fernie",
    "miles": 234,
    "report": {
-    "snow_24h_summit": 5.1,
-    "snow_24h_base": 5.1,
-    "snow_48h_summit": 5.1,
-    "snow_48h_base": 5.1,
-    "snow_overnight": 3.5,
-    "base_depth": 57.9,
+    "snow_24h_summit": 1.2,
+    "snow_24h_base": 1.2,
+    "snow_48h_summit": 6.3,
+    "snow_48h_base": 6.3,
+    "snow_overnight": 1.2,
+    "base_depth": 58.3,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
@@ -2316,10 +2316,10 @@
     "lifts_open": null,
     "runs_open": "123",
     "conditions_surface": null,
-    "last_updated": "2026-12-31 10:33 AM",
+    "last_updated": "2027-01-01 07:26 AM",
     "comments": "UPDATE: Timber and White Pass Chairs 9:19AM The Timber and White Pass Chairs will be on standby until approximately 9:45am. Please check back for any future updates. UPDATE: Timber and White Pass Chairs 9:45AM The Timber and White Pass chairs are now loading public. Enjoy! HAPPY HOLIDAYS, EVERYONE! The Bear Rail Park is now open with 5 features! Today we will be operating all lifts (except Polar as there's too much snow up there). Remember it's still early season, so please ski and ride with car",
-    "new24": 5.1,
-    "new48": 5.1,
+    "new24": 1.2,
+    "new48": 6.3,
     "status": "Open",
     "station": {
      "name": "Morrissey Ridge",
@@ -2340,7 +2340,7 @@
     0.0,
     0.0,
     5.1,
-    5.1
+    1.2
    ],
    "modeled": null,
    "forecast": null,
@@ -2374,12 +2374,12 @@
      "elev": 8810.0,
      "triplet": "590:MT:SNTL",
      "new": 0.0,
-     "depth": 30.0,
-     "swe": 7.5,
+     "depth": 31.0,
+     "swe": 7.6,
      "sweNew": null,
-     "temp": 21.9,
-     "observed": "2027-01-01 05:00",
-     "median": "96%"
+     "temp": 21.6,
+     "observed": "2027-01-01 06:00",
+     "median": "97%"
     },
     "next48": {
      "snow": 4.7,
@@ -2511,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 29.3,
-     "observed": "2027-01-01 05:00",
+     "temp": 27.9,
+     "observed": "2027-01-01 06:00",
      "median": "53%"
     },
     "next48": {
