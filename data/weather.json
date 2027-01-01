@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:00:29+00:00",
+ "generated": "2027-01-01T13:10:18+00:00",
  "places": [
   {
    "id": "turah",
@@ -68,7 +68,7 @@
     {
      "date": "2027-01-07",
      "hi": 44,
-     "lo": null,
+     "lo": 34,
      "text": "Chance Rain And Snow",
      "pop": 54,
      "snow": 0.0
@@ -1020,12 +1020,12 @@
    "elev": 3202,
    "now": {
     "temp": 27,
-    "text": "Fog/Mist",
+    "text": "Mostly Cloudy",
     "rh": 93,
-    "wind": 5,
+    "wind": 3,
     "gust": null,
-    "dir": "ENE",
-    "time": "2027-01-01T12:20:00+00:00",
+    "dir": "E",
+    "time": "2027-01-01T12:40:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1081,7 +1081,7 @@
     {
      "date": "2027-01-07",
      "hi": 42,
-     "lo": null,
+     "lo": 32,
      "text": "Rain And Snow Likely",
      "pop": 57,
      "snow": 0.0

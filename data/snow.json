@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:00:30+00:00",
+ "generated": "2027-01-01T13:10:19+00:00",
  "snowline": "2027-01-01T12:50:50+00:00",
  "reports": {
   "status": "ok",
@@ -696,22 +696,22 @@
    "name": "Snowbowl",
    "miles": 13,
    "report": {
-    "snow_24h_summit": 2.0,
-    "snow_24h_base": 2.0,
+    "snow_24h_summit": 1.0,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 2.0,
+    "snow_overnight": 1.0,
     "base_depth": 22.0,
     "summit_depth": 44.0,
-    "temp_base": 27.0,
-    "temp_summit": 19.0,
+    "temp_base": 28.0,
+    "temp_summit": 20.0,
     "wind_speed": 0.0,
     "lifts_open": null,
     "runs_open": "100%",
-    "conditions_surface": "Powder, Packed Powder, Machine Groomed",
-    "last_updated": "2026-12-31 04:44 AM",
+    "conditions_surface": "Packed Powder, Machine Groomed",
+    "last_updated": "2027-01-01 04:45 AM",
     "comments": "Open daily. 100 PERCENT OPEN!",
-    "new24": 2.0,
+    "new24": 1.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -746,7 +746,7 @@
     0.0,
     0.0,
     2.0,
-    2.0
+    1.0
    ],
    "modeled": 17,
    "forecast": {
@@ -1064,9 +1064,9 @@
    "name": "Lookout Pass",
    "miles": 105,
    "report": {
-    "snow_24h_summit": 5.0,
+    "snow_24h_summit": 6.0,
     "snow_24h_base": 5.0,
-    "snow_48h_summit": 6.5,
+    "snow_48h_summit": 7.0,
     "snow_48h_base": 6.0,
     "snow_overnight": null,
     "base_depth": 25.0,
@@ -1077,10 +1077,10 @@
     "lifts_open": "4 of 5",
     "runs_open": null,
     "conditions_surface": "Machine Groomed, Packed Powder",
-    "last_updated": "2026-12-31 06:05 PM",
-    "comments": "LOOKOUT PASS IS OPEN 7 DAYS A WEEK! Friday 1/1/2027: Lo 21, Hi 30 - Snow 5″ yesterday, SE Wind 2 mph. Clearing to Mostly Sunny TRAILS 54 Open, 32 Groomed, SNOW 188″ YTD, COMPRESSED BASE 37″ Summit, 25″ Base. PARKS 3 OPEN - Huckleberry Jam Park Open, Progression Park Open 2 Boxes, 1 Tire, 1 Propane Tank. Rolling Thunder 1/2 Pipe & Jump Line Open. Going into the New Year Week enjoy 4 Lifts running: Chairs 1 & 4 spin 8:30am - 4pm. Chairs 2 & 5 spin 9am-3:15pm HOLIDAY TICKET RATES through 1/3/2027. $82 Adult, $76 College & Military, $70 Sr. (ages 65-79) and $64 Youth (ages 7-17). Children 6 and…",
-    "new24": 5.0,
-    "new48": 6.5,
+    "last_updated": "2027-01-01 04:55 AM",
+    "comments": "LOOKOUT PASS IS OPEN 7 DAYS A WEEK! Friday 1/1/2027: Lo 23, Hi 30 - Snow .5″ overnight, 5-6″ yesterday, SE Wind 2 mph. Clearing to Mostly Sunny TRAILS 54 Open, 37 Groomed, SNOW 188″ YTD, COMPRESSED BASE 37″ Summit, 25″ Base. PARKS 3 OPEN - Huckleberry Jam Park Open, Progression Park Open 2 Boxes, 1 Tire, 1 Propane Tank. Rolling Thunder 1/2 Pipe & Jump Line Open. Going into the New Year Week enjoy 4 Lifts running: Chairs 1 & 4 spin 8:30am - 4pm. Chairs 2 & 5 spin 9am-3:15pm HOLIDAY TICKET RATES through 1/3/2027. $82 Adult, $76 College & Military, $70 Sr. (ages 65-79) and $64 Youth (ages 7-17)…",
+    "new24": 6.0,
+    "new48": 7.0,
     "status": "Open",
     "station": {
      "name": "Lookout",
@@ -1114,7 +1114,7 @@
     0.0,
     0.5,
     6.5,
-    5.0
+    6.0
    ],
    "modeled": 35,
    "forecast": {
@@ -1202,7 +1202,7 @@
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
     "last_updated": "2027-01-01 05:39 AM",
-    "comments": "Blue Bird Day at Blacktail! Good morning from Blacktail Mountain! It's a beautiful blue bird day on the mountain, and at 11:30 AM we're underway with new snow and 23 degrees at the summit with light winds across the mountain. With a nice suite of groomed runs overnight and snow accumulations, we've got outstanding conditions for the last day of 2026. If you're not here yet, there's still time to join us for a half-day! Be prepared for the sun today with facial protection and UV goggle lenses, and don't forget about that lip sunscreen! We've got those items in Blacktail Trading Company if…",
+    "comments": "Friday, January 1st 2027 @ 5:36 am Good morning Snow Riders, This is Jessi with your Blacktail Mountain report for Friday, January 1st 2027. Happy New Year! It is currently 21 degrees with winds of 10-15 miles per hour out of the west and visibility is at 300 yards. Groomers are reporting one inch of new snow overnight and a settled base of 25 inches. We will be sliding today on packed powder and machine groomed runs with all lifts in operation. Blacktail is open Wednesday through Sunday with lifts spinning from 9 am until 4 pm daily. Come on up and get your first turns of 2027! Make your…",
     "new24": 1.0,
     "new48": 2.0,
     "status": "Open",
@@ -1348,7 +1348,7 @@
      "windMin": 2.0,
      "windMax": 19.0,
      "gust": 33.0,
-     "words": "Mostly Cloudy, Chance Light Snow",
+     "words": "Mostly Cloudy, Chance Light Snow, Mostly Sunny",
      "weekMin": 3.0,
      "weekMax": 6.0
     }
@@ -1428,11 +1428,11 @@
    "name": "Silver Mountain",
    "miles": 130,
    "report": {
-    "snow_24h_summit": 4.0,
-    "snow_24h_base": 4.0,
-    "snow_48h_summit": 8.5,
-    "snow_48h_base": 8.5,
-    "snow_overnight": 0.0,
+    "snow_24h_summit": 6.0,
+    "snow_24h_base": 6.0,
+    "snow_48h_summit": 10.5,
+    "snow_48h_base": 10.5,
+    "snow_overnight": 2.0,
     "base_depth": 29.0,
     "summit_depth": 49.0,
     "temp_base": null,
@@ -1441,10 +1441,10 @@
     "lifts_open": null,
     "runs_open": "17",
     "conditions_surface": "Powder",
-    "last_updated": "2027-01-01 05:02 AM",
+    "last_updated": "2027-01-01 06:01 AM",
     "comments": "12/31/26 05:10 AM Send out 2026 with a powder day & night skiing! Winter is delivering at Silver Mountain! Fresh powder makes for an exciting day on the slopes, so don't leave those skis or snowboard sitting at home. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, but operations may change with conditions. Come get your share of the fresh snow! Events There's plenty happening at Silver Mountain! Join us for New Year's Eve celebrations and the balloon drop on December 31. Live music at Noah's Canteen continues every Saturday through March 27. January brings Jackass Day on the…",
-    "new24": 4.0,
-    "new48": 8.5,
+    "new24": 6.0,
+    "new48": 10.5,
     "status": "Open",
     "station": {
      "name": "Sunset",
@@ -1478,7 +1478,7 @@
     0.0,
     2.0,
     8.0,
-    4.0
+    6.0
    ],
    "modeled": 27,
    "forecast": {
@@ -1552,11 +1552,11 @@
    "name": "Big Mountain",
    "miles": 144,
    "report": {
-    "snow_24h_summit": 3.0,
-    "snow_24h_base": 2.0,
+    "snow_24h_summit": 5.0,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 3.0,
+    "snow_overnight": 2.0,
     "base_depth": null,
     "summit_depth": 63.0,
     "temp_base": null,
@@ -1566,8 +1566,8 @@
     "runs_open": "112",
     "conditions_surface": null,
     "last_updated": "2026-12-31 06:00 AM",
-    "comments": "Season total: 117\"",
-    "new24": 3.0,
+    "comments": "Season total: 119\"",
+    "new24": 5.0,
     "new48": null,
     "status": "Open",
     "station": {
@@ -1602,7 +1602,7 @@
     0.0,
     0.0,
     3.0,
-    3.0
+    5.0
    ],
    "modeled": 20,
    "forecast": {
@@ -1785,7 +1785,7 @@
      "windMin": 0.0,
      "windMax": 25.0,
      "gust": 43.0,
-     "words": "Mostly Cloudy, Mostly Sunny, Light Snow",
+     "words": "Mostly Sunny, Light Snow, Mostly Cloudy",
      "weekMin": 4.5,
      "weekMax": 10.0
     }
@@ -1938,18 +1938,17 @@
     "snow_24h_base": 3.0,
     "snow_48h_summit": null,
     "snow_48h_base": null,
-    "snow_overnight": 3.0,
-    "base_depth": 45.0,
+    "snow_overnight": 0.0,
+    "base_depth": 46.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "10 of 10",
     "runs_open": null,
-    "conditions_surface": "Powder",
-    "last_updated": "2027-01-01 05:02 AM",
-    "comments": "Primary Condition: Powder | Secondary Condition: Groomed",
-    "stale": true,
+    "conditions_surface": "Packed Powder",
+    "last_updated": "2027-01-01 06:01 AM",
+    "comments": "Primary Condition: Packed Powder | Secondary Condition: Groomed",
     "new24": 3.0,
     "new48": null,
     "status": "Open",
@@ -2192,7 +2191,7 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2027-01-01 04:37 AM",
+    "last_updated": "2027-01-01 05:01 AM",
     "comments": "Friday 01/015:00 am -Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there and…",
     "new24": 4.0,
     "new48": 11.0,
