@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:30:24+00:00",
+ "generated": "2027-01-01T13:40:23+00:00",
  "places": [
   {
    "id": "turah",
@@ -68,7 +68,7 @@
     {
      "date": "2027-01-07",
      "hi": 44,
-     "lo": null,
+     "lo": 34,
      "text": "Chance Rain And Snow",
      "pop": 54,
      "snow": 0.0
@@ -1019,13 +1019,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 27,
-    "text": "Mostly Cloudy",
-    "rh": 93,
+    "temp": 25,
+    "text": "Cloudy",
+    "rh": 86,
     "wind": 3,
     "gust": null,
-    "dir": "E",
-    "time": "2027-01-01T12:40:00+00:00",
+    "dir": "SSE",
+    "time": "2027-01-01T13:15:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1081,7 +1081,7 @@
     {
      "date": "2027-01-07",
      "hi": 42,
-     "lo": 32,
+     "lo": null,
      "text": "Rain And Snow Likely",
      "pop": 57,
      "snow": 0.0
