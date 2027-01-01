@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:20:22+00:00",
+ "generated": "2027-01-01T15:30:24+00:00",
  "snowline": "2027-01-01T15:11:24+00:00",
  "reports": {
   "status": "ok",
@@ -1592,7 +1592,7 @@
      "windMin": 1.0,
      "windMax": 9.0,
      "gust": 16.0,
-     "words": "Slight Chance Light Snow then Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
+     "words": "Partly Sunny, Cloudy then Chance Light Snow, Light Snow",
      "weekMin": 6.5,
      "weekMax": 13.5
     }
@@ -1957,7 +1957,7 @@
      "name": "Brackett Creek",
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
-     "new": 0.0,
+     "new": 1.0,
      "depth": 37.0,
      "swe": 9.1,
      "sweNew": null,
@@ -2352,11 +2352,11 @@
    "miles": 242,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": null,
+    "snow_24h_base": 3.0,
     "snow_48h_summit": null,
-    "snow_48h_base": null,
-    "snow_overnight": null,
-    "base_depth": null,
+    "snow_48h_base": 4.0,
+    "snow_overnight": 0.0,
+    "base_depth": 39.0,
     "summit_depth": null,
     "temp_base": null,
     "temp_summit": null,
@@ -2364,10 +2364,10 @@
     "lifts_open": "0 of 40",
     "runs_open": "272 of 318",
     "conditions_surface": null,
-    "last_updated": "2027-01-01 07:04 AM",
+    "last_updated": "2027-01-01 08:07 AM",
     "comments": "Friday, January 1st, 6:50am. Good morning Big Sky, this is Eli with your daily conditions report. Surprise, fresh snow overnight, the resort gained about 2\" inches of new accumulation. Snow showers will slow down this morning leading into mostly cloudy skies today but with the chance of some sun poking through the clouds mid morning. Temperatures are ideal for a winter day. Currently it is 22°F at Mountain Village and will reach a daytime high of 26°F and mid mountain high of 23°F. At the peak temperatures are currently 14°F, and will drop to 12°F during the day. Last chair, first tune. Catch…",
-    "new24": null,
-    "new48": null,
+    "new24": 3.0,
+    "new48": 4.0,
     "status": "Open",
     "station": {
      "name": "Lone Mountain",
@@ -2401,7 +2401,7 @@
     0.0,
     0.0,
     2.0,
-    null
+    3.0
    ],
    "modeled": 22,
    "forecast": {
