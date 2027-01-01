@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:10:17+00:00",
+ "generated": "2027-01-01T07:20:19+00:00",
  "places": [
   {
    "id": "turah",
@@ -17,6 +17,14 @@
     "isDay": false
    },
    "days": [
+    {
+     "date": "2026-12-31",
+     "hi": null,
+     "lo": 25,
+     "text": "Chance Light Snow",
+     "pop": 46,
+     "snow": 0.0
+    },
     {
      "date": "2027-01-01",
      "hi": 36,
@@ -63,14 +71,6 @@
      "lo": 36,
      "text": "Rain And Snow Likely",
      "pop": 58,
-     "snow": 0.0
-    },
-    {
-     "date": "2027-01-07",
-     "hi": 44,
-     "lo": null,
-     "text": "Chance Rain And Snow",
-     "pop": 54,
      "snow": 0.0
     }
    ],
