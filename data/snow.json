@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:00:39+00:00",
+ "generated": "2027-01-01T15:10:21+00:00",
  "snowline": "2027-01-01T14:01:31+00:00",
  "reports": {
   "status": "ok",
@@ -1197,7 +1197,7 @@
     "summit_depth": 25.0,
     "temp_base": 21.0,
     "temp_summit": null,
-    "wind_speed": 10.0,
+    "wind_speed": 9.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
@@ -2192,8 +2192,8 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2027-01-01 05:58 AM",
-    "comments": "Friday 01/01/20276:00 am Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there…",
+    "last_updated": "2027-01-01 06:54 AM",
+    "comments": "Friday 01/01/20277:00 am Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there…",
     "new24": 4.0,
     "new48": 11.0,
     "status": "Open",
