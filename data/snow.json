@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:40:23+00:00",
+ "generated": "2027-01-01T12:50:40+00:00",
  "snowline": "2027-01-01T11:40:43+00:00",
  "reports": {
   "status": "ok",
@@ -846,8 +846,8 @@
      "depth": 35.0,
      "swe": 8.0,
      "sweNew": null,
-     "temp": 21.9,
-     "observed": "2027-01-01 04:00",
+     "temp": 21.0,
+     "observed": "2027-01-01 05:00",
      "median": "87%"
     },
     "next48": {
@@ -963,11 +963,11 @@
      "elev": 7890.0,
      "triplet": "727:MT:SNTL",
      "new": 0.0,
-     "depth": 40.0,
+     "depth": 39.0,
      "swe": 9.4,
      "sweNew": null,
      "temp": 19.9,
-     "observed": "2027-01-01 04:00",
+     "observed": "2027-01-01 05:00",
      "median": "87%"
     },
     "next48": {
@@ -1090,8 +1090,8 @@
      "depth": 41.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 26.6,
-     "observed": "2027-01-01 04:00",
+     "temp": 26.4,
+     "observed": "2027-01-01 05:00",
      "median": "100%"
     },
     "next48": {
@@ -1104,7 +1104,7 @@
      "windMin": 1.0,
      "windMax": 8.0,
      "gust": 24.0,
-     "words": "Mostly Cloudy, Partly Sunny, Light Snow Likely",
+     "words": "Chance Light Snow, Partly Sunny, Light Snow Likely",
      "weekMin": 6.8,
      "weekMax": 15.0
     }
@@ -1189,22 +1189,22 @@
    "miles": 121,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 1.5,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": null,
-    "snow_48h_base": 0.0,
+    "snow_48h_base": 2.0,
     "snow_overnight": null,
     "base_depth": null,
     "summit_depth": 25.0,
     "temp_base": 21.0,
     "temp_summit": null,
-    "wind_speed": 16.0,
+    "wind_speed": 9.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
-    "last_updated": "2026-12-31 05:31 AM",
+    "last_updated": "2027-01-01 05:39 AM",
     "comments": "Blue Bird Day at Blacktail! Good morning from Blacktail Mountain! It's a beautiful blue bird day on the mountain, and at 11:30 AM we're underway with new snow and 23 degrees at the summit with light winds across the mountain. With a nice suite of groomed runs overnight and snow accumulations, we've got outstanding conditions for the last day of 2026. If you're not here yet, there's still time to join us for a half-day! Be prepared for the sun today with facial protection and UV goggle lenses, and don't forget about that lip sunscreen! We've got those items in Blacktail Trading Company if…",
-    "new24": 1.5,
-    "new48": 0.0,
+    "new24": 1.0,
+    "new48": 2.0,
     "status": "Open",
     "station": {
      "name": "Blacktail Mtn",
@@ -1238,7 +1238,7 @@
     0.0,
     0.0,
     1.5,
-    1.5
+    1.0
    ],
    "modeled": null,
    "forecast": {
@@ -1334,8 +1334,8 @@
      "depth": 27.0,
      "swe": 6.3,
      "sweNew": null,
-     "temp": 24.1,
-     "observed": "2027-01-01 04:00",
+     "temp": 23.4,
+     "observed": "2027-01-01 05:00",
      "median": "107%"
     },
     "next48": {
@@ -1455,7 +1455,7 @@
      "swe": 10.4,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-01 04:00",
+     "observed": "2027-01-01 05:00",
      "median": "144%"
     },
     "next48": {
@@ -1578,8 +1578,8 @@
      "depth": 22.0,
      "swe": 4.9,
      "sweNew": null,
-     "temp": 20.8,
-     "observed": "2027-01-01 04:00",
+     "temp": 21.2,
+     "observed": "2027-01-01 05:00",
      "median": "82%"
     },
     "next48": {
@@ -1746,7 +1746,7 @@
    "miles": 196,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 1.0,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": null,
     "snow_48h_base": 1.0,
     "snow_overnight": null,
@@ -1758,9 +1758,9 @@
     "lifts_open": "2 of 2",
     "runs_open": "42",
     "conditions_surface": "Groomed, powder, and packed powder",
-    "last_updated": "2026-12-31 06:24 AM",
-    "comments": "Good morning from the Front, and happy New Year's Eve! We picked up an inch of fresh snow overnight on top of a great December base. Sunny today with a high near 24 and light wind with some gusts, so bring a warm layer. Ski with us until 4, then stick around for the party! The torchlight parade starts as soon as it gets dark, around 5:30 to 6, with the best NYE fireworks show in Teton County right after. We will fire up the chairlift and provide the torches. Kids are welcome with an adult, and should bring a headlamp. There will be snacks and hors d'oeuvres, and the bar is open until 7. The…",
-    "new24": 1.0,
+    "last_updated": "2027-01-01 05:40 AM",
+    "comments": "Good morning from the Front, and Happy New Year! No new snow overnight, but we are still sitting on a great base. Mostly sunny today with a high near 24 and calm to light winds. A beautiful day to make your first turns of 2027! Snow is in the forecast too, with 1 to 3 inches possible tonight and another 1 to 2 on Saturday. We are open every day through Sunday, so load up the family and come join in the stoke. Ski you soon!",
+    "new24": 0.0,
     "new48": 1.0,
     "status": "Open",
     "station": {
@@ -1771,8 +1771,8 @@
      "depth": 30.0,
      "swe": 8.1,
      "sweNew": null,
-     "temp": 21.4,
-     "observed": "2027-01-01 04:00",
+     "temp": 21.6,
+     "observed": "2027-01-01 05:00",
      "median": "99%"
     },
     "next48": {
@@ -1795,7 +1795,7 @@
     0.0,
     0.0,
     1.0,
-    1.0
+    0.0
    ],
    "modeled": null,
    "forecast": {
@@ -1961,8 +1961,8 @@
      "depth": 37.0,
      "swe": 9.1,
      "sweNew": null,
-     "temp": 27.1,
-     "observed": "2027-01-01 04:00",
+     "temp": 27.5,
+     "observed": "2027-01-01 05:00",
      "median": "114%"
     },
     "next48": {
@@ -2085,8 +2085,8 @@
      "depth": 14.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 22.8,
-     "observed": "2027-01-01 04:00",
+     "temp": 21.6,
+     "observed": "2027-01-01 05:00",
      "median": "74%"
     },
     "next48": {
@@ -2180,10 +2180,10 @@
    "miles": 223,
    "report": {
     "snow_24h_summit": 4.0,
-    "snow_24h_base": 5.0,
+    "snow_24h_base": 1.0,
     "snow_48h_summit": 10.0,
-    "snow_48h_base": 13.0,
-    "snow_overnight": 0.0,
+    "snow_48h_base": 11.0,
+    "snow_overnight": 1.0,
     "base_depth": 47.0,
     "summit_depth": 62.0,
     "temp_base": null,
@@ -2192,10 +2192,10 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "New natural snow",
-    "last_updated": "2026-12-31 02:36 PM",
-    "comments": "Thursday 12/313:00pm - It's been a picture perfect way to wrap up 2026. Fresh snow, blue skies, all smiles! The icing on the cake is that we surpassed 100\" of snowfall this season and we were able to get 100% open (Thank you ski patrol!) While the parking lots and frontside lifts were busy, most of the mountain felt uncrowded. I took several laps on the frontside and hardly noticed anyone on Pend Oreille, Stiles, and Quicksilver. Plus, the conditions were fantastic. I know I sound like a broken record, but the new snow was a perfect density, not too saturated but just enough to soften up the…",
-    "new24": 5.0,
-    "new48": 13.0,
+    "last_updated": "2027-01-01 04:37 AM",
+    "comments": "Friday 01/015:00 am -Happy New Year from Schweitzer! We are kicking off 2027 with a fresh 1-inch dusting overnight, laying a light, velvety topper over the crisp cord. It's shaping up to be an awesome first day of the year on the slopes. Expect playful, forgiving turns and great edge to edge carving mountain wide. I recommend hitting the front side groomers first thing for some soft creamy turns, then head to the backside for some mid-morning into early afternoon fun. Expect a partly sunny day with temps in the mid 20's and light winds. All 10 lifts are spinning today, so get out there and…",
+    "new24": 4.0,
+    "new48": 11.0,
     "status": "Open",
     "station": {
      "name": "Schweitzer Basin",
@@ -2206,7 +2206,7 @@
      "swe": 19.0,
      "sweNew": null,
      "temp": 22.6,
-     "observed": "2027-01-01 04:00",
+     "observed": "2027-01-01 05:00",
      "median": "103%"
     },
     "next48": {
@@ -2229,7 +2229,7 @@
     0.0,
     3.0,
     10.0,
-    5.0
+    4.0
    ],
    "modeled": 51,
    "forecast": {
@@ -2378,7 +2378,7 @@
      "swe": 7.5,
      "sweNew": null,
      "temp": 21.9,
-     "observed": "2027-01-01 04:00",
+     "observed": "2027-01-01 05:00",
      "median": "96%"
     },
     "next48": {
@@ -2511,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 29.1,
-     "observed": "2027-01-01 04:00",
+     "temp": 29.3,
+     "observed": "2027-01-01 05:00",
      "median": "53%"
     },
     "next48": {
