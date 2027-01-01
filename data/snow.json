@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:20:20+00:00",
+ "generated": "2027-01-01T12:30:26+00:00",
  "snowline": "2027-01-01T11:40:43+00:00",
  "reports": {
   "status": "ok",
@@ -718,12 +718,12 @@
      "name": "Stuart Mountain",
      "elev": 7270.0,
      "triplet": "901:MT:SNTL",
-     "new": 0.0,
+     "new": 1.0,
      "depth": 41.0,
      "swe": 11.0,
      "sweNew": null,
-     "temp": 20.5,
-     "observed": "2027-01-01 04:00",
+     "temp": 20.3,
+     "observed": "2027-01-01 05:00",
      "median": "83%"
     },
     "next48": {
@@ -1211,11 +1211,11 @@
      "elev": 5660.0,
      "triplet": "1144:MT:SNTL",
      "new": 0.0,
-     "depth": 20.0,
+     "depth": 21.0,
      "swe": 5.0,
      "sweNew": null,
      "temp": 23.4,
-     "observed": "2027-01-01 03:00",
+     "observed": "2027-01-01 04:00",
      "median": "100%"
     },
     "next48": {
@@ -1949,6 +1949,7 @@
     "conditions_surface": "Powder",
     "last_updated": "2027-01-01 05:02 AM",
     "comments": "Primary Condition: Powder | Secondary Condition: Groomed",
+    "stale": true,
     "new24": 3.0,
     "new48": null,
     "status": "Open",
@@ -1956,7 +1957,7 @@
      "name": "Brackett Creek",
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
-     "new": 0.0,
+     "new": 1.0,
      "depth": 37.0,
      "swe": 9.1,
      "sweNew": null,

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:20:18+00:00",
+ "generated": "2027-01-01T12:30:25+00:00",
  "places": [
   {
    "id": "turah",
@@ -1025,7 +1025,7 @@
     "wind": 0,
     "gust": null,
     "dir": "N",
-    "time": "2027-01-01T11:35:00+00:00",
+    "time": "2027-01-01T12:10:00+00:00",
     "observed": true,
     "isDay": false
    },
@@ -1090,7 +1090,7 @@
    "hours": [
     {
      "t": "2027-01-01T05:00:00-07:00",
-     "temp": 25,
+     "temp": 24,
      "rh": 89,
      "dir": "",
      "wind": 0,
@@ -1111,7 +1111,7 @@
      "pop": 10,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Patchy Fog",
+     "text": "Partly Sunny",
      "day": true
     },
     {
@@ -1124,7 +1124,7 @@
      "pop": 12,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Patchy Fog",
+     "text": "Partly Sunny",
      "day": true
     },
     {
@@ -1137,7 +1137,7 @@
      "pop": 2,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Patchy Fog",
+     "text": "Partly Sunny",
      "day": true
     },
     {
@@ -1150,7 +1150,7 @@
      "pop": 2,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Patchy Fog",
+     "text": "Mostly Sunny",
      "day": true
     },
     {
@@ -1181,7 +1181,7 @@
     },
     {
      "t": "2027-01-01T12:00:00-07:00",
-     "temp": 31,
+     "temp": 30,
      "rh": 82,
      "dir": "",
      "wind": 0,
@@ -1306,12 +1306,12 @@
      "pop": 26,
      "wet": 0.002,
      "snow": 0.02,
-     "text": "Slight Chance Light Snow",
+     "text": "Chance Light Snow",
      "day": false
     },
     {
      "t": "2027-01-01T22:00:00-07:00",
-     "temp": 27,
+     "temp": 28,
      "rh": 88,
      "dir": "ESE",
      "wind": 1,
@@ -1397,12 +1397,12 @@
      "pop": 56,
      "wet": 0.003,
      "snow": 0.03,
-     "text": "Chance Light Snow",
+     "text": "Light Snow Likely",
      "day": false
     },
     {
      "t": "2027-01-02T05:00:00-07:00",
-     "temp": 28,
+     "temp": 29,
      "rh": 90,
      "dir": "",
      "wind": 0,
@@ -1410,7 +1410,7 @@
      "pop": 55,
      "wet": 0.005,
      "snow": 0.03,
-     "text": "Chance Light Snow",
+     "text": "Light Snow Likely",
      "day": false
     },
     {
@@ -1480,7 +1480,7 @@
     },
     {
      "t": "2027-01-02T11:00:00-07:00",
-     "temp": 30,
+     "temp": 31,
      "rh": 94,
      "dir": "",
      "wind": 0,
@@ -1584,7 +1584,7 @@
     },
     {
      "t": "2027-01-02T19:00:00-07:00",
-     "temp": 29,
+     "temp": 30,
      "rh": 89,
      "dir": "W",
      "wind": 3,
@@ -1597,7 +1597,7 @@
     },
     {
      "t": "2027-01-02T20:00:00-07:00",
-     "temp": 28,
+     "temp": 29,
      "rh": 89,
      "dir": "W",
      "wind": 2,
@@ -1670,7 +1670,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
@@ -1683,7 +1683,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
@@ -1696,7 +1696,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
@@ -1709,7 +1709,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
@@ -1722,7 +1722,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Cloudy",
+     "text": "Patchy Freezing Fog",
      "day": false
     },
     {
@@ -1735,7 +1735,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
@@ -1748,7 +1748,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Mostly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
@@ -1761,7 +1761,7 @@
      "pop": 0,
      "wet": 0.0,
      "snow": 0.0,
-     "text": "Partly Sunny",
+     "text": "Patchy Freezing Fog",
      "day": true
     },
     {
@@ -1818,7 +1818,7 @@
     },
     {
      "t": "2027-01-03T13:00:00-07:00",
-     "temp": 28,
+     "temp": 27,
      "rh": 77,
      "dir": "SE",
      "wind": 2,
@@ -1831,7 +1831,7 @@
     },
     {
      "t": "2027-01-03T14:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 76,
      "dir": "SSE",
      "wind": 1,
@@ -1844,7 +1844,7 @@
     },
     {
      "t": "2027-01-03T15:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 77,
      "dir": "SSE",
      "wind": 1,
@@ -1857,7 +1857,7 @@
     },
     {
      "t": "2027-01-03T16:00:00-07:00",
-     "temp": 30,
+     "temp": 29,
      "rh": 79,
      "dir": "SSE",
      "wind": 1,
@@ -1870,7 +1870,7 @@
     },
     {
      "t": "2027-01-03T17:00:00-07:00",
-     "temp": 30,
+     "temp": 28,
      "rh": 82,
      "dir": "S",
      "wind": 1,
@@ -1883,7 +1883,7 @@
     },
     {
      "t": "2027-01-03T18:00:00-07:00",
-     "temp": 29,
+     "temp": 28,
      "rh": 84,
      "dir": "S",
      "wind": 1,
@@ -1896,7 +1896,7 @@
     },
     {
      "t": "2027-01-03T19:00:00-07:00",
-     "temp": 29,
+     "temp": 27,
      "rh": 86,
      "dir": "S",
      "wind": 1,
@@ -1909,7 +1909,7 @@
     },
     {
      "t": "2027-01-03T20:00:00-07:00",
-     "temp": 28,
+     "temp": 27,
      "rh": 87,
      "dir": "",
      "wind": 0,
@@ -1922,7 +1922,7 @@
     },
     {
      "t": "2027-01-03T21:00:00-07:00",
-     "temp": 28,
+     "temp": 26,
      "rh": 88,
      "dir": "",
      "wind": 0,
@@ -1935,7 +1935,7 @@
     },
     {
      "t": "2027-01-03T22:00:00-07:00",
-     "temp": 27,
+     "temp": 26,
      "rh": 88,
      "dir": "",
      "wind": 0,
@@ -1948,7 +1948,7 @@
     },
     {
      "t": "2027-01-03T23:00:00-07:00",
-     "temp": 27,
+     "temp": 26,
      "rh": 88,
      "dir": "",
      "wind": 0,
@@ -1961,7 +1961,7 @@
     },
     {
      "t": "2027-01-04T00:00:00-07:00",
-     "temp": 27,
+     "temp": 26,
      "rh": 88,
      "dir": "",
      "wind": 0,
@@ -1987,7 +1987,7 @@
     },
     {
      "t": "2027-01-04T02:00:00-07:00",
-     "temp": 26,
+     "temp": 25,
      "rh": 89,
      "dir": "S",
      "wind": 1,
