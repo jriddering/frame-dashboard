@@ -1,18 +1,18 @@
 {
- "generated": "2027-01-01T22:50:18+00:00",
+ "generated": "2027-01-01T23:00:23+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 36,
+    "temp": 34,
     "text": "Mostly Cloudy",
-    "rh": 70,
+    "rh": 71,
     "wind": 2,
     "gust": 7,
-    "dir": "SE",
-    "time": "2027-01-01T15:00:00-07:00",
+    "dir": "ESE",
+    "time": "2027-01-01T16:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T15:00:00-07:00",
-     "temp": 36,
-     "rh": 70,
-     "dir": "SE",
-     "wind": 2,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T16:00:00-07:00",
      "temp": 34,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-04T15:00:00-07:00",
+     "temp": 35,
+     "rh": 67,
+     "dir": "SW",
+     "wind": 3,
+     "gust": 9,
+     "pop": 2,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
     }
    ],
    "alerts": [
@@ -1033,10 +1033,10 @@
     "temp": 30,
     "text": "Clear",
     "rh": 80,
-    "wind": 0,
+    "wind": 3,
     "gust": null,
-    "dir": "N",
-    "time": "2027-01-01T22:35:00+00:00",
+    "dir": "NW",
+    "time": "2027-01-01T22:40:00+00:00",
     "observed": true,
     "isDay": true
    },
@@ -1099,19 +1099,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T15:00:00-07:00",
-     "temp": 34,
-     "rh": 75,
-     "dir": "NE",
-     "wind": 1,
-     "gust": 3,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T16:00:00-07:00",
      "temp": 32,
@@ -2026,6 +2013,19 @@
      "t": "2027-01-04T14:00:00-07:00",
      "temp": 33,
      "rh": 74,
+     "dir": "S",
+     "wind": 2,
+     "gust": 6,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-04T15:00:00-07:00",
+     "temp": 33,
+     "rh": 75,
      "dir": "S",
      "wind": 2,
      "gust": 6,
