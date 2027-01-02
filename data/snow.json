@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:40:37+00:00",
+ "generated": "2027-01-02T13:50:39+00:00",
  "snowline": "2027-01-02T12:51:46+00:00",
  "reports": {
   "status": "ok",
@@ -724,7 +724,7 @@
      "sweNew": null,
      "temp": 21.6,
      "observed": "2027-01-02 06:00",
-     "median": "83%"
+     "median": ">100%"
     },
     "next48": {
      "snow": 2.7,
@@ -846,9 +846,9 @@
      "depth": 35.0,
      "swe": 8.2,
      "sweNew": null,
-     "temp": 25.0,
-     "observed": "2027-01-02 05:00",
-     "median": "89%"
+     "temp": 25.5,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 2.8,
@@ -966,9 +966,9 @@
      "depth": 39.0,
      "swe": 9.5,
      "sweNew": null,
-     "temp": 22.8,
-     "observed": "2027-01-02 05:00",
-     "median": "82%"
+     "temp": 23.4,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 8.6,
@@ -1088,11 +1088,11 @@
      "triplet": "594:ID:SNTL",
      "new": 1.0,
      "depth": 41.0,
-     "swe": 10.0,
+     "swe": 10.1,
      "sweNew": null,
      "temp": 23.9,
-     "observed": "2027-01-02 05:00",
-     "median": "100%"
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 9.7,
@@ -1334,9 +1334,9 @@
      "depth": 27.0,
      "swe": 6.4,
      "sweNew": null,
-     "temp": 21.0,
-     "observed": "2027-01-02 05:00",
-     "median": "103%"
+     "temp": 20.5,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 0.7,
@@ -1428,11 +1428,11 @@
    "name": "Silver Mountain",
    "miles": 130,
    "report": {
-    "snow_24h_summit": 0.0,
-    "snow_24h_base": 0.0,
-    "snow_48h_summit": 2.0,
-    "snow_48h_base": 2.0,
-    "snow_overnight": 0.0,
+    "snow_24h_summit": 0.5,
+    "snow_24h_base": 0.5,
+    "snow_48h_summit": 2.5,
+    "snow_48h_base": 2.5,
+    "snow_overnight": 0.5,
     "base_depth": 29.0,
     "summit_depth": 48.0,
     "temp_base": null,
@@ -1441,10 +1441,10 @@
     "lifts_open": "7",
     "runs_open": "81",
     "conditions_surface": "Machine Groomed",
-    "last_updated": "2027-01-02 06:21 AM",
-    "comments": "01/02/2027 5:00a.m.- It's a chilly one on the mountain, but the runs are skiing fast! Layer up, grab a warm drink, and come enjoy everything winter has to offer at Silver Mountain. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift running, subject to change depending on conditions. We'll see you out there! Events January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January 15, and Military/911 Discount Week January 25-29. Live music at Noah's Canteen continues every Saturday through March 27th. Come join the fun! Visit https://www.silvermt.com/events/calendar for…",
-    "new24": 0.0,
-    "new48": 2.0,
+    "last_updated": "2027-01-02 06:43 AM",
+    "comments": "01/02/2027 5:00a.m.- Groomer laps are calling! We're looking forward to a great day of skiing and riding at Silver Mountain, with freshly groomed runs waiting for you. Chairs 1, 2, 3, 4, 5, and Prospector Adventure Lift are running, subject to change depending on conditions. Come make the most of your day on the mountain! Events January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January 15, and Military/911 Discount Week January 25-29. Live music at Noah's Canteen continues every Saturday through March 27th. Come join the fun! Visit…",
+    "new24": 0.5,
+    "new48": 2.5,
     "status": "Open",
     "station": {
      "name": "Sunset",
@@ -1452,11 +1452,11 @@
      "triplet": "803:ID:SNTL",
      "new": 0.0,
      "depth": 44.0,
-     "swe": 10.4,
+     "swe": 10.5,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-02 05:00",
-     "median": "144%"
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 7.9,
@@ -1478,7 +1478,7 @@
     2.0,
     8.0,
     2.0,
-    0.0
+    0.5
    ],
    "modeled": 26,
    "forecast": {
@@ -1565,7 +1565,7 @@
     "lifts_open": "12 of 13",
     "runs_open": "112",
     "conditions_surface": null,
-    "last_updated": "2027-01-01 06:00 AM",
+    "last_updated": "2027-01-02 06:00 AM",
     "comments": "Season total: 121\"",
     "new24": 2.0,
     "new48": null,
@@ -1578,9 +1578,9 @@
      "depth": 23.0,
      "swe": 5.1,
      "sweNew": null,
-     "temp": 25.5,
-     "observed": "2027-01-02 05:00",
-     "median": "84%"
+     "temp": 25.9,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 10.6,
@@ -1746,22 +1746,22 @@
    "miles": 196,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 0.0,
+    "snow_24h_base": 3.0,
     "snow_48h_summit": null,
-    "snow_48h_base": 1.0,
+    "snow_48h_base": 3.0,
     "snow_overnight": null,
-    "base_depth": 36.0,
-    "summit_depth": 38.0,
+    "base_depth": 39.0,
+    "summit_depth": 41.0,
     "temp_base": null,
     "temp_summit": null,
     "wind_speed": null,
     "lifts_open": "2 of 2",
     "runs_open": "42",
-    "conditions_surface": "Groomed, powder, and packed powder",
-    "last_updated": "2027-01-01 05:40 AM",
-    "comments": "Good morning from the Front, and Happy New Year! No new snow overnight, but we are still sitting on a great base. Mostly sunny today with a high near 24 and calm to light winds. A beautiful day to make your first turns of 2027! Snow is in the forecast too, with 1 to 3 inches possible tonight and another 1 to 2 on Saturday. We are open every day through Sunday, so load up the family and come join in the stoke. Ski you soon!",
-    "new24": 0.0,
-    "new48": 1.0,
+    "conditions_surface": "Fresh powder on corduroy",
+    "last_updated": "2027-01-02 06:26 AM",
+    "comments": "Good morning! 3 inches of new snow overnight, and it's still snowing! We groomed last night, so there is fresh powder on top of perfectly flat corduroy. Everyone will look like a hero today! No wind, it is calm out there, with a high near 23 and another 1 to 2 inches possible. Take it slow on the drive up and come join in the stoke. We are open today and tomorrow, 9:30 to 4. Ski you soon!",
+    "new24": 3.0,
+    "new48": 3.0,
     "status": "Open",
     "station": {
      "name": "Mount Lockhart",
@@ -1771,9 +1771,9 @@
      "depth": 32.0,
      "swe": 8.4,
      "sweNew": null,
-     "temp": 21.7,
-     "observed": "2027-01-02 05:00",
-     "median": "102%"
+     "temp": 20.8,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 4.2,
@@ -1795,7 +1795,7 @@
     0.0,
     1.0,
     0.0,
-    0.0
+    3.0
    ],
    "modeled": null,
    "forecast": {
@@ -1961,9 +1961,9 @@
      "depth": 37.0,
      "swe": 9.2,
      "sweNew": null,
-     "temp": 23.0,
-     "observed": "2027-01-02 05:00",
-     "median": "112%"
+     "temp": 22.3,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 2.9,
@@ -2085,9 +2085,9 @@
      "depth": 13.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 27.3,
-     "observed": "2027-01-02 05:00",
-     "median": "73%"
+     "temp": 24.4,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 0.4,
@@ -2191,8 +2191,8 @@
     "wind_speed": null,
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
-    "conditions_surface": "Powder, Machine Groomed",
-    "last_updated": "2027-01-02 04:37 AM",
+    "conditions_surface": "Machine Groomed Packed Powder",
+    "last_updated": "2027-01-02 05:42 AM",
     "comments": "Saturday 01/02/20275:00 am: It's a blustery morning with a strong north wind and snow showers dancing on and off all morning. Our snow stake did have snow on it, but I believe it is from the blowing snow overnight. That means, fresh powder stashes are playing hide and seek for you to discover. The groomers are riding soft while off piste may have a bit of wind scar to contend with. Since all lifts and the mountain is 100% open, there is no doubt you'll get some good head shots in today. We are expecting the winds and snow to continue today with temps in the mid 20's. So, bundle up and be…",
     "new24": 1.0,
     "new48": 5.0,
@@ -2202,12 +2202,12 @@
      "elev": 6090.0,
      "triplet": "738:ID:SNTL",
      "new": 1.0,
-     "depth": 69.0,
-     "swe": 19.4,
+     "depth": 70.0,
+     "swe": 19.5,
      "sweNew": null,
      "temp": 18.3,
-     "observed": "2027-01-02 05:00",
-     "median": "104%"
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 28.4,
@@ -2364,7 +2364,7 @@
     "lifts_open": "0 of 40",
     "runs_open": "274 of 318",
     "conditions_surface": null,
-    "last_updated": "2027-01-01 05:00 PM",
+    "last_updated": "2027-01-02 06:25 AM",
     "comments": "Friday, January 1st, 6:50am. Good morning Big Sky, this is Eli with your daily conditions report. Surprise, fresh snow overnight, the resort gained about 2\" inches of new accumulation. Snow showers will slow down this morning leading into mostly cloudy skies today but with the chance of some sun poking through the clouds mid morning. Temperatures are ideal for a winter day. Currently it is 22°F at Mountain Village and will reach a daytime high of 26°F and mid mountain high of 23°F. At the peak temperatures are currently 14°F, and will drop to 12°F during the day. Last chair, first tune. Catch…",
     "new24": 3.0,
     "new48": 5.0,
@@ -2377,9 +2377,9 @@
      "depth": 31.0,
      "swe": 7.7,
      "sweNew": null,
-     "temp": 23.5,
-     "observed": "2027-01-02 05:00",
-     "median": "96%"
+     "temp": 23.7,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 5.4,
@@ -2511,9 +2511,9 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 34.3,
-     "observed": "2027-01-02 05:00",
-     "median": "53%"
+     "temp": 31.3,
+     "observed": "2027-01-02 06:00",
+     "median": ">100%"
     },
     "next48": {
      "snow": 0.5,
