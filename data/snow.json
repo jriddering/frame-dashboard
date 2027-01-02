@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:40:19+00:00",
+ "generated": "2027-01-02T12:50:19+00:00",
  "snowline": "2027-01-02T11:40:36+00:00",
  "reports": {
   "status": "ok",
@@ -846,8 +846,8 @@
      "depth": 35.0,
      "swe": 8.2,
      "sweNew": null,
-     "temp": 22.5,
-     "observed": "2027-01-02 04:00",
+     "temp": 25.0,
+     "observed": "2027-01-02 05:00",
      "median": "89%"
     },
     "next48": {
@@ -964,11 +964,11 @@
      "triplet": "727:MT:SNTL",
      "new": 0.0,
      "depth": 39.0,
-     "swe": 9.4,
+     "swe": 9.5,
      "sweNew": null,
-     "temp": 22.6,
-     "observed": "2027-01-02 04:00",
-     "median": "81%"
+     "temp": 22.8,
+     "observed": "2027-01-02 05:00",
+     "median": "82%"
     },
     "next48": {
      "snow": 8.6,
@@ -1087,11 +1087,11 @@
      "elev": 5180.0,
      "triplet": "594:ID:SNTL",
      "new": 0.0,
-     "depth": 40.0,
+     "depth": 41.0,
      "swe": 10.0,
      "sweNew": null,
-     "temp": 23.7,
-     "observed": "2027-01-02 04:00",
+     "temp": 23.9,
+     "observed": "2027-01-02 05:00",
      "median": "100%"
     },
     "next48": {
@@ -1189,22 +1189,22 @@
    "miles": 121,
    "report": {
     "snow_24h_summit": null,
-    "snow_24h_base": 1.0,
+    "snow_24h_base": 0.5,
     "snow_48h_summit": null,
-    "snow_48h_base": 2.0,
+    "snow_48h_base": 1.0,
     "snow_overnight": null,
     "base_depth": null,
-    "summit_depth": 25.0,
+    "summit_depth": 24.0,
     "temp_base": 20.0,
     "temp_summit": null,
     "wind_speed": 9.0,
     "lifts_open": "4 of 4",
     "runs_open": "100",
     "conditions_surface": "Packed Powder, Machine Groomed",
-    "last_updated": "2027-01-01 05:39 AM",
-    "comments": "Happy New Year, Happy New Snow! Good morning and Happy New Year! At 10:45 AM, it's 22 degrees with light winds out of the west under variable skies, and a light snow falling across the mountain. With visibility a little flat, a great day for clear lenses and looking for those runs where the sun is peaking through as the day progresses. The forecast is for continued partly cloudy skies and consistent temps - great for layers, enjoying the great snow conditions, and spending the day with us. Get some new carving skis for the new year? With a diverse suite of groomed runs this morning…",
-    "new24": 1.0,
-    "new48": 2.0,
+    "last_updated": "2027-01-02 05:25 AM",
+    "comments": "Saturday, January 2nd @ 5:26 am Good morning Snow Riders, This is Jessi with your Blacktail Mountain report for Saturday, January 2nd. It is currently 20 degrees with winds of 5-10 miles per hour out of the southeast and visibility is unlimited. Groomers are reporting a skiff of new snow overnight and a settled base of 24 inches. We will be sliding today on packed powder and machine groomed runs with all lifts in operation. This weekend marks the end of our 7 days/week stretch. We will now return to our regular schedule operating Wednesday through Sunday with lifts spinning from 9 am until 4…",
+    "new24": 0.5,
+    "new48": 1.0,
     "status": "Open",
     "station": {
      "name": "Blacktail Mtn",
@@ -1238,7 +1238,7 @@
     0.0,
     1.5,
     1.0,
-    1.0
+    0.5
    ],
    "modeled": null,
    "forecast": {
@@ -1334,8 +1334,8 @@
      "depth": 27.0,
      "swe": 6.4,
      "sweNew": null,
-     "temp": 21.4,
-     "observed": "2027-01-02 04:00",
+     "temp": 21.0,
+     "observed": "2027-01-02 05:00",
      "median": "103%"
     },
     "next48": {
@@ -1428,8 +1428,8 @@
    "name": "Silver Mountain",
    "miles": 130,
    "report": {
-    "snow_24h_summit": 2.0,
-    "snow_24h_base": 2.0,
+    "snow_24h_summit": 0.0,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": 6.0,
     "snow_48h_base": 6.0,
     "snow_overnight": 0.0,
@@ -1441,10 +1441,9 @@
     "lifts_open": null,
     "runs_open": null,
     "conditions_surface": "Powder",
-    "last_updated": "2027-01-02 05:02 AM",
+    "last_updated": "2027-01-02 05:41 AM",
     "comments": "01/02/2027 5:00a.m.- Events January brings Jackass Day on the 7th, Silver's Shady Ladies Clinics starting January 15, and Military/911 Discount Week January 25-29. Live music at Noah's Canteen continues every Saturday through March 27th. Come join the fun! Visit https://www.silvermt.com/events/calendar for event details and times.",
-    "stale": true,
-    "new24": 2.0,
+    "new24": 0.0,
     "new48": 6.0,
     "status": "Open",
     "station": {
@@ -1456,7 +1455,7 @@
      "swe": 10.4,
      "sweNew": null,
      "temp": null,
-     "observed": "2027-01-02 04:00",
+     "observed": "2027-01-02 05:00",
      "median": "144%"
     },
     "next48": {
@@ -1479,7 +1478,7 @@
     2.0,
     8.0,
     2.0,
-    2.0
+    0.0
    ],
    "modeled": 27,
    "forecast": {
@@ -1579,8 +1578,8 @@
      "depth": 23.0,
      "swe": 5.1,
      "sweNew": null,
-     "temp": 25.9,
-     "observed": "2027-01-02 04:00",
+     "temp": 25.5,
+     "observed": "2027-01-02 05:00",
      "median": "84%"
     },
     "next48": {
@@ -1769,11 +1768,11 @@
      "elev": 6430.0,
      "triplet": "649:MT:SNTL",
      "new": 1.0,
-     "depth": 31.0,
+     "depth": 32.0,
      "swe": 8.4,
      "sweNew": null,
-     "temp": 21.9,
-     "observed": "2027-01-02 04:00",
+     "temp": 21.7,
+     "observed": "2027-01-02 05:00",
      "median": "102%"
     },
     "next48": {
@@ -1959,11 +1958,11 @@
      "elev": 7370.0,
      "triplet": "365:MT:SNTL",
      "new": 0.0,
-     "depth": 38.0,
+     "depth": 37.0,
      "swe": 9.2,
      "sweNew": null,
-     "temp": 23.4,
-     "observed": "2027-01-02 04:00",
+     "temp": 23.0,
+     "observed": "2027-01-02 05:00",
      "median": "112%"
     },
     "next48": {
@@ -2083,11 +2082,11 @@
      "elev": 6440.0,
      "triplet": "437:MT:SNTL",
      "new": 0.0,
-     "depth": 14.0,
+     "depth": 13.0,
      "swe": 3.2,
      "sweNew": null,
-     "temp": 28.2,
-     "observed": "2027-01-02 04:00",
+     "temp": 27.3,
+     "observed": "2027-01-02 05:00",
      "median": "73%"
     },
     "next48": {
@@ -2181,9 +2180,9 @@
    "miles": 223,
    "report": {
     "snow_24h_summit": 1.0,
-    "snow_24h_base": 1.0,
+    "snow_24h_base": 0.0,
     "snow_48h_summit": 5.0,
-    "snow_48h_base": 6.0,
+    "snow_48h_base": 1.0,
     "snow_overnight": 0.0,
     "base_depth": 47.0,
     "summit_depth": 62.0,
@@ -2193,10 +2192,10 @@
     "lifts_open": "10 of 10",
     "runs_open": "92 of 92",
     "conditions_surface": "Powder, Machine Groomed",
-    "last_updated": "2027-01-01 04:52 PM",
-    "comments": "Friday 01/01/20273:00pm: What a heck of a way to ring in 2027! The year started off with loads of beautiful snow and good vibrations that could be felt mountain wide. The day began with low, thick clouds to challenge our early morning riders. In the afternoon, those clouds broke up rapidly and gave way to abundant sunshine. If you were out late celebrating, today was for you! It was more soft turns all around throughout the day with a clear, bright finish. Starting tomorrow, the snow should be making a bit of a comeback to refresh us for the coming week.What's Going OnEver wanted to try cat…",
+    "last_updated": "2027-01-02 04:37 AM",
+    "comments": "Saturday 01/02/20275:00 am: It's a blustery morning with a strong north wind and snow showers dancing on and off all morning. Our snow stake did have snow on it, but I believe it is from the blowing snow overnight. That means, fresh powder stashes are playing hide and seek for you to discover. The groomers are riding soft while off piste may have a bit of wind scar to contend with. Since all lifts and the mountain is 100% open, there is no doubt you'll get some good head shots in today. We are expecting the winds and snow to continue today with temps in the mid 20's. So, bundle up and be…",
     "new24": 1.0,
-    "new48": 6.0,
+    "new48": 5.0,
     "status": "Open",
     "station": {
      "name": "Schweitzer Basin",
@@ -2204,11 +2203,11 @@
      "triplet": "738:ID:SNTL",
      "new": 1.0,
      "depth": 69.0,
-     "swe": 19.2,
+     "swe": 19.4,
      "sweNew": null,
-     "temp": 18.9,
-     "observed": "2027-01-02 04:00",
-     "median": "103%"
+     "temp": 18.3,
+     "observed": "2027-01-02 05:00",
+     "median": "104%"
     },
     "next48": {
      "snow": 28.4,
@@ -2378,8 +2377,8 @@
      "depth": 31.0,
      "swe": 7.7,
      "sweNew": null,
-     "temp": 23.4,
-     "observed": "2027-01-02 04:00",
+     "temp": 23.5,
+     "observed": "2027-01-02 05:00",
      "median": "96%"
     },
     "next48": {
@@ -2512,8 +2511,8 @@
      "depth": 13.0,
      "swe": 3.4,
      "sweNew": null,
-     "temp": 30.9,
-     "observed": "2027-01-02 04:00",
+     "temp": 34.3,
+     "observed": "2027-01-02 05:00",
      "median": "53%"
     },
     "next48": {
