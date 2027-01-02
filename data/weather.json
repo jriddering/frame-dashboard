@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:20:17+00:00",
+ "generated": "2027-01-02T08:30:22+00:00",
  "places": [
   {
    "id": "turah",
@@ -1033,10 +1033,10 @@
     "temp": 30,
     "text": "Light Snow and Fog/Mist",
     "rh": 93,
-    "wind": 6,
+    "wind": 7,
     "gust": null,
     "dir": "NNW",
-    "time": "2027-01-02T08:00:00+00:00",
+    "time": "2027-01-02T08:10:00+00:00",
     "observed": true,
     "isDay": false
    },
