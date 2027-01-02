@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:10:36+00:00",
+ "generated": "2027-01-02T03:20:20+00:00",
  "places": [
   {
    "id": "turah",
@@ -1030,13 +1030,13 @@
    "name": "Missoula",
    "elev": 3202,
    "now": {
-    "temp": 28,
+    "temp": 27,
     "text": "Cloudy",
     "rh": 86,
-    "wind": 6,
+    "wind": 5,
     "gust": null,
-    "dir": "NW",
-    "time": "2027-01-02T02:30:00+00:00",
+    "dir": "SSW",
+    "time": "2027-01-02T03:00:00+00:00",
     "observed": true,
     "isDay": false
    },
