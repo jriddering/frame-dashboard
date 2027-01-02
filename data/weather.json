@@ -1,18 +1,18 @@
 {
- "generated": "2027-01-01T23:50:17+00:00",
+ "generated": "2027-01-02T00:00:27+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 34,
+    "temp": 33,
     "text": "Mostly Cloudy",
-    "rh": 71,
-    "wind": 2,
-    "gust": 7,
+    "rh": 76,
+    "wind": 3,
+    "gust": 8,
     "dir": "ESE",
-    "time": "2027-01-01T16:00:00-07:00",
+    "time": "2027-01-01T17:00:00-07:00",
     "observed": false,
     "isDay": true
    },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T16:00:00-07:00",
-     "temp": 34,
-     "rh": 71,
-     "dir": "ESE",
-     "wind": 2,
-     "gust": 7,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T17:00:00-07:00",
      "temp": 33,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-04T16:00:00-07:00",
+     "temp": 34,
+     "rh": 69,
+     "dir": "SW",
+     "wind": 3,
+     "gust": 9,
+     "pop": 2,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
     }
    ],
    "alerts": [
@@ -1099,19 +1099,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T16:00:00-07:00",
-     "temp": 32,
-     "rh": 79,
-     "dir": "NNE",
-     "wind": 1,
-     "gust": 3,
-     "pop": 0,
-     "wet": 0.0,
-     "snow": 0.0,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T17:00:00-07:00",
      "temp": 29,
@@ -2026,6 +2013,19 @@
      "t": "2027-01-04T15:00:00-07:00",
      "temp": 33,
      "rh": 75,
+     "dir": "S",
+     "wind": 2,
+     "gust": 6,
+     "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-04T16:00:00-07:00",
+     "temp": 32,
+     "rh": 78,
      "dir": "S",
      "wind": 2,
      "gust": 6,

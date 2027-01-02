@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T23:50:17+00:00",
- "snowline": "2027-01-01T22:43:57+00:00",
+ "generated": "2027-01-02T00:00:29+00:00",
+ "snowline": "2027-01-01T23:50:30+00:00",
  "reports": {
   "status": "ok",
   "date": "2027-01-01",
@@ -20,19 +20,19 @@
   },
   "biggest": {
    "name": "Sawtooth & Wood River",
-   "s7": 49.7
+   "s7": 49.4
   },
   "areas": [
    {
     "name": "Sawtooth & Wood River",
     "near": false,
-    "s3": 23.5,
-    "s7": 49.7,
-    "max7": 84.6,
+    "s3": 23.4,
+    "s7": 49.4,
+    "max7": 84.4,
     "days": [
      {
       "date": "2027-01-01",
-      "snow": 7.5
+      "snow": 7.3
      },
      {
       "date": "2027-01-02",
@@ -63,9 +63,9 @@
    {
     "name": "Boise Mountains",
     "near": false,
-    "s3": 12.5,
-    "s7": 37.8,
-    "max7": 65.5,
+    "s3": 12.7,
+    "s7": 37.9,
+    "max7": 65.4,
     "days": [
      {
       "date": "2027-01-01",
@@ -100,9 +100,9 @@
    {
     "name": "McCall & West Central Idaho",
     "near": false,
-    "s3": 11.1,
-    "s7": 27.4,
-    "max7": 57.2,
+    "s3": 11.4,
+    "s7": 27.5,
+    "max7": 57.3,
     "days": [
      {
       "date": "2027-01-01",
@@ -138,8 +138,8 @@
     "name": "West Yellowstone & Island Park",
     "near": false,
     "s3": 6.2,
-    "s7": 15.5,
-    "max7": 33.5,
+    "s7": 15.4,
+    "max7": 33.6,
     "days": [
      {
       "date": "2027-01-01",
@@ -174,9 +174,9 @@
    {
     "name": "Idaho Panhandle & Cabinets",
     "near": true,
-    "s3": 3.2,
+    "s3": 3.3,
     "s7": 13.7,
-    "max7": 24.6,
+    "max7": 24.8,
     "days": [
      {
       "date": "2027-01-01",
@@ -211,13 +211,13 @@
    {
     "name": "Salmon & Lemhi",
     "near": false,
-    "s3": 6.3,
+    "s3": 6.2,
     "s7": 12.3,
-    "max7": 21.7,
+    "max7": 21.6,
     "days": [
      {
       "date": "2027-01-01",
-      "snow": 2.0
+      "snow": 1.9
      },
      {
       "date": "2027-01-02",
@@ -248,9 +248,9 @@
    {
     "name": "Silver Valley, St. Joe & Clearwater",
     "near": true,
-    "s3": 4.7,
-    "s7": 11.8,
-    "max7": 28.8,
+    "s3": 4.8,
+    "s7": 11.9,
+    "max7": 28.9,
     "days": [
      {
       "date": "2027-01-01",
@@ -322,13 +322,13 @@
    {
     "name": "South Hills & Owyhee",
     "near": false,
-    "s3": 8.0,
-    "s7": 10.0,
+    "s3": 7.8,
+    "s7": 9.8,
     "max7": 18.9,
     "days": [
      {
       "date": "2027-01-01",
-      "snow": 1.1
+      "snow": 0.9
      },
      {
       "date": "2027-01-02",
@@ -361,7 +361,7 @@
     "near": true,
     "s3": 3.6,
     "s7": 8.9,
-    "max7": 12.9,
+    "max7": 13.1,
     "days": [
      {
       "date": "2027-01-01",
@@ -397,7 +397,7 @@
     "name": "Flathead, Glacier & Swan",
     "near": true,
     "s3": 3.8,
-    "s7": 7.0,
+    "s7": 7.1,
     "max7": 12.9,
     "days": [
      {
@@ -433,7 +433,7 @@
    {
     "name": "Absaroka, Beartooth & Cooke City",
     "near": false,
-    "s3": 2.1,
+    "s3": 2.2,
     "s7": 5.6,
     "max7": 9.3,
     "days": [
@@ -471,8 +471,8 @@
     "name": "Rocky Mountain Front",
     "near": false,
     "s3": 3.3,
-    "s7": 5.4,
-    "max7": 6.3,
+    "s7": 5.5,
+    "max7": 6.4,
     "days": [
      {
       "date": "2027-01-01",
@@ -508,7 +508,7 @@
     "name": "Beaverhead & Pioneers",
     "near": false,
     "s3": 2.8,
-    "s7": 5.2,
+    "s7": 5.1,
     "max7": 7.6,
     "days": [
      {
@@ -546,7 +546,7 @@
     "near": true,
     "s3": 3.1,
     "s7": 4.5,
-    "max7": 16.1,
+    "max7": 16.3,
     "days": [
      {
       "date": "2027-01-01",
@@ -583,7 +583,7 @@
     "near": false,
     "s3": 2.6,
     "s7": 3.6,
-    "max7": 16.0,
+    "max7": 15.9,
     "days": [
      {
       "date": "2027-01-01",
@@ -753,7 +753,7 @@
     "point": "Montana Snowbowl",
     "away": 1.4,
     "elev": 5482,
-    "s24": 3.5,
+    "s24": 3.8,
     "s72": 4.4,
     "s7": 6.3,
     "days": [
@@ -877,7 +877,7 @@
     "point": "Discovery",
     "away": 0.9,
     "elev": 6699,
-    "s24": 1.9,
+    "s24": 2.1,
     "s72": 3.1,
     "s7": 4.7,
     "days": [
@@ -997,7 +997,7 @@
     "point": "Lost Trail Pass",
     "away": 1.3,
     "elev": 6598,
-    "s24": 2.3,
+    "s24": 2.6,
     "s72": 3.3,
     "s7": 7.4,
     "days": [
@@ -1121,9 +1121,9 @@
     "point": "Lookout Pass",
     "away": 0.5,
     "elev": 4055,
-    "s24": 2.9,
+    "s24": 3.0,
     "s72": 4.8,
-    "s7": 8.4,
+    "s7": 8.5,
     "days": [
      {
       "date": "2027-01-01",
@@ -1245,7 +1245,7 @@
     "point": "Blacktail Mtn",
     "away": 2.0,
     "elev": 5000,
-    "s24": 3.3,
+    "s24": 3.5,
     "s72": 3.9,
     "s7": 4.6,
     "days": [
@@ -1365,7 +1365,7 @@
     "point": "Great Divide",
     "away": 0.8,
     "elev": 6463,
-    "s24": 0.9,
+    "s24": 1.0,
     "s72": 1.0,
     "s7": 1.4,
     "days": [
@@ -1373,7 +1373,7 @@
       "date": "2027-01-01",
       "snow": 0.3,
       "hi": 28,
-      "lo": 21
+      "lo": 23
      },
      {
       "date": "2027-01-02",
@@ -1485,7 +1485,7 @@
     "point": "Silver Mountain",
     "away": 0.3,
     "elev": 4226,
-    "s24": 1.2,
+    "s24": 1.3,
     "s72": 3.2,
     "s7": 5.5,
     "days": [
@@ -1609,7 +1609,7 @@
     "point": "Whitefish Mountain",
     "away": 1.5,
     "elev": 5200,
-    "s24": 3.0,
+    "s24": 3.3,
     "s72": 4.4,
     "s7": 7.7,
     "days": [
@@ -1682,7 +1682,7 @@
     "point": "Mule Creek",
     "away": 9.1,
     "elev": 8406,
-    "s24": 2.9,
+    "s24": 3.1,
     "s72": 3.7,
     "s7": 5.0,
     "days": [
@@ -1690,7 +1690,7 @@
       "date": "2027-01-01",
       "snow": 1.9,
       "hi": 24,
-      "lo": 18
+      "lo": 19
      },
      {
       "date": "2027-01-02",
@@ -1802,9 +1802,9 @@
     "point": "Mount Lockhart",
     "away": 0.9,
     "elev": 7001,
-    "s24": 3.1,
+    "s24": 3.2,
     "s72": 3.3,
-    "s7": 5.6,
+    "s7": 5.7,
     "days": [
      {
       "date": "2027-01-01",
@@ -1871,7 +1871,7 @@
     "point": "Banfield Mountain",
     "away": 9.7,
     "elev": 5554,
-    "s24": 1.9,
+    "s24": 2.0,
     "s72": 2.3,
     "s7": 10.4,
     "days": [
@@ -2416,7 +2416,7 @@
       "date": "2027-01-01",
       "snow": 0.6,
       "hi": 29,
-      "lo": 23
+      "lo": 24
      },
      {
       "date": "2027-01-02",
