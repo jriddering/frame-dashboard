@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:00:26+00:00",
+ "generated": "2027-01-02T11:10:18+00:00",
  "places": [
   {
    "id": "turah",
@@ -2040,7 +2040,7 @@
   }
  ],
  "discussion": {
-  "issued": "2027-01-01T21:09:00+00:00",
+  "issued": "2027-01-02T11:06:00+00:00",
   "sections": [
    {
     "title": "Discussion",
@@ -2051,39 +2051,27 @@
      ],
      [
       "li",
-      "Widespread snow returns later this evening through Saturday. Slick travel with reduced visibility is expected."
+      "Widespread snow continues today."
      ],
      [
       "li",
-      "Another system brings snow to the region later Sunday into Monday morning."
+      "Another weak system on Sunday into Monday morning."
      ],
      [
       "li",
-      "An atmospheric river Tuesday night into Wednesday could deliver substantial mountain precipitation, with the potential for multiple inches of water equivalent across favored terrain. Rains could reach 6,000 feet or higher, with passes receiving snow at times."
-     ],
-     [
-      "li",
-      "Sheltered valleys of northwest Montana, including Libby and Eureka, and high valley locations of central Idaho and southwest Montana could experience periods of freezing rain during the transition to warmer conditions, then successive nights could be slick at times."
+      "Atmospheric river with rising snow levels Tuesday potentially through Friday."
      ],
      [
       "p",
-      "A warm front will move from south to north across western Montana and north central Idaho this evening into the overnight hours, spreading widespread snowfall across the region. This front will then be followed by a cold front passage during the day Saturday, which will further enhance snowfall. Most all locations in the region will receive and inch or two of snowfall by Saturday afternoon, with higher amounts between 2 to 4 inches possible through north central Idaho and northwest Montana. While slick roads are anticipated area wide, winter weather advisories have been issued for locations that have a higher probability of several inches of snow and long stretches of slick roadways into Saturday afternoon. Those planning post holiday travel, particularly on Saturday morning should monitor road conditions and plan extra time to reach their destination."
+      "The warm front has moved through the Northern Rockies tonight causing widespread light snow especially across north central Idaho up into northwest Montana. This snow has created snow covered roadways. Widespread winter weather advisories are out for the areas that are expected to receive the most significant impacts from this snow. A weak cold front is still expected to push across the region today keeping the snow lingering across the region."
      ],
      [
       "p",
-      "Precipitation will largely end by late Saturday afternoon. With some clearing possible, cold morning temperatures and valley fog are anticipated by Sunday morning. This clearing will be shortlived however as the next approaching weather system will begin to spread cloud cover and precipitation into north central Idaho by late Sunday morning and into western Montana by Sunday evening. Another round of light snow is anticipated, particularly through north central Idaho and along the Idaho/northwest Montana border Sunday into Monday morning, though overall amounts appear lighter with this system."
+      "Another weak disturbance is expected to impact the Northern Rockies Sunday night into Monday morning bringing more widespread light snow to the area that could create slick conditions for the morning commute."
      ],
      [
       "p",
-      "Forecast models continue to aim moisture associated with an atmospheric river into north central Idaho and northwest Montana during the Tuesday into Wednesday timeframe. This will result in a transition to warmer temperatures, rising snow levels, and precipitation changing from snow to rain as high as 6000 feet by Wednesday afternoon."
-     ],
-     [
-      "p",
-      "In particular, the transition period Tuesday morning could be problematic for lower elevations as freezing rain may develop in valleys with lingering cold air at the surface. Even locations that see air temperatures warm above freezing could see icy conditions develop as rain falls on cold ground. Periods of heavy mountain pass snow during the day Tuesday will likely turn to rain for all but the highest elevation above 6000 feet Tuesday evening into Wednesday morning. Melting low elevation snow and frozen ground/culverts may allow for ponding water to develop. In addition, rock and debris slides may occur for areas along steep terrain."
-     ],
-     [
-      "p",
-      "There remains some timing differences between forecast models in how quickly snow levels rise during the day Tuesday, so confidence in mixed precipitation/freezing rain and the timing of transition to rain in the higher elevations is still somewhat low."
+      "The models are still on track with the upper level flow becoming southwesterly by Tuesday and last through the work week. This flow pattern appears to usher in pulses of an atmospheric river throughout the week. Snow levels are anticipated to rise to around 6000 feet by Wednesday. This warming could bring a period of wintry mix of precipitation to the valleys, including freezing rain."
      ]
     ]
    },
@@ -2092,11 +2080,7 @@
     "rows": [
      [
       "p",
-      "A warm front will move from south to north across western Montana and north central Idaho this evening into the overnight hours, followed by a cold front passage during the day Saturday. These features will focus widespread snowfall across much of western Montana and north central Idaho tonight into Saturday morning. Low ceilings obscuring the terrain and lowered visibility will becomes widespread across the airspace."
-     ],
-     [
-      "p",
-      "Snowfall will start as early as 02/0000z for KSMN, spreading northwards to KHRF and KBTM between 02/0100z and 02/0300z, then to KMSO around 02/0300z and finally to KGPI around 02/0600z. Anticipated MVFR ceilings and visibilities with this first wave. More intense snowfall will be possible by 02/1200z area wide, with periods of IFR flight conditions possible. Precipitation will largely taper off by Saturday afternoon, but lingering lower ceilings will be possible into Saturday night."
+      "Light snow will continue across north central Idaho into northwest Montana during the early morning hours, mainly impacting KMSO and KGPI. A cold front will be pushing across the Northern Rockies later this morning causing enhanced coverage of the snow. The snow is expected to diminish during the afternoon and evening hours."
      ]
     ]
    },
@@ -2105,15 +2089,15 @@
     "rows": [
      [
       "p",
-      "Montana: Winter Weather Advisory from 11 PM this evening to 5 PM MST Saturday for Flathead/Mission Valleys...Kootenai/Cabinet Region...Lower Clark Fork Region...Potomac/Seeley Lake Region...West Glacier Region."
+      "Montana: Winter Weather Advisory until 5 PM MST this afternoon for Flathead/Mission Valleys...Kootenai/Cabinet Region...Lower Clark Fork Region...Potomac/Seeley Lake Region...West Glacier Region."
      ],
      [
       "p",
-      "Idaho: Winter Weather Advisory from 11 PM MST /10 PM PST/ this evening to 5 PM MST /4 PM PST/ Saturday for Eastern Lemhi County... Northern Clearwater Mountains...Southern Clearwater Mountains...Western Lemhi County."
+      "Idaho: Winter Weather Advisory until 5 PM MST /4 PM PST/ this afternoon for Eastern Lemhi County...Northern Clearwater Mountains... Southern Clearwater Mountains...Western Lemhi County."
      ],
      [
       "p",
-      "Winter Weather Advisory from 10 PM this evening to 10 AM PST Saturday for Lower Hells Canyon/Salmon River Region... Orofino/Grangeville Region."
+      "Winter Weather Advisory until 10 AM PST this morning for Lower Hells Canyon/Salmon River Region...Orofino/Grangeville Region."
      ]
     ]
    }
