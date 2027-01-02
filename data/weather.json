@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:40:16+00:00",
+ "generated": "2027-01-02T08:50:42+00:00",
  "places": [
   {
    "id": "turah",
@@ -17,6 +17,14 @@
     "isDay": false
    },
    "days": [
+    {
+     "date": "2027-01-01",
+     "hi": null,
+     "lo": 29,
+     "text": "Chance Light Snow",
+     "pop": 41,
+     "snow": 0.1
+    },
     {
      "date": "2027-01-02",
      "hi": 34,
@@ -63,14 +71,6 @@
      "lo": 34,
      "text": "Chance Rain And Snow",
      "pop": 50,
-     "snow": 0.0
-    },
-    {
-     "date": "2027-01-08",
-     "hi": 42,
-     "lo": null,
-     "text": "Partly Sunny then Slight Chance Light Snow",
-     "pop": 21,
      "snow": 0.0
     }
    ],
@@ -1033,10 +1033,10 @@
     "temp": 30,
     "text": "Light Snow and Fog/Mist",
     "rh": 93,
-    "wind": 7,
+    "wind": 3,
     "gust": null,
     "dir": "NNW",
-    "time": "2027-01-02T08:10:00+00:00",
+    "time": "2027-01-02T08:30:00+00:00",
     "observed": true,
     "isDay": false
    },
