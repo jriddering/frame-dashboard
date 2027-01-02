@@ -1,27 +1,27 @@
 {
- "generated": "2027-01-02T00:50:17+00:00",
+ "generated": "2027-01-02T01:00:22+00:00",
  "places": [
   {
    "id": "turah",
    "name": "Turah",
    "elev": 3399,
    "now": {
-    "temp": 33,
+    "temp": 31,
     "text": "Mostly Cloudy",
-    "rh": 76,
+    "rh": 78,
     "wind": 3,
-    "gust": 8,
-    "dir": "ESE",
-    "time": "2027-01-01T17:00:00-07:00",
+    "gust": 9,
+    "dir": "E",
+    "time": "2027-01-01T18:00:00-07:00",
     "observed": false,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
      "date": "2027-01-01",
-     "hi": 36,
+     "hi": null,
      "lo": 29,
-     "text": "Mostly Cloudy",
+     "text": "Chance Light Snow",
      "pop": 54,
      "snow": 0.5
     },
@@ -75,19 +75,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T17:00:00-07:00",
-     "temp": 33,
-     "rh": 76,
-     "dir": "ESE",
-     "wind": 3,
-     "gust": 8,
-     "pop": 1,
-     "wet": 0.005,
-     "snow": 0.07,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T18:00:00-07:00",
      "temp": 31,
@@ -1010,6 +997,19 @@
      "snow": 0.0,
      "text": "Mostly Sunny",
      "day": true
+    },
+    {
+     "t": "2027-01-04T17:00:00-07:00",
+     "temp": 33,
+     "rh": 69,
+     "dir": "SSE",
+     "wind": 3,
+     "gust": 8,
+     "pop": 9,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Mostly Sunny",
+     "day": true
     }
    ],
    "alerts": [
@@ -1038,7 +1038,7 @@
     "dir": "WNW",
     "time": "2027-01-01T23:55:00+00:00",
     "observed": true,
-    "isDay": true
+    "isDay": false
    },
    "days": [
     {
@@ -1099,19 +1099,6 @@
     }
    ],
    "hours": [
-    {
-     "t": "2027-01-01T17:00:00-07:00",
-     "temp": 29,
-     "rh": 87,
-     "dir": "NE",
-     "wind": 2,
-     "gust": 3,
-     "pop": 1,
-     "wet": 0.002,
-     "snow": 0.02,
-     "text": "Mostly Cloudy",
-     "day": true
-    },
     {
      "t": "2027-01-01T18:00:00-07:00",
      "temp": 28,
@@ -2030,6 +2017,19 @@
      "wind": 2,
      "gust": 6,
      "pop": 3,
+     "wet": 0.0,
+     "snow": 0.0,
+     "text": "Partly Sunny",
+     "day": true
+    },
+    {
+     "t": "2027-01-04T17:00:00-07:00",
+     "temp": 31,
+     "rh": 78,
+     "dir": "ESE",
+     "wind": 3,
+     "gust": 6,
+     "pop": 10,
      "wet": 0.0,
      "snow": 0.0,
      "text": "Partly Sunny",
