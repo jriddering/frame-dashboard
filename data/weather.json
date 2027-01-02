@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:30:21+00:00",
+ "generated": "2027-01-02T03:40:16+00:00",
  "places": [
   {
    "id": "turah",
@@ -1015,12 +1015,12 @@
    "alerts": [
     {
      "event": "Winter Weather Advisory",
-     "sent": "2027-01-01T11:29:00-07:00",
+     "sent": "2027-01-01T20:35:00-07:00",
      "onset": "2027-01-01T23:00:00-07:00",
      "ends": "2027-01-02T17:00:00-07:00",
-     "expires": "2027-01-01T19:30:00-07:00",
+     "expires": "2027-01-02T17:00:00-07:00",
      "senderName": "NWS Missoula MT",
-     "description": "* WHAT...Snow expected. Total snow accumulations between 2 and 4\ninches.  Up to 6 inches possible over Lookout Pass and Evaro Hill.\n\n* WHERE...I-90 East Missoula to Bearmouth, Highway 200 Thompson Falls\nto Plains, Highway 200 Bonner to Greenough, I-90 Lookout Pass to\nHaugan, Highway 83 Seeley Lake to Condon, Evaro Hill, and Highway\n200 Trout Creek to Heron.\n\n* WHEN...From 11 PM this evening to 5 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions.",
+     "description": "* WHAT...Snow expected. Total snow accumulations between 2 and 4\ninches.  Up to 6 inches possible over Lookout Pass and Evaro Hill.\n\n* WHERE...I-90 Lookout Pass to Haugan, Highway 200 Bonner to\nGreenough, Highway 83 Seeley Lake to Condon, Evaro Hill, I-90 East\nMissoula to Bearmouth, Highway 200 Trout Creek to Heron, and\nHighway 200 Thompson Falls to Plains.\n\n* WHEN...Until 5 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions.",
      "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1."
     }
    ]
