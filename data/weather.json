@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:40:17+00:00",
+ "generated": "2027-01-02T01:50:18+00:00",
  "places": [
   {
    "id": "turah",
@@ -19,9 +19,9 @@
    "days": [
     {
      "date": "2027-01-01",
-     "hi": 36,
+     "hi": null,
      "lo": 29,
-     "text": "Mostly Cloudy",
+     "text": "Chance Light Snow",
      "pop": 54,
      "snow": 0.5
     },
